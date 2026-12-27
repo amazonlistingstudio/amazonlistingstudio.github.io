@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon listing images by Andrew Deykin · DEYARTS</title>
+<meta name="description" content="Freelance Amazon listing design for brands and agencies. Get three written suggestions for your ASIN or start with one $49 gallery image.">
+<link rel="canonical" href="https://deyartsdesign.com/amazon/">
+<meta property="og:title" content="Amazon listing images by Andrew Deykin">
+<meta property="og:image" content="https://deyartsdesign.com/assets/img/work/vicalina/04.webp">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="/assets/fonts/Cygre-ExtraBold.ttf" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="listing.css">
+<script defer src="listing.js"></script>
+</head>
+<body>
+<header><nav class="wrap"><a class="wordmark" href="/">DEYARTS</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a class="chat" href="https://wa.me/79114595465?text=Hi%20Andrew%2C%20can%20we%20discuss%20an%20Amazon%20listing%3F" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a></nav></header>
+<main class="wrap">
+<section class="hero">
+<div class="intro">
+<p class="label"><i></i>Andrew Deykin &nbsp; / &nbsp; Freelance designer</p>
+<h1>Amazon images<br>that <em>explain</em><br>your product.</h1>
+<p class="lead" id="intro">What’s in the box? Will it fit? I design listing images and A+ content that answer the questions shoppers ask.</p>
+<div class="actions"><a href="#request" class="button" data-choice="review">Get 3 free suggestions <span>↘</span></a><a href="#work" class="subtle">See my work ↓</a></div>
+<p class="price">Prefer to start with design? <a href="#request" data-choice="trial">One image for $49</a></p>
+</div>
+<div class="portrait"><img src="/assets/img/hero/portrait-approved-neutral-cutout.png" alt="Andrew Deykin with a set of product images" width="760" height="1140" fetchpriority="high"></div>
+</section>
+<section id="work" class="block">
+<div class="title"><h2>One image, <em>one question.</em></h2><p>Independent portfolio concepts</p></div>
+<div class="tiles">
+<a href="https://www.behance.net/gallery/260253445/Amazon-Listing-Design-VGR-Grooming-Kit" target="_blank" rel="noopener noreferrer">
+<img src="/assets/img/work/vgr-trimmer/02.jpg" width="600" height="600" alt="Grooming kit with each attachment laid out and labeled">
+<span>VGR &nbsp; / &nbsp; Grooming kit</span><h3>What’s included? <b>↗</b></h3></a>
+<a href="https://www.behance.net/gallery/260253421/Cookware-Set-Amazon-Listing-Images-Infographics" target="_blank" rel="noopener noreferrer">
+<img src="/assets/img/work/vicalina/04.webp" width="600" height="600" alt="Three nested pots showing how the set fits into a cupboard">
+<span>Vicalina &nbsp; / &nbsp; Cookware</span><h3>How does it stack? <b>↗</b></h3></a>
+<a href="https://www.behance.net/gallery/260253433/Laptop-Amazon-Listing-Images-Port-Infographics" target="_blank" rel="noopener noreferrer">
+<img src="/assets/img/work/laptop/07-ports.jpg" width="600" height="600" alt="Both edges of a laptop with each port identified">
+<span>Electronics &nbsp; / &nbsp; Laptop</span><h3>What can I plug in? <b>↗</b></h3></a>
+</div>
+</section>
+<section class="block split" id="pricing">
+<div><p class="label">Scope &amp; pricing</p><h2>Start with<br><em>one product.</em></h2>
+<p class="note">You work directly with me. Have a range of sizes or colors? I can adapt an approved layout for additional products and quote each separately.</p>
+</div>
+<div class="options">
+<article><h3>Written review <strong>Free</strong></h3><p>Send your ASIN. I’ll email you three changes I’d make to the gallery, in priority order. The review is text only.</p><a href="#request" data-choice="review">Request a review ↘</a></article>
+<article><h3>One gallery image <strong>$49</strong></h3><p>We agree on one buyer question and the product photos to use. I design one supporting image. If you order the full gallery for the same product, I credit the entire $49 toward it.</p><a href="#request" data-choice="trial">Discuss a paid trial ↘</a></article>
+<article><h3>Full gallery <strong>By quote</strong></h3><p>One main image and six supporting images. I’ll confirm the scope and price before work starts. A+ content, extra variations and other formats are quoted separately.</p><a href="#request" data-choice="agency">Discuss a brief or partnership ↘</a></article>
+</div>
+</section>
+<section class="split panel" id="request">
+<div><p class="label"><i></i>Direct to Andrew</p><h2>Send me<br><em>your listing.</em></h2>
+<p class="note" id="explain">I’ll review your images and email you three written suggestions. No charge.</p>
+<p class="contact">No ASIN yet? Send your photos or brief via <a href="mailto:andrewdeykindesign@gmail.com">email</a> or <a href="https://wa.me/79114595465?text=Hi%20Andrew%2C%20I%20have%20a%20brief%20for%20a%20new%20product." target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>.</p></div>
+<form id="inquiry" method="post" action="https://deyarts-crm.vercel.app/api/amazon/inquiry">
+<label>I’m interested in<select name="request"><option value="review">Three written suggestions · Free</option><option value="trial">One gallery image · $49</option><option value="agency">A full gallery or partnership</option></select></label>
+<label>Amazon link or ASIN<input type="text" name="product" required maxlength="1500" autocomplete="off" placeholder="B0XXXXXXXX or https://www.amazon.com/dp/…" spellcheck="false"></label>
+<label>Your email<input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@company.com"></label>
+<label hidden aria-hidden="true">Leave blank<input type="text" tabindex="-1" name="company" autocomplete="off"></label>
+<button class="button" type="submit"><span id="buttonText">Request my free review</span><span>↗</span></button>
+<p class="status" role="status" aria-live="polite"></p>
+<a id="draft" hidden href="mailto:andrewdeykindesign@gmail.com">Open an email draft instead ↗</a>
+<p class="fine">Your email and product ID are saved privately so I can reply to this request. No newsletter. No payment on this page.</p>
+</form>
+</section>
+</main>
+<footer class="wrap"><a href="/" class="wordmark">DEYARTS</a><a href="mailto:andrewdeykindesign@gmail.com">andrewdeykindesign@gmail.com</a><a href="https://www.behance.net/deyartsdesign" rel="noopener noreferrer" target="_blank">Behance ↗</a></footer>
+</body></html>

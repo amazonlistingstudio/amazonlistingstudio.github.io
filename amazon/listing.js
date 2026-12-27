@@ -1,0 +1,93 @@
+'use strict';
+const form=document.querySelector('#inquiry');
+const {request,product,email}=form.elements;
+const feedback=form.querySelector('.status');
+const draft=document.querySelector('#draft');
+const submit=form.querySelector('button');
+const buttonText=document.querySelector('#buttonText');
+const params=new URLSearchParams(location.search);
+const src=(params.get('src')||params.get('utm_source')||'direct').toLowerCase();
+const source=/^(?:behance|website|direct|linkedin|youtube|partner|photo|tool|series|portfolio|brief)(?:-[a-z0-9]{1,14})?$/.test(src)?src:'direct';
+const segment=source.split('-')[0];
+const offers={
+ review:['I’ll review your images and email you three written suggestions. No charge.','Request my free review'],
+ trial:['I’ll confirm the photos, scope and timing by email. The $49 covers one supporting image and counts toward a full gallery for the same product.','Discuss my $49 image'],
+ agency:['I can work from your brief and deliver unbranded files. I’ll email you to discuss the scope, timing and quote.','Discuss my project']
+};
+const leads={
+ brief:'Have an approved image brief? I’ll turn your client’s copy and photos into a gallery you can deliver under your own name.',
+ photo:'I turn finished product photos into Amazon infographics you can offer alongside a shoot. You keep the client relationship.',
+ tool:'I help your users turn recommendations from a listing report into finished gallery images, starting with one change.',
+ series:'Selling a family of products? Start with one image for one product. I’ll quote adaptations for the rest of the range separately.'
+};
+function selectOffer(){
+ const [explain,label]=offers[request.value];
+ document.querySelector('#explain').textContent=explain;
+ buttonText.textContent=label;
+}
+function resetStatus(){
+ if(form.getAttribute('aria-busy')==='true')return;
+ feedback.textContent='';
+ draft.hidden=true;
+ submit.disabled=false;
+ selectOffer();
+}
+if(Object.hasOwn(leads,segment)){
+ document.querySelector('#intro').textContent=leads[segment];
+ request.value=segment==='series'?'trial':'agency';
+ const cta=document.querySelector('.actions .button');
+ cta.dataset.choice=request.value;
+ cta.firstChild.textContent=segment==='series'?'Start with one image ':'Discuss a partnership ';
+}
+if(Object.hasOwn(offers,params.get('request')))request.value=params.get('request');
+selectOffer();
+document.querySelectorAll('[data-choice]').forEach(a=>a.addEventListener('click',()=>{
+ if(form.getAttribute('aria-busy')!=='true'){request.value=a.dataset.choice;resetStatus()}
+}));
+form.addEventListener('input',()=>{product.setCustomValidity('');resetStatus()});
+request.addEventListener('change',resetStatus);
+function cleanProduct(raw){
+ let v=raw.trim();
+ if(/^[a-z0-9]{10}$/i.test(v))return v.toUpperCase();
+ try{
+  if(/^(?:www\.)?amazon\./i.test(v))v='https://'+v;
+  const url=new URL(v);
+  if(url.protocol!=='https:'||url.port||url.username||url.password||!/^(?:(?:www|m|smile)\.)?amazon\.(?:com|ca|co\.uk|com\.au|de|fr|es|it|nl|in|se|pl|co\.jp|com\.mx|com\.br|ae|sa|sg|co\.za|com\.be|ie|com\.tr|eg)$/.test(url.hostname))return '';
+  const id=url.pathname.match(/\/(?:dp|gp\/product|gp\/aw\/d|product)\/([a-z0-9]{10})(?:\/|$)/i);
+  if(id)return url.origin+'/dp/'+id[1].toUpperCase();
+ }catch{}
+ return '';
+}
+form.addEventListener('submit',async e=>{
+ e.preventDefault();
+ if(submit.disabled)return;
+ const payload={...Object.fromEntries(new FormData(form)),source,product:cleanProduct(product.value)};
+ if(!payload.product){
+  product.setCustomValidity('Enter a 10-character ASIN or a full Amazon product URL containing the ASIN.');
+  product.reportValidity();return;
+ }
+ const subject=request.options[request.selectedIndex].text;
+ draft.href='mailto:andrewdeykindesign@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent('Hi Andrew,\nI’m interested in '+subject+'.\nMy product is '+payload.product+'\nReply to '+email.value);
+ draft.hidden=true;
+ form.setAttribute('aria-busy','true');
+ for(const field of form.elements)field.disabled=true;
+ feedback.textContent='Sending…';
+ let ok=false;
+ const controller=new AbortController();
+ const limit=setTimeout(()=>controller.abort(),16000);
+ try{
+  const result=await fetch(form.action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),credentials:'omit',referrerPolicy:'strict-origin',signal:controller.signal});
+  if(!result.ok||!(await result.json()).ok)throw Error('unconfirmed');
+  ok=true;
+  feedback.textContent='Thanks! I’ve received your request. I’ll reply to '+payload.email+'.';
+  buttonText.textContent='Request received';
+ }catch{
+  feedback.textContent='I couldn’t confirm delivery. Try again or send the details by email.';
+  draft.hidden=false;
+ }finally{
+  clearTimeout(limit);
+  form.removeAttribute('aria-busy');
+  for(const field of form.elements)field.disabled=false;
+  submit.disabled=ok;
+ }
+});
