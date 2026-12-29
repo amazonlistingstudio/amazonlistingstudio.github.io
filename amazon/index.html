@@ -3,6 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin">
+<script>
+/* One anonymous count per document. No visitor ID, URL, cookies or referrer. */
+(function () {
+  if (location.origin !== 'https://deyartsdesign.com') return;
+  const args = new URLSearchParams(location.search);
+  const check = (args.get('src') || args.get('utm_source') || '').toLowerCase() === 'website-check';
+  const count = () => fetch('https://deyarts-crm.vercel.app/api/amazon/open', {
+    method:'POST', mode:'cors', body:check ? 'check' : 'amazon',
+    credentials:'omit', referrerPolicy:'no-referrer', redirect:'error', keepalive:true
+  }).catch(() => {});
+  if (document.prerendering) document.addEventListener('prerenderingchange',count,{once:true});
+  else count();
+})();
+</script>
 <script src="../analytics.js?v=ca61d2f67"></script>
 <link rel="stylesheet" href="../analytics.css?v=bcb05b08a">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -17,6 +31,7 @@
 <script defer src="listing.js?v=0fd2472d4"></script>
 </head>
 <body>
+<noscript><img hidden alt="" width="1" height="1" crossorigin="anonymous" referrerpolicy="no-referrer" src="https://deyarts-crm.vercel.app/api/amazon/open?page=amazon"></noscript>
 <header><nav class="wrap"><a class="wordmark" style="font-size:clamp(14px,4.35vw,24px);white-space:nowrap" href="/">Andrey</a><a href="#work">Work</a><a href="#services">Services</a><a class="chat" href="https://wa.me/79114595465?text=Hi%20Andrey%2C%20can%20we%20discuss%20an%20Amazon%20listing%3F" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a></nav></header>
 <main class="wrap">
 <section class="hero">
@@ -72,7 +87,7 @@
 <button id="analytics-settings" type="button" hidden>Privacy settings</button>
 <aside id="analytics-choice" role="region" aria-labelledby="analytics-title" hidden>
   <strong id="analytics-title">Allow analytics and session replay?</strong>
-  <p>I use <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener noreferrer">Yandex Metrica</a> cookies and session replay to improve my portfolio. I can match visits to emails I sent. Form entries stay out of analytics. You can change your choice in the footer.</p>
+  <p>Page loads are counted anonymously. With your permission, I use <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener noreferrer">Yandex Metrica</a> cookies and session replay and can match visits to my emails. Form entries stay private. Change your choice in the footer.</p>
   <div><button type="button" data-decline>Decline</button><button type="button" data-accept>Allow</button></div>
 </aside>
 </body></html>
