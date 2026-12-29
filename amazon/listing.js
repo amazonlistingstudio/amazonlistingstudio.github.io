@@ -10,15 +10,15 @@ const src=(params.get('src')||params.get('utm_source')||'direct').toLowerCase();
 const source=/^(?:behance|website|direct|linkedin|youtube|partner|photo|tool|series|portfolio|brief)(?:-[a-z0-9]{1,14})?$/.test(src)?src:'direct';
 const segment=source.split('-')[0];
 const offers={
- review:['I’ll review your images and email you three written suggestions. No charge.','Request my free review'],
- trial:['I’ll confirm the photos, scope and timing by email. The $49 covers one supporting image and counts toward a full gallery for the same product.','Discuss my $49 image'],
- agency:['I can work from your brief and deliver unbranded files. I’ll email you to discuss the scope, timing and quote.','Discuss my project']
+ review:['I’ll review your images and email you three written suggestions.','Request my review'],
+ trial:['I’ll email you to confirm the brief, photos and timing for one supporting image.','Discuss one image'],
+ agency:['I’ll email you to discuss your product, the images you need and your timeline.','Discuss my project']
 };
 const leads={
  brief:'Have an approved image brief? I’ll turn your client’s copy and photos into a gallery you can deliver under your own name.',
  photo:'I turn finished product photos into Amazon infographics you can offer alongside a shoot. You keep the client relationship.',
  tool:'I help your users turn recommendations from a listing report into finished gallery images, starting with one change.',
- series:'Selling a family of products? Start with one image for one product. I’ll quote adaptations for the rest of the range separately.'
+ series:'Selling a family of products? Start with one image for one product. I can adapt the approved design for the rest of the range.'
 };
 function selectOffer(){
  const [explain,label]=offers[request.value];
@@ -67,7 +67,7 @@ form.addEventListener('submit',async e=>{
   product.reportValidity();return;
  }
  const subject=request.options[request.selectedIndex].text;
- draft.href='mailto:andrewdeykindesign@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent('Hi Andrew,\nI’m interested in '+subject+'.\nMy product is '+payload.product+'\nReply to '+email.value);
+ draft.href='mailto:hello@deyartsdesign.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent('Hi Andrey,\nI’m interested in '+subject+'.\nMy product is '+payload.product+'\nReply to '+email.value);
  draft.hidden=true;
  form.setAttribute('aria-busy','true');
  for(const field of form.elements)field.disabled=true;

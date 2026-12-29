@@ -97,3 +97,9 @@ footer .wordmark{color:white}
 @media(max-width:490px){
  h1{font-size:10.4vw}.actions{gap:12px}.actions .button{padding:15px 14px;gap:6px}.actions .subtle{font-size:13px}
 }
+
+nav.wrap{min-height:clamp(92px,7vw,118px);font-size:clamp(16px,1.18vw,20px)}
+.label,.tiles span{font-size:clamp(14px,1.05vw,17px);letter-spacing:.065em}
+.options p,.contact,.title p,.options a,.lead{font-size:clamp(18px,1.4vw,22px)}
+label:not([hidden]),input,select,footer{font-size:clamp(16px,1.2vw,19px)}
+@media(max-width:760px){nav.wrap{min-height:80px}.label{font-size:14px}.options p,.contact,.title p,.options a,.lead{font-size:17px}}

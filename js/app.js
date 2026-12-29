@@ -35,51 +35,6 @@
     items.forEach(function (el) { io.observe(el); });
   }
 
-  /* before / after comparison — works for every .ba on the page */
-  document.querySelectorAll(".ba").forEach(function (ba) {
-    var after = ba.querySelector(".ba-after");
-    var handle = ba.querySelector(".ba-handle");
-    if (!after || !handle) return;
-    var dragging = false;
-
-    var set = function (pct) {
-      var v = Math.max(0, Math.min(100, pct));
-      var s = v.toFixed(1) + "%";
-      after.style.setProperty("--split", s);
-      handle.style.left = s;
-      ba.setAttribute("aria-valuenow", Math.round(v));
-    };
-
-    var fromEvent = function (e) {
-      var r = ba.getBoundingClientRect();
-      if (!r.width) return;
-      set(((e.clientX - r.left) / r.width) * 100);
-    };
-
-    ba.addEventListener("pointerdown", function (e) {
-      dragging = true;
-      ba.setPointerCapture(e.pointerId);
-      fromEvent(e);
-    });
-    ba.addEventListener("pointermove", function (e) {
-      if (dragging) fromEvent(e);
-    });
-    ["pointerup", "pointercancel"].forEach(function (t) {
-      ba.addEventListener(t, function () { dragging = false; });
-    });
-
-    ba.addEventListener("keydown", function (e) {
-      var cur = parseFloat(ba.getAttribute("aria-valuenow")) || 50;
-      var step = e.shiftKey ? 10 : 3;
-      if (e.key === "ArrowLeft") { set(cur - step); e.preventDefault(); }
-      if (e.key === "ArrowRight") { set(cur + step); e.preventDefault(); }
-      if (e.key === "Home") { set(0); e.preventDefault(); }
-      if (e.key === "End") { set(100); e.preventDefault(); }
-    });
-
-    set(52);
-  });
-
   /* A+ panels scroll inside themselves, so they get their own visible rail:
      macOS hides overlay scrollbars at rest and the affordance was being missed */
   document.querySelectorAll(".aplus-item").forEach(function (item) {
@@ -104,81 +59,11 @@
 
     frame.addEventListener("scroll", sync, { passive: true });
     window.addEventListener("resize", sync);
-    var img = frame.querySelector("img");
-    if (img) img.addEventListener("load", sync);
+    frame.querySelectorAll("img").forEach(function (img) { img.addEventListener("load", sync); });
     sync();
   });
 
-  /* flip a whole listing between its before and after versions */
-  document.querySelectorAll(".phase").forEach(function (phase) {
-    var buttons = phase.querySelectorAll(".toggle button");
-    var strip = phase.querySelector(".phase-strip");
-
-    var set = function (state) {
-      phase.dataset.state = state;
-      buttons.forEach(function (x) {
-        x.setAttribute("aria-pressed", String(x.dataset.v === state));
-      });
-    };
-
-    phase.querySelector(".toggle").addEventListener("click", function (e) {
-      var b = e.target.closest("button");
-      if (b) set(b.dataset.v);
-    });
-
-    /* the slides themselves are a second, larger hit target for the same switch */
-    if (strip) {
-      strip.addEventListener("click", function () {
-        set(phase.dataset.state === "after" ? "before" : "after");
-      });
-    }
-
-    /* show the interaction once instead of describing it: on first sight the
-       listing flips to Before and back, so the control explains itself */
-    if (reduce || !("IntersectionObserver" in window)) return;
-    var demoed = false;
-    var demo = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (!e.isIntersecting || demoed) return;
-        demoed = true;
-        demo.disconnect();
-        phase.classList.add("demo");
-        setTimeout(function () { set("before"); }, 520);
-        setTimeout(function () { set("after"); }, 1900);
-        setTimeout(function () { phase.classList.remove("demo"); }, 2400);
-      });
-    }, { threshold: 0.35 });
-    demo.observe(phase);
-  });
-
-
-  /* Real numbers only. data/results.json starts empty on purpose: a strip
-     appears for a case the moment someone puts sourced figures in it. */
-  var metricSlots = document.querySelectorAll(".phase-metrics");
-  if (metricSlots.length) {
-    fetch("data/results.json?v=9a97fe4c")
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (data) {
-        if (!data) return;
-        metricSlots.forEach(function (slot) {
-          var entry = data[slot.dataset.case];
-          var rows = entry && entry.metrics;
-          if (!rows || !rows.length) return;
-          slot.innerHTML = rows.map(function (m) {
-            var dir = m.dir === "up" ? "up" : m.dir === "down" ? "down" : "flat";
-            var arrow = m.dir === "up" ? "\u2191" : m.dir === "down" ? "\u2193" : "";
-            var note = m.note ? '<i class="' + dir + '">' + arrow + " " + m.note + "</i>" : "";
-            return '<div class="metric"><b>' + m.value + "</b><span>" + m.label + "</span>" + note + "</div>";
-          }).join("");
-          slot.hidden = false;
-        });
-      })
-      .catch(function () { /* no numbers, no strip */ });
-  }
-
-  /* What the gap is worth, worked out on the visitor's own three numbers.
-     The lift is the median of the measured cases, applied to their revenue —
-     the arithmetic is theirs, so there is nothing to take on trust. */
+  /* Illustrative relative lift, independent of the case studies. */
   var calcSessions = document.getElementById("in-sessions");
   if (calcSessions) {
     var LIFT = 0.13;
@@ -208,43 +93,71 @@
     runCalc();
   }
 
-  /* Reviews come from data/reviews.json. The file starts empty and an empty
-     file hides the whole section: one named seller with a link someone can
-     open is worth more than five anonymous cards nobody can check. */
-  var reviewSlot = document.getElementById("reviews");
-  var reviewSection = document.getElementById("reviews-sec");
-  if (reviewSlot && reviewSection) {
-    fetch("data/reviews.json?v=912fd088")
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (data) {
-        var rows = data && data.reviews;
-        if (!rows || !rows.length) return;
-        reviewSlot.innerHTML = rows.map(function (v) {
-          var n = Math.max(0, Math.min(5, Math.round(Number(v.stars) || 0)));
-          var stars = n
-            ? '<div class="review-stars" aria-label="' + n + ' out of 5">' +
-              new Array(n + 1).join("★") + "</div>"
-            : "";
-          /* most of these arrived over WhatsApp, so there is nothing to link
-             to: the source is stated as plain text rather than faked as one */
-          var src = v.href
-            ? '<a href="' + v.href + '" target="_blank" rel="noopener noreferrer">' +
-              (v.source || "See it") + "</a>"
-            : v.source ? '<span class="review-src">via ' + v.source + "</span>" : "";
-          var face = v.avatar
-            ? '<img class="review-face" src="' + v.avatar + '" alt="" ' +
-              'width="88" height="88" loading="lazy" decoding="async">'
-            : '<span class="review-face review-face-fallback" aria-hidden="true">' +
-              (v.initials || "AS") + "</span>";
-          var role = v.role ? '<span class="review-role">' + v.role + "</span>" : "";
-          return '<article class="review rv in">' + stars + "<q>" + v.quote + "</q>" +
-                 "<footer>" + face + "<div><b>" + v.name + "</b>" + role + src +
-                 "</div></footer></article>";
-        }).join("");
-        reviewSection.hidden = false;
-      })
-      .catch(function () { /* no reviews, no section */ });
+  /* Insert the case files only when their viewer opens. */
+  var viewer = document.querySelector(".report-viewer");
+  if (viewer && viewer.showModal) {
+    var box = viewer.querySelector(".report-scroll");
+    var content = viewer.querySelector(".report-content");
+    var title = viewer.querySelector("h2");
+    var zoom = viewer.querySelector(".report-zoom");
+
+    function setZoom(active) {
+      content.classList.toggle("magnified", active);
+      zoom.textContent = active ? "Fit width" : "Zoom in";
+      zoom.setAttribute("aria-pressed", String(active));
+    }
+    function openStudy(link) {
+      var template = document.getElementById(link.dataset.panels || "");
+      var name = link.dataset.preview;
+      title.textContent = name;
+      content.className = "report-content";
+      content.replaceChildren();
+      if (template) {
+        content.append(template.content.cloneNode(true));
+        content.classList.add(template.id);
+      } else {
+        var image = new Image();
+        image.alt = name;
+        image.src = link.href;
+        content.append(image);
+        if (!link.classList.contains("artwork")) content.classList.add("metrics");
+        if (link.href.includes("caps-design")) content.classList.add("single-cap");
+      }
+      setZoom(false);
+      viewer.showModal();
+      box.scrollTo(0, 0);
+    }
+
+    document.querySelectorAll("[data-preview]").forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        openStudy(link);
+      });
+    });
+    function toggleZoom(event) {
+      var isZoomed = content.classList.contains("magnified");
+      var area = box.getBoundingClientRect();
+      var x = event.target.closest(".report-content") ? event.clientX - area.left : area.width / 2;
+      var y = event.target.closest(".report-content") ? event.clientY - area.top : area.height / 2;
+      var pointX = (box.scrollLeft + x - content.offsetLeft) / content.offsetWidth;
+      var pointY = (box.scrollTop + y - content.offsetTop) / content.offsetHeight;
+      setZoom(!isZoomed);
+      box.scrollTo(content.offsetLeft + pointX * content.offsetWidth - x,
+                   content.offsetTop + pointY * content.offsetHeight - y);
+    }
+    zoom.addEventListener("click", toggleZoom);
+    content.addEventListener("click", function (event) {
+      if (event.target.tagName === "IMG") toggleZoom(event);
+    });
+    box.addEventListener("click", function (event) {
+      if (event.target === box) viewer.close();
+    });
+    viewer.addEventListener("close", function () {
+      content.replaceChildren();
+    });
   }
+
 
   /* accent preview switcher, temporary review tool */
   var sw = document.getElementById("sw");
