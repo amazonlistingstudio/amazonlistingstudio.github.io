@@ -64,7 +64,7 @@
     if (!['page','landing','project_view','report_open'].includes(action)) goal(action,item);
     if (!enabled) return;
     const payload = JSON.stringify({visit,visitor,ref,source,action,item});
-    const post = () => fetch('https://deyarts-crm.vercel.app/api/amazon/visit', {
+    const post = () => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/visit', {
       method:'POST',headers:{'Content-Type':'application/json'},body:payload,
       keepalive:true,credentials:'omit',referrerPolicy:'no-referrer',redirect:'error'
     }).then(r => {if (r.status >= 500) throw Error('retry');});

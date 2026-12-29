@@ -9,7 +9,7 @@
   if (location.origin !== 'https://deyartsdesign.com') return;
   const args = new URLSearchParams(location.search);
   const check = (args.get('src') || args.get('utm_source') || '').toLowerCase() === 'website-check';
-  const count = () => fetch('https://deyarts-crm.vercel.app/api/amazon/open', {
+  const count = () => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open', {
     method:'POST', mode:'cors', body:check ? 'check' : 'home',
     credentials:'omit', referrerPolicy:'no-referrer', redirect:'error', keepalive:true
   }).catch(() => {});
@@ -17,7 +17,7 @@
   else count();
 })();
 </script>
-<script src="analytics.js?v=ca61d2f67"></script>
+<script src="analytics.js?v=8383552ae"></script>
 <link rel="stylesheet" href="analytics.css?v=bcb05b08a">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Andrey — Amazon Listing Designer</title>
@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="css/style.css?v=9670f3b05">
 </head>
 <body>
-<noscript><img hidden alt="" width="1" height="1" crossorigin="anonymous" referrerpolicy="no-referrer" src="https://deyarts-crm.vercel.app/api/amazon/open?page=home"></noscript>
+<noscript><img hidden alt="" width="1" height="1" crossorigin="anonymous" referrerpolicy="no-referrer" src="https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open?page=home"></noscript>
 
 <nav class="nav" id="nav">
   <div class="nav-in">
