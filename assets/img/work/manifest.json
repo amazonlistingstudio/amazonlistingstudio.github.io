@@ -88,22 +88,6 @@
    "before-06.jpg"
   ]
  },
- "pressure-washer": {
-  "slug": "pressure-washer",
-  "main": "01.jpg",
-  "slides": [
-   "02.jpg",
-   "03.jpg",
-   "04.jpg",
-   "05.jpg"
-  ],
-  "before": [
-   "before-02.jpg",
-   "before-03.jpg",
-   "before-04.jpg",
-   "before-05.jpg"
-  ]
- },
  "smartwatch": {
   "slug": "smartwatch",
   "main": "01.jpg",
