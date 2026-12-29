@@ -66,6 +66,14 @@ form.addEventListener('submit',async e=>{
  e.preventDefault();
  if(submit.disabled)return;
  const payload={request:request.value,product:cleanProduct(product.value),email:email.value,company:form.elements.company.value};
+ // Optional attribution. Failure or refusal of analytics must never block a request.
+ try{
+  const context=window.listingAnalytics?.inquiry?.();
+  if(context&&/^[0-9a-f]{32}$/.test(context.visit)&&typeof context.source==='string'){
+   payload.visit=context.visit;
+   payload.source=context.source;
+  }
+ }catch{}
  if(!payload.product){
   product.setCustomValidity('Enter a 10-character ASIN or a full Amazon product URL containing the ASIN.');
   product.reportValidity();return;
