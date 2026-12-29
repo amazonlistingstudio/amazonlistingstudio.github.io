@@ -2,6 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="referrer" content="strict-origin">
+<script src="../analytics.js?v=ca61d2f67"></script>
+<link rel="stylesheet" href="../analytics.css?v=bcb05b08a">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amazon listing images by Andrey</title>
 <meta name="description" content="Amazon listing design for brands and agencies. Explore product galleries and A+ content or send me your ASIN for a listing review.">
@@ -11,7 +14,7 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="/assets/fonts/Cygre-ExtraBold.ttf" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="listing.css?v=d36dd729d">
-<script defer src="listing.js?v=5727cf25e"></script>
+<script defer src="listing.js?v=0fd2472d4"></script>
 </head>
 <body>
 <header><nav class="wrap"><a class="wordmark" style="font-size:clamp(14px,4.35vw,24px);white-space:nowrap" href="/">Andrey</a><a href="#work">Work</a><a href="#services">Services</a><a class="chat" href="https://wa.me/79114595465?text=Hi%20Andrey%2C%20can%20we%20discuss%20an%20Amazon%20listing%3F" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a></nav></header>
@@ -53,11 +56,11 @@
 <div><p class="label"><i></i>Direct to Andrey</p><h2>Send me<br><em>your listing.</em></h2>
 <p class="note" id="explain">I’ll review your images and email you three written suggestions.</p>
 <p class="contact">No ASIN yet? Send your photos or brief via <a href="mailto:hello@deyartsdesign.com">email</a> or <a href="https://wa.me/79114595465?text=Hi%20Andrey%2C%20I%20have%20a%20brief%20for%20a%20new%20product." target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>.</p></div>
-<form id="inquiry" method="post" action="https://deyarts-crm.vercel.app/api/amazon/inquiry">
-<label>I’m interested in<select name="request"><option value="review">Three written suggestions</option><option value="trial">One gallery image</option><option value="agency">A full gallery or partnership</option></select></label>
-<label>Amazon link or ASIN<input type="text" name="product" required maxlength="1500" autocomplete="off" placeholder="B0XXXXXXXX or https://www.amazon.com/dp/…" spellcheck="false"></label>
-<label>Your email<input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@company.com"></label>
-<label hidden aria-hidden="true">Leave blank<input type="text" tabindex="-1" name="company" autocomplete="off"></label>
+<form id="inquiry" class="ym-hide-content ym-disable-keys" method="post" action="https://deyarts-crm.vercel.app/api/amazon/inquiry">
+<label>I’m interested in<select class="ym-disable-keys" name="request"><option value="review">Three written suggestions</option><option value="trial">One gallery image</option><option value="agency">A full gallery or partnership</option></select></label>
+<label>Amazon link or ASIN<input class="ym-disable-keys" type="text" name="product" required maxlength="1500" autocomplete="off" placeholder="B0XXXXXXXX or https://www.amazon.com/dp/…" spellcheck="false"></label>
+<label>Your email<input class="ym-disable-keys" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@company.com"></label>
+<label hidden aria-hidden="true">Leave blank<input class="ym-disable-keys" type="text" tabindex="-1" name="company" autocomplete="off"></label>
 <button class="button" type="submit"><span id="buttonText">Request my review</span><span>↗</span></button>
 <p class="status" role="status" aria-live="polite"></p>
 <a id="draft" hidden href="mailto:hello@deyartsdesign.com">Open an email draft instead ↗</a>
@@ -66,4 +69,10 @@
 </section>
 </main>
 <footer class="wrap"><a href="/" class="wordmark">Andrey</a><a href="mailto:hello@deyartsdesign.com">hello@deyartsdesign.com</a><a href="https://wa.me/79114595465" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></footer>
+<button id="analytics-settings" type="button" hidden>Privacy settings</button>
+<aside id="analytics-choice" role="region" aria-labelledby="analytics-title" hidden>
+  <strong id="analytics-title">Allow analytics and session replay?</strong>
+  <p>I use <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener noreferrer">Yandex Metrica</a> cookies and session replay to improve my portfolio. I can match visits to emails I sent. Form entries stay out of analytics. You can change your choice in the footer.</p>
+  <div><button type="button" data-decline>Decline</button><button type="button" data-accept>Allow</button></div>
+</aside>
 </body></html>

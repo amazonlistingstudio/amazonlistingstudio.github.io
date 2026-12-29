@@ -3,6 +3,10 @@ const form=document.querySelector('#inquiry');
 const {request,product,email}=form.elements;
 const feedback=form.querySelector('.status');
 const draft=document.querySelector('#draft');
+let fallback='';
+draft.addEventListener('click',e=>{
+ if(fallback){e.preventDefault();location.href=fallback}
+});
 const submit=form.querySelector('button');
 const buttonText=document.querySelector('#buttonText');
 const params=new URLSearchParams(location.search);
@@ -61,13 +65,13 @@ function cleanProduct(raw){
 form.addEventListener('submit',async e=>{
  e.preventDefault();
  if(submit.disabled)return;
- const payload={...Object.fromEntries(new FormData(form)),source,product:cleanProduct(product.value)};
+ const payload={...Object.fromEntries(new FormData(form)),source,...window.listingAnalytics?.inquiry(),product:cleanProduct(product.value)};
  if(!payload.product){
   product.setCustomValidity('Enter a 10-character ASIN or a full Amazon product URL containing the ASIN.');
   product.reportValidity();return;
  }
  const subject=request.options[request.selectedIndex].text;
- draft.href='mailto:hello@deyartsdesign.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent('Hi Andrey,\nI’m interested in '+subject+'.\nMy product is '+payload.product+'\nReply to '+email.value);
+ fallback='mailto:hello@deyartsdesign.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent('Hi Andrey,\nI’m interested in '+subject+'.\nMy product is '+payload.product+'\nReply to '+email.value);
  draft.hidden=true;
  form.setAttribute('aria-busy','true');
  for(const field of form.elements)field.disabled=true;
@@ -79,7 +83,8 @@ form.addEventListener('submit',async e=>{
   const result=await fetch(form.action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),credentials:'omit',referrerPolicy:'strict-origin',signal:controller.signal});
   if(!result.ok||!(await result.json()).ok)throw Error('unconfirmed');
   ok=true;
-  feedback.textContent='Thanks! I’ve received your request. I’ll reply to '+payload.email+'.';
+  window.listingAnalytics?.received();
+  feedback.textContent='Thanks! I’ve received your request. I’ll reply by email.';
   buttonText.textContent='Request received';
  }catch{
   feedback.textContent='I couldn’t confirm delivery. Try again or send the details by email.';
