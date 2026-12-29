@@ -28,7 +28,7 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="/assets/fonts/Cygre-ExtraBold.ttf" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="listing.css?v=d36dd729d">
-<script defer src="listing.js?v=0fd2472d4"></script>
+<script defer src="listing.js?v=118bf6322"></script>
 </head>
 <body>
 <noscript><img hidden alt="" width="1" height="1" crossorigin="anonymous" referrerpolicy="no-referrer" src="https://deyarts-crm.vercel.app/api/amazon/open?page=amazon"></noscript>
@@ -71,7 +71,7 @@
 <div><p class="label"><i></i>Direct to Andrey</p><h2>Send me<br><em>your listing.</em></h2>
 <p class="note" id="explain">I’ll review your images and email you three written suggestions.</p>
 <p class="contact">No ASIN yet? Send your photos or brief via <a href="mailto:hello@deyartsdesign.com">email</a> or <a href="https://wa.me/79114595465?text=Hi%20Andrey%2C%20I%20have%20a%20brief%20for%20a%20new%20product." target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>.</p></div>
-<form id="inquiry" class="ym-hide-content ym-disable-keys" method="post" action="https://deyarts-crm.vercel.app/api/amazon/inquiry">
+<form id="inquiry" class="ym-hide-content ym-disable-keys" method="post" action="https://oxtihgkurkozsatjcfbw.supabase.co/functions/v1/amazon-request">
 <label>I’m interested in<select class="ym-disable-keys" name="request"><option value="review">Three written suggestions</option><option value="trial">One gallery image</option><option value="agency">A full gallery or partnership</option></select></label>
 <label>Amazon link or ASIN<input class="ym-disable-keys" type="text" name="product" required maxlength="1500" autocomplete="off" placeholder="B0XXXXXXXX or https://www.amazon.com/dp/…" spellcheck="false"></label>
 <label>Your email<input class="ym-disable-keys" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@company.com"></label>
@@ -79,7 +79,7 @@
 <button class="button" type="submit"><span id="buttonText">Request my review</span><span>↗</span></button>
 <p class="status" role="status" aria-live="polite"></p>
 <a id="draft" hidden href="mailto:hello@deyartsdesign.com">Open an email draft instead ↗</a>
-<p class="fine">Your email and product ID are saved privately so I can reply to this request. No newsletter.</p>
+<p class="fine">Your email, product ID and request type are saved privately so I can reply. No newsletter.</p>
 </form>
 </section>
 </main>

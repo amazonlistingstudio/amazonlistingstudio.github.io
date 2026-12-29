@@ -65,7 +65,7 @@ function cleanProduct(raw){
 form.addEventListener('submit',async e=>{
  e.preventDefault();
  if(submit.disabled)return;
- const payload={...Object.fromEntries(new FormData(form)),source,...window.listingAnalytics?.inquiry(),product:cleanProduct(product.value)};
+ const payload={request:request.value,product:cleanProduct(product.value),email:email.value,company:form.elements.company.value};
  if(!payload.product){
   product.setCustomValidity('Enter a 10-character ASIN or a full Amazon product URL containing the ASIN.');
   product.reportValidity();return;
@@ -80,14 +80,14 @@ form.addEventListener('submit',async e=>{
  const controller=new AbortController();
  const limit=setTimeout(()=>controller.abort(),16000);
  try{
-  const result=await fetch(form.action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),credentials:'omit',referrerPolicy:'strict-origin',signal:controller.signal});
+  const result=await fetch(form.action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),credentials:'omit',redirect:'error',referrerPolicy:'no-referrer',signal:controller.signal});
   if(!result.ok||!(await result.json()).ok)throw Error('unconfirmed');
   ok=true;
-  window.listingAnalytics?.received();
+  try{window.listingAnalytics?.received()}catch{}
   feedback.textContent='Thanks! I’ve received your request. I’ll reply by email.';
   buttonText.textContent='Request received';
  }catch{
-  feedback.textContent='I couldn’t confirm delivery. Try again or send the details by email.';
+  feedback.textContent='I couldn’t confirm delivery. Use the link below to send your request by email.';
   draft.hidden=false;
  }finally{
   clearTimeout(limit);
