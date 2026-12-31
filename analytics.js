@@ -63,12 +63,28 @@
     sent.add(key);
     if (!['page','landing','project_view','report_open'].includes(action)) goal(action,item);
     if (!enabled) return;
-    const payload = JSON.stringify({visit,visitor,ref,source,action,item});
-    const post = () => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/visit', {
-      method:'POST',headers:{'Content-Type':'application/json'},body:payload,
-      keepalive:true,credentials:'omit',referrerPolicy:'no-referrer',redirect:'error'
-    }).then(r => {if (r.status >= 500) throw Error('retry');});
-    post().catch(() => setTimeout(() => { if (active) post().catch(() => sent.delete(key)); }, 1800));
+    // The intake schema accepts project IDs for design events only. Attribute
+    // WhatsApp in Metrica and in the prefilled message, never send a phone or URL.
+    const payload = JSON.stringify({visit,visitor,ref,source,action,item:action === 'whatsapp_click' ? '' : item});
+    const delays = [1600, 7500, 30000];
+    async function post(attempt) {
+      if (!active || session?.visit !== visit || !sent.has(key)) return;
+      try {
+        const r = await fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/visit', {
+          method:'POST',headers:{'Content-Type':'application/json'},body:payload,
+          keepalive:true,credentials:'omit',referrerPolicy:'no-referrer',redirect:'error'
+        });
+        if (r.status === 204) return;
+        if (r.status >= 400 && r.status < 500 && ![408,429].includes(r.status)) {
+          if (session?.visit === visit) sent.delete(key);
+          return;
+        }
+      } catch { /* Transient network interruption. Keep the same event and visit. */ }
+      if (!active || session?.visit !== visit) return;
+      if (attempt < delays.length) setTimeout(() => post(attempt + 1), delays[attempt]);
+      else sent.delete(key);
+    }
+    post(0);
   }
   function start() {
     if (started || !active || document.visibilityState !== 'visible') return;
@@ -112,14 +128,21 @@
           },900));
         }
       },{rootMargin:'-15% 0px -15% 0px'});
-      document.querySelectorAll('#work,#results,#aplus,#request,#contact,.study[id],.caseset[id],.aplus-item[id]').forEach(x=>observer.observe(x));
+      document.querySelectorAll('#work,#results,#aplus,#request,#contact,.study[id],.caseset[id]').forEach(x=>observer.observe(x));
     }
     function click(e) {
       if (!e.isTrusted || !active || !(e.target instanceof Element)) return;
       const a = e.target.closest('a');
-      const project = e.target.closest('.study,.caseset,.aplus-item,#anatomy')?.id || '';
+      const project = e.target.closest('.study,.caseset,#anatomy')?.id ||
+          e.target.closest('#gallery')?.dataset.project || '';
+      const filter = e.target.closest('#work button[data-filter],#aplus button[data-filter]')?.dataset.filter;
+      if (filter && typeof window.ym === 'function') {
+        const key = e.target.closest('#aplus') ? 'aplus_category' : 'portfolio_category';
+        try { window.ym(counter,'params',{[key]:filter}); } catch {}
+      }
       if (a?.protocol === 'mailto:') track('email_click');
-      else if (a?.hostname === 'wa.me') track('whatsapp_click');
+      else if (a?.hostname === 'wa.me') track('whatsapp_click',project);
+      else if (a?.classList.contains('project-cover')) track('case_open',project);
       else if (a?.hasAttribute('data-preview')) track(a.classList.contains('artwork')?'case_open':'report_open',project);
       else if (a?.matches('#work a[href^="/#"]')) track('case_open',a.hash.slice(1));
       else if (e.target.matches('.caseset-grid .zoomer img,.slots .slot-shot img')) track('slide_open',project);
@@ -134,6 +157,7 @@
       if (e.target.matches('#math input[type=range]')) track('calculator_use');
     },true);
     window.listingAnalytics = {
+      gallerySlide(id) { if (id && document.getElementById(id)?.matches('.caseset')) track('slide_open',id); },
       inquiry() {
         if (!active) return {};
         const {visit,source} = current();

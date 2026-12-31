@@ -35,34 +35,6 @@
     items.forEach(function (el) { io.observe(el); });
   }
 
-  /* A+ panels scroll inside themselves, so they get their own visible rail:
-     macOS hides overlay scrollbars at rest and the affordance was being missed */
-  document.querySelectorAll(".aplus-item").forEach(function (item) {
-    var frame = item.querySelector(".aplus-frame");
-    var thumb = item.querySelector(".aplus-rail i");
-    if (!frame || !thumb) return;
-
-    var rail = item.querySelector(".aplus-rail");
-
-    var sync = function () {
-      var travel = frame.scrollHeight - frame.clientHeight;
-      /* the first run happens before the tall image has loaded, when there is
-         nothing to scroll yet; the rail has to come back once there is */
-      rail.style.display = travel <= 0 ? "none" : "";
-      if (travel <= 0) return;
-      var ratio = frame.clientHeight / frame.scrollHeight;
-      var pct = frame.scrollTop / travel;
-      thumb.style.height = Math.max(12, ratio * 100).toFixed(1) + "%";
-      thumb.style.top = (pct * (100 - Math.max(12, ratio * 100))).toFixed(1) + "%";
-      item.classList.toggle("scrolled", frame.scrollTop > 24);
-    };
-
-    frame.addEventListener("scroll", sync, { passive: true });
-    window.addEventListener("resize", sync);
-    frame.querySelectorAll("img").forEach(function (img) { img.addEventListener("load", sync); });
-    sync();
-  });
-
   /* Illustrative relative lift, independent of the case studies. */
   var calcSessions = document.getElementById("in-sessions");
   if (calcSessions) {
@@ -124,7 +96,7 @@
         if (link.href.includes("caps-design")) content.classList.add("single-cap");
       }
       setZoom(false);
-      viewer.showModal();
+      showPortfolioViewer(viewer, link);
       box.scrollTo(0, 0);
     }
 
@@ -181,31 +153,25 @@
 
   /* click any portfolio slide to inspect the full-resolution artwork */
   var zoomImages = Array.prototype.slice.call(document.querySelectorAll(
-    ".caseset-grid .zoomer img, .slots .slot-shot img"
+    ".slots .slot-shot img"
   ));
   if (zoomImages.length) {
-    var lightbox = document.createElement("div");
+    var lightbox = document.createElement("dialog");
     lightbox.className = "slide-lightbox";
     lightbox.setAttribute("role", "dialog");
     lightbox.setAttribute("aria-modal", "true");
     lightbox.setAttribute("aria-label", "Expanded listing slide");
-    lightbox.innerHTML = '<button type="button" aria-label="Close image">\u00d7</button><img alt="">';
+    lightbox.innerHTML = '<button type="button" aria-label="Close image" autofocus>Close <span aria-hidden="true">×</span></button><img alt="">';
     document.body.appendChild(lightbox);
 
     var largeImage = lightbox.querySelector("img");
     var closeButton = lightbox.querySelector("button");
-    var previousFocus = null;
+
 
     var fullSource = function (src) {
       return src.replace(/-sm(?=\.[a-z]+(?:\?|$))/i, "");
     };
-    var closeLightbox = function () {
-      lightbox.classList.remove("is-open");
-      document.body.classList.remove("lightbox-open");
-      if (previousFocus) previousFocus.focus();
-    };
     var openLightbox = function (thumb) {
-      previousFocus = thumb;
       var original = thumb.currentSrc || thumb.src;
       var full = fullSource(original);
       largeImage.alt = thumb.alt || "Expanded listing slide";
@@ -214,9 +180,7 @@
         largeImage.src = original;
       };
       largeImage.src = full;
-      lightbox.classList.add("is-open");
-      document.body.classList.add("lightbox-open");
-      closeButton.focus();
+      showPortfolioViewer(lightbox, thumb);
     };
 
     zoomImages.forEach(function (img) {
@@ -231,12 +195,9 @@
         }
       });
     });
-    closeButton.addEventListener("click", closeLightbox);
+    closeButton.addEventListener("click", function () { lightbox.close(); });
     lightbox.addEventListener("click", function (e) {
-      if (e.target === lightbox) closeLightbox();
-    });
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && lightbox.classList.contains("is-open")) closeLightbox();
+      if (e.target === lightbox) lightbox.close();
     });
   }
 })();

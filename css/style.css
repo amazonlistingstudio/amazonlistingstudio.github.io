@@ -1,10 +1,10 @@
-@font-face{font-family:"Cygre";src:url("../assets/fonts/Cygre-Book.ttf") format("truetype");font-weight:400;font-display:swap}
-@font-face{font-family:"Cygre";src:url("../assets/fonts/Cygre-Medium.ttf") format("truetype");font-weight:500;font-display:swap}
-@font-face{font-family:"Cygre";src:url("../assets/fonts/Cygre-SemiBold.ttf") format("truetype");font-weight:600;font-display:swap}
-@font-face{font-family:"Cygre";src:url("../assets/fonts/Cygre-ExtraBold.ttf") format("truetype");font-weight:800;font-display:swap}
-@font-face{font-family:"Cygre";src:url("../assets/fonts/Cygre-Black.ttf") format("truetype");font-weight:900;font-display:swap}
-@font-face{font-family:"Instrument Serif";src:url("../assets/fonts/InstrumentSerif-Regular.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
-@font-face{font-family:"Instrument Serif";src:url("../assets/fonts/InstrumentSerif-Italic.ttf") format("truetype");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:"Cygre";src:url("../assets/fonts/Cygre-Book.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Cygre";src:url("../assets/fonts/Cygre-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Cygre";src:url("../assets/fonts/Cygre-SemiBold.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Cygre";src:url("../assets/fonts/Cygre-ExtraBold.woff2") format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Cygre";src:url("../assets/fonts/Cygre-Black.woff2") format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url("../assets/fonts/InstrumentSerif-Regular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url("../assets/fonts/InstrumentSerif-Italic.woff2") format("woff2");font-style:italic;font-weight:400;font-display:swap}
 
 :root{
   --bg:#060606;
@@ -415,17 +415,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 }
 .note::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--grey-2);flex:none}
 
-/* A+ content: tall strip in a scrollable frame */
-.aplus{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap)}
-@media(max-width:820px){.aplus{grid-template-columns:1fr}}
-.aplus-frame{
-  border-radius:var(--r-lg);overflow:hidden;background:var(--card);
-  height:clamp(420px,52vw,620px);overflow-y:auto;position:relative;
-}
-.aplus-frame img{width:100%;height:auto;display:block}
-.aplus-frame::-webkit-scrollbar{width:5px}
-.aplus-frame::-webkit-scrollbar-thumb{background:var(--card-3);border-radius:100px}
-
 /* hero: three real square cards instead of the phone */
 .stage-cards{position:relative;display:grid;place-items:center;perspective:1600px}
 .card-hero{
@@ -541,24 +530,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .fan-c{z-index:3;width:52%;transform:rotate(1deg)}
 .fan-r{right:0;transform:rotate(9deg);z-index:2}
 
-/* A+ : одна колонка, крупно, прокрутка видна */
-.aplus{grid-template-columns:1fr;gap:clamp(28px,4vw,56px);max-width:900px;margin-inline:auto}
-.aplus-item{margin:0}
-.aplus-frame{height:clamp(560px,80vh,880px);position:relative;scroll-behavior:smooth}
-.aplus-frame::-webkit-scrollbar{width:8px}
-.aplus-frame::-webkit-scrollbar-track{background:rgba(255,255,255,.05)}
-.aplus-frame::-webkit-scrollbar-thumb{background:var(--accent);border-radius:100px}
-.aplus-frame{scrollbar-color:var(--accent) rgba(255,255,255,.06);scrollbar-width:thin}
-.aplus-hint{
-  position:sticky;bottom:14px;left:50%;transform:translateX(-50%);
-  display:block;width:max-content;z-index:5;pointer-events:none;
-  font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
-  background:var(--accent);color:var(--on-accent);padding:8px 15px;border-radius:100px;
-  transition:opacity .35s;
-}
-.aplus-frame.scrolled .aplus-hint{opacity:0}
-.aplus-item figcaption{padding:16px 4px 0;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--grey-2)}
-
 /* аналитика крупнее: две колонки вместо четырёх */
 .res{grid-template-columns:repeat(2,1fr)}
 @media(max-width:760px){.res{grid-template-columns:1fr}}
@@ -613,13 +584,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .phase[data-state="before"] .ph-before{opacity:1}
 .phase[data-state="before"] .ph-after {opacity:0}
 
-/* A+ : целиком, без внутренней прокрутки */
-.aplus{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(20px,3vw,44px);max-width:none;margin:0}
-@media(max-width:820px){.aplus{grid-template-columns:1fr}}
-.aplus-item{margin:0}
-.aplus-item img{width:100%;height:auto;border-radius:var(--r-lg);display:block}
-.aplus-item figcaption{padding:16px 4px 0;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--grey-2)}
-
 /* портрет: крупно, но в пределах экрана; текст не выдавливаем */
 .hero-portrait{
   width:auto;height:auto;
@@ -672,68 +636,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .phase-hint{display:none}
 }
 
-/* 4. A+ вдвое ниже, прокрутка внутри, край подсвечен */
-.aplus-frame{
-  position:relative;border-radius:var(--r-lg);overflow:hidden auto;background:var(--card);
-  height:clamp(340px,42vh,470px);
-  scrollbar-color:var(--accent) rgba(255,255,255,.08);scrollbar-width:auto;
-}
-.aplus-frame::-webkit-scrollbar{width:11px}
-.aplus-frame::-webkit-scrollbar-track{background:rgba(255,255,255,.07)}
-.aplus-frame::-webkit-scrollbar-thumb{background:var(--accent);border-radius:100px;border:3px solid var(--card)}
-.aplus-item img{border-radius:0}
-.aplus-item{position:relative}
-/* растушёвка снизу: видно, что контент продолжается */
-.aplus-item::after{
-  content:"";position:absolute;left:0;right:11px;bottom:34px;height:70px;pointer-events:none;
-  background:linear-gradient(to bottom,rgba(6,6,6,0),rgba(6,6,6,.92));
-  border-radius:0 0 var(--r-lg) var(--r-lg);
-}
-.aplus-item figcaption{color:var(--accent)}
 .phase-switch{display:flex;align-items:center;gap:0}
-
-/* ---------- v9: A+ выше, прокрутка видна всегда ---------- */
-.aplus-frame{
-  height:clamp(430px,58vh,640px);
-  border-radius:var(--r-lg);overflow:hidden auto;
-  scrollbar-width:none;                 /* прячем системный, рисуем свой */
-}
-.aplus-frame::-webkit-scrollbar{display:none}
-
-/* собственный рельс прокрутки: виден всегда, на маке системный в покое пропадает */
-.aplus-rail{
-  position:absolute;top:14px;bottom:48px;right:12px;width:6px;z-index:4;
-  border-radius:100px;background:rgba(255,255,255,.13);pointer-events:none;
-}
-.aplus-rail i{
-  position:absolute;left:0;right:0;top:0;height:22%;
-  border-radius:100px;background:var(--accent);
-  transition:top .08s linear,height .12s ease;
-}
-
-/* подсказка снизу */
-.aplus-cue{
-  position:absolute;left:50%;bottom:56px;transform:translateX(-50%);z-index:5;
-  display:inline-flex;align-items:center;gap:7px;pointer-events:none;
-  font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
-  background:var(--accent);color:var(--on-accent);padding:9px 17px;border-radius:100px;
-  box-shadow:0 8px 24px rgba(0,0,0,.5);transition:opacity .3s,transform .3s;
-}
-.aplus-cue b{font-size:13px;line-height:1;animation:nudge 1.6s ease-in-out infinite}
-@keyframes nudge{0%,100%{transform:translateY(-2px)}50%{transform:translateY(2px)}}
-.aplus-item.scrolled .aplus-cue{opacity:0;transform:translateX(-50%) translateY(6px)}
-
-/* растушёвка под подсказкой */
-.aplus-item::after{
-  left:0;right:0;bottom:34px;height:110px;
-  background:linear-gradient(to bottom,rgba(6,6,6,0),rgba(6,6,6,.88));
-  transition:opacity .3s;
-}
-.aplus-item.scrolled::after{opacity:.45}
-.aplus-item figcaption{color:var(--grey-2)}
-
-@media(prefers-reduced-motion:reduce){.aplus-cue b{animation:none}}
-
 
 /* section headlines stand on their own without micro-labels */
 .eyebrow{display:none}
@@ -800,7 +703,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 }
 .phase.demo .phase-hint{opacity:1}
 .phase-hint{transition:opacity .3s}
-.aplus-frame{scroll-behavior:auto}
 
 /* full-resolution slide viewer */
 .zoomer,.slot-shot:has(> img){cursor:zoom-in}
@@ -810,7 +712,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
   opacity:0;visibility:hidden;transition:opacity .22s ease,visibility .22s ease;
 }
-.slide-lightbox.is-open{opacity:1;visibility:visible}
+.slide-lightbox[open]{opacity:1;visibility:visible}
+.slide-lightbox:not([open]){display:none}
 .slide-lightbox img{
   display:block;max-width:min(92vw,1254px);max-height:88vh;width:auto;height:auto;
   object-fit:contain;border-radius:clamp(10px,1.4vw,20px);
@@ -823,24 +726,21 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   font:400 28px/1 var(--sans);cursor:pointer;
 }
 .slide-lightbox button:hover{background:var(--accent);color:var(--on-accent)}
-body.lightbox-open{overflow:hidden}
+html:has(.slide-lightbox[open]){overflow:hidden}
 
 /* approved portrait with the listing fan: large, but fully visible in the hero */
-.hero-portrait.hero-portrait-cards{
+.hero-portrait.hero-portrait-studio{
   width:auto;height:min(88vh,820px);max-width:none;max-height:92%;margin:0 3.5% 0 0;
   object-fit:contain;object-position:bottom right;
   -webkit-mask-image:linear-gradient(to bottom,#000 0 91%,transparent 100%);
   mask-image:linear-gradient(to bottom,#000 0 91%,transparent 100%);
 }
 @media(max-width:900px){
-  .hero-portrait.hero-portrait-cards{
+  .hero-portrait.hero-portrait-studio{
     width:auto;height:auto;max-width:min(92vw,520px);max-height:min(58vh,560px);
     margin:0 auto calc(-1 * var(--pad));object-position:bottom center;
   }
 }
-
-/* рельс читается как скроллбар даже без JS: бегунок имеет осмысленный размер сразу */
-.aplus-rail i{height:24%}
 
 /* ---------- v10: портрет ещё крупнее + логотипы маркетплейсов ---------- */
 
@@ -1045,18 +945,6 @@ body.lightbox-open{overflow:hidden}
   text-transform:uppercase;color:var(--accent);width:100%;margin-top:4px;
 }
 
-/* плашка прокрутки A+: ярче и аккуратнее */
-.aplus-cue{
-  bottom:64px;padding:12px 22px;font-size:12px;letter-spacing:.16em;font-weight:600;
-  border-radius:100px;
-  background:var(--accent);color:var(--on-accent);
-  box-shadow:0 10px 30px rgba(0,0,0,.55),
-             0 0 0 6px color-mix(in srgb,var(--accent) 18%,transparent);
-}
-.aplus-cue b{font-size:15px;margin-left:2px}
-.aplus-rail{width:8px;right:14px;background:rgba(255,255,255,.16)}
-.aplus-rail i{box-shadow:0 0 14px color-mix(in srgb,var(--accent) 60%,transparent)}
-
 /* ---------- v15 ---------- */
 
 /* expanded listing cases keep additional slides in a balanced grid */
@@ -1155,7 +1043,7 @@ body.lightbox-open{overflow:hidden}
 /* ---------- v18: keep the complete approved portrait visible ---------- */
 @media(min-width:901px){
   .stage-portrait{top:0;right:0;bottom:0;width:68%;align-items:flex-end}
-  .hero-portrait.hero-portrait-cards{
+  .hero-portrait.hero-portrait-studio{
     width:auto;height:100%;max-width:none;max-height:100%;object-fit:contain;object-position:bottom right;
   }
   .hero .panel:has(.stage-portrait) .hero-grid > div:first-child{max-width:min(52%,600px)}
@@ -1166,7 +1054,7 @@ body.lightbox-open{overflow:hidden}
   .stage-portrait{
     top:0;right:-2.5%;bottom:-34%;width:84%;
   }
-  .hero-portrait.hero-portrait-cards{
+  .hero-portrait.hero-portrait-studio{
     width:auto;height:100%;max-width:none;max-height:none;
   }
   .hero .panel:has(.stage-portrait) .hero-grid > div:first-child{
@@ -1238,38 +1126,6 @@ body.lightbox-open{overflow:hidden}
 @media(max-width:900px){
   .phase-notes .pn:last-child{width:auto;padding:20px 22px}
 }
-
-/* подсказка прокрутки: тёмное стекло вместо яркой таблетки,
-   белый Cygre вместо моноширинного с разрядкой */
-.aplus-cue{
-  bottom:58px;padding:13px 20px 13px 22px;gap:11px;
-  font-family:var(--sans);font-weight:700;font-size:14px;
-  letter-spacing:-.02em;text-transform:none;
-  background:rgba(10,10,10,.72);color:#fff;
-  border:1px solid rgba(255,255,255,.16);
-  backdrop-filter:blur(14px);
-  box-shadow:0 12px 32px rgba(0,0,0,.6);
-}
-/* стрелка — тонкая линия с головкой, а не символ шрифта */
-.aplus-cue b{
-  display:block;width:11px;height:16px;margin:0;font-size:0;position:relative;
-  animation:none;
-}
-.aplus-cue b::before{
-  content:"";position:absolute;left:5px;top:0;width:1.5px;height:11px;
-  background:var(--accent);border-radius:2px;
-}
-.aplus-cue b::after{
-  content:"";position:absolute;left:1.5px;bottom:1px;width:8px;height:8px;
-  border-right:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);
-  transform:rotate(45deg);border-radius:0 0 2px 0;
-}
-.aplus-cue b{animation:slide 1.7s cubic-bezier(.4,0,.2,1) infinite}
-@keyframes slide{
-  0%,100%{transform:translateY(-2px);opacity:.75}
-  50%{transform:translateY(3px);opacity:1}
-}
-@media(prefers-reduced-motion:reduce){.aplus-cue b{animation:none}}
 
 .hero-proof{display:flex;align-items:center;gap:11px;margin-top:26px;font-size:13.5px;color:var(--grey)}
 .hero-proof .stars{color:#F5B301;font-size:15px;letter-spacing:.1em}
@@ -1402,7 +1258,7 @@ body.lightbox-open{overflow:hidden}
     gap:clamp(24px,2.4vw,54px);
   }
   .hero .stage-portrait{inset:0 0 auto auto;width:57%;height:142%;display:block}
-  .hero .hero-portrait.hero-portrait-cards{width:100%;height:100%;margin:0;object-fit:contain;object-position:center top}
+  .hero .hero-portrait.hero-portrait-studio{width:100%;height:100%;margin:0;object-fit:contain;object-position:center top}
   .hero .panel:has(.stage-portrait) .hero-grid > div:first-child{max-width:51%}
   .hero .panel:has(.stage-portrait) .h-xl{font-size:clamp(66px,7.5vw,176px)}
   .hero .markets{width:45%;gap:clamp(20px,2.7vw,60px)}
@@ -1563,7 +1419,7 @@ html:has(.report-viewer[open]){overflow:hidden}
   --secondary:#c6c6c0;
   --anchor-space:clamp(120px,8.5vw,166px);
 }
-#top,.caseset,.study,.sec,.aplus-item{scroll-margin-top:var(--anchor-space)}
+#top,.caseset,.study,.sec{scroll-margin-top:var(--anchor-space)}
 .nav-in{padding-block:clamp(24px,1.85vw,40px);gap:clamp(20px,3vw,60px)}
 .nav .mark{display:flex;flex-direction:column;align-items:flex-start;gap:7px;letter-spacing:.11em;line-height:1.04;font-size:clamp(18px,1.35vw,29px);white-space:nowrap}
 .mark small{font-size:clamp(15px,1vw,22px);font-weight:500;letter-spacing:0;line-height:1.15;color:var(--secondary)}
@@ -1582,7 +1438,7 @@ html:has(.report-viewer[open]){overflow:hidden}
 .sub{max-width:48ch}
 .study-copy p:not(.eyebrow,.reading){max-width:57ch}
 .study-copy p.finding:not(.eyebrow,.reading){font-size:var(--support-size);color:#bdbdb7;margin-top:clamp(16px,1.2vw,27px)}
-.study .reading,.study dl,.experiment a,.caseset-head span,.artwork span,.aplus-cue,.foot-links,.foot small{font-size:var(--support-size)}
+.study .reading,.study dl,.experiment a,.caseset-head span,.artwork span,.foot-links,.foot small{font-size:var(--support-size)}
 .study .reading{font-family:var(--sans);text-transform:none;letter-spacing:0;color:var(--secondary);margin-bottom:8px}
 .study dl div{padding-block:clamp(10px,.72vw,17px)}
 .study dt,.caseset-head span,.foot small,.foot-links{color:var(--secondary)}
@@ -1591,12 +1447,6 @@ html:has(.report-viewer[open]){overflow:hidden}
 .experiment .outcome{font-size:clamp(28px,2.78vw,60px)}
 .artwork span{padding:14px 20px;bottom:18px;right:18px;font-weight:600}
 .caseset-head h3{font-size:clamp(22px,1.8vw,38px)}
-.aplus-item figcaption{font:500 var(--text-size)/1.3 var(--sans);letter-spacing:-.01em;color:var(--white);text-transform:none;padding-top:16px}
-.aplus-item::after{bottom:0}
-.aplus-item{--caption-offset:clamp(48px,2.9vw,66px)}
-.aplus-item .aplus-rail{bottom:calc(var(--caption-offset) + 14px)}
-.aplus-item .aplus-cue{bottom:calc(var(--caption-offset) + 20px)}
-.aplus-item::after{bottom:var(--caption-offset)}
 .calc{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(26px,4vw,85px)}
 .calc-in,.calc-out{min-width:0}
 .calc-in label>span,.calc-gap>span,.calc-row span{
@@ -1659,7 +1509,6 @@ html:has(.report-viewer[open]){overflow:hidden}
   .calc-out{padding:20px}
   .calc-out .btn{padding-inline:16px;width:100%}
   .calc-row{gap:10px}
-  .aplus-item figcaption{font-size:16px}
   #contact .contact-links a{font-size:16px}
   .foot{gap:20px}
   .foot-links{gap:12px 20px}
@@ -1684,7 +1533,7 @@ html:has(.report-viewer[open]){overflow:hidden}
 @media(max-width:900.99px){
   .hero .panel{--inset:clamp(16px,5vw,36px);padding:var(--inset)}
   .hero .stage-portrait{display:flex;pointer-events:none;justify-content:center;align-items:flex-start}
-  .hero .hero-portrait.hero-portrait-cards{width:auto;height:100%;max-width:none;max-height:none;object-position:center top;margin:0}
+  .hero .hero-portrait.hero-portrait-studio{width:auto;height:100%;max-width:none;max-height:none;object-position:center top;margin:0}
   .hero .hero-cta{flex-wrap:nowrap;gap:clamp(8px,2.4vw,14px)}
   .hero-cta .btn{flex:1 1 0;justify-content:center;padding:0 6px;min-height:clamp(46px,12vw,52px);font-size:clamp(14px,4.1vw,17px)}
   .hero-cta .btn-b{border-color:#515255}
@@ -1729,7 +1578,7 @@ html:has(.report-viewer[open]){overflow:hidden}
     -webkit-mask-image:linear-gradient(#000 84%,transparent);
     mask-image:linear-gradient(#000 84%,transparent)
   }
-  .hero .hero-portrait.hero-portrait-cards{height:121%;flex:none}
+  .hero .hero-portrait.hero-portrait-studio{height:121%;flex:none}
   .hero .glow-hero{bottom:22%;right:7%;width:86%;filter:blur(62px);opacity:.19}
   .hero .hero-cta{grid-area:actions;position:relative;z-index:4;margin:0 auto;width:min(100%,410px)}
   .hero .markets{grid-area:platforms;max-width:410px;margin:clamp(16px,4.7vw,24px) auto 0}

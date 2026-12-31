@@ -17,15 +17,18 @@
   else count();
 })();
 </script>
-<script src="analytics.js?v=8383552ae"></script>
+<script src="analytics.js?v=b21e14c16"></script>
 <link rel="stylesheet" href="analytics.css?v=bcb05b08a">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Andrey — Amazon Listing Designer</title>
 <meta name="description" content="I’m Andrey, an Amazon listing designer. I create product images, A+ content and infographics for e-commerce brands.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=9670f3b05">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/Cygre-ExtraBold.woff2">
+<link rel="stylesheet" href="css/style.css?v=1eb0ec741">
+<link rel="stylesheet" href="css/gallery.css?v=682afb531">
 </head>
 <body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><symbol id="whatsapp-icon" viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.3 23.5l6-1.6A11.7 11.7 0 0 0 12 23.3h.1A11.7 11.7 0 0 0 20.5 3.5ZM12 21.3c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.7 9.7 0 1 1 12 21.3Zm5.3-7.3c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2l-.9 1.1c-.2.2-.4.2-.7.1-1.9-.9-3.1-1.7-4.4-3.9-.3-.5.3-.5.9-1.7.1-.2 0-.4 0-.6L8.6 6c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.5c.2.2 2.4 3.7 5.8 5.2 2.2.9 3.1 1 4.2.8 1.3-.2 2.6-1.1 2.9-2.1.4-1 .4-1.8.3-2-.1-.1-.3-.2-.6-.3Z"/></symbol></svg>
 <noscript><img hidden alt="" width="1" height="1" crossorigin="anonymous" referrerpolicy="no-referrer" src="https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open?page=home"></noscript>
 
 <nav class="nav" id="nav">
@@ -34,6 +37,7 @@
     <div class="nav-links">
       <a href="#results">Case studies</a>
       <a href="#work">Work</a>
+      <a href="#aplus">A+ content</a>
       <a href="#process">Process</a>
     </div>
     <a class="btn btn-a btn-sm" href="#contact">Get in touch</a>
@@ -48,8 +52,8 @@
       <span class="glow glow-hero"></span>
 
       <picture class="stage-portrait">
-        <img class="hero-portrait hero-portrait-cards" src="assets/img/hero/portrait-approved-neutral-cutout.png?v=05dd2322"
-             alt="Andrey holding a fan of Amazon listing slides"
+        <img class="hero-portrait hero-portrait-studio" src="assets/img/hero/andrey-portrait-720.webp" srcset="assets/img/hero/andrey-portrait-480.webp 480w, assets/img/hero/andrey-portrait-720.webp 720w, assets/img/hero/andrey-portrait-1024.webp 1024w" sizes="(max-width:659px) 76vw, (max-width:900px) 52vw, (max-width:1440px) 64vw, 1024px"
+             alt="Andrey, Amazon listing designer"
              width="1024" height="1536" fetchpriority="high" decoding="async">
       </picture>
 
@@ -91,51 +95,6 @@
     </div>
   </section>
 
-  <!-- WHAT IT COSTS -->
-  <section class="sec" id="math">
-    <div class="sec-head">
-      <div>
-        <p class="eyebrow">The cost of a flat gallery</p>
-        <h2 class="h-lg">What if more visitors<br><span class="it">placed an order?</span></h2>
-      </div>
-    </div>
-
-    <div class="calc panel">
-      <div class="calc-in">
-        <label>
-          <span>Monthly sessions<b id="c-sessions">8,000</b></span>
-          <input type="range" id="in-sessions" min="500" max="60000" step="500" value="8000" aria-label="Monthly sessions">
-        </label>
-        <label>
-          <span>Current conversion<b id="c-cvr">9.0%</b></span>
-          <input type="range" id="in-cvr" min="20" max="250" step="5" value="90" aria-label="Current conversion rate">
-        </label>
-        <label>
-          <span>Average order value<b id="c-price">$34</b></span>
-          <input type="range" id="in-price" min="8" max="250" step="1" value="34" aria-label="Average order value">
-        </label>
-        <p class="calc-note">This example assumes a <b>13% relative increase</b> in conversion. Traffic and average order value stay the same.</p>
-      </div>
-
-      <div class="calc-out">
-        <div class="calc-row">
-          <span>Current monthly revenue</span>
-          <b id="o-now">$24,480</b>
-        </div>
-        <div class="calc-row">
-          <span>With 13% higher conversion</span>
-          <b id="o-after">$27,662</b>
-        </div>
-        <div class="calc-gap">
-          <span>Potential monthly increase</span>
-          <b id="o-gap">$3,182</b>
-          <em id="o-year">$38,189 a year</em>
-        </div>
-        <a class="btn btn-a" href="#contact">Review my listing &#8594;</a>
-      </div>
-    </div>
-  </section>
-
   <!-- RESULTS -->
   <section class="sec" id="results">
     <div class="sec-head sec-head-mid">
@@ -148,7 +107,7 @@
 
     <article class="study rv" id="rowenta">
       <a class="artwork" href="assets/img/studies/rowenta-design.webp" data-preview="Rowenta · Premium A+" data-panels="rowenta-panels">
-        <img src="assets/img/studies/rowenta-design.webp" alt="Rowenta robot vacuum navigation lines and app controls in its Premium A+ layout" width="1830" height="1487" loading="lazy">
+        <img src="assets/img/studies/rowenta-design-preview.webp" decoding="async" alt="Rowenta robot vacuum navigation lines and app controls in its Premium A+ layout" width="1830" height="1487" loading="lazy">
         <span>View A+ design ↗</span>
       </a>
       <div class="study-copy">
@@ -159,13 +118,13 @@
         <div class="outcome">1.21% <span>→</span> <b>1.89%</b></div>
         <dl><div><dt>Units sold</dt><dd>28 → 43</dd></div><div><dt>Additional sales</dt><dd>€4,068</dd></div></dl>
         <p class="finding">Amazon gave the new layout a 95% probability of outperforming the original.</p>
-        <div class="citations"><a class="btn btn-b" href="assets/img/studies/rowenta-report.webp" data-preview="Rowenta Amazon A/B test report">View A/B report ↗</a></div>
+        <div class="citations"><a class="btn btn-a project-message" href="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20Rowenta%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20" target="_blank" rel="noopener noreferrer" data-contact="whatsapp"><svg width="20" height="20" aria-hidden="true"><use href="#whatsapp-icon"/></svg>WhatsApp Andrey</a><a class="btn btn-b" href="assets/img/studies/rowenta-report.webp" data-preview="Rowenta Amazon A/B test report">View A/B report ↗</a></div>
       </div>
     </article>
 
     <article class="study rv" id="jusspray">
       <a class="artwork long-art" href="assets/img/studies/jusspray-long.webp" data-preview="JusSpray · Premium A+">
-        <img src="assets/img/studies/jusspray-design.webp" alt="JusSpray bottle, application instructions and skincare routine" loading="lazy">
+        <img src="assets/img/studies/jusspray-design-preview.webp" decoding="async" alt="JusSpray bottle, application instructions and skincare routine" loading="lazy">
         <span>View full design ↗</span>
       </a>
       <div class="study-copy">
@@ -176,14 +135,14 @@
         <div class="outcome">8.72% <span>→</span> <b>24.14%</b></div>
         <dl><div><dt>Sessions</dt><dd>1,685 → 2,001</dd></div><div><dt>Units ordered</dt><dd>147 → 483</dd></div></dl>
         <p class="finding">November to December 2025. The average selling price also changed, so the report can’t isolate the effect of the design.</p>
-        <div class="citations"><a class="btn btn-b" href="assets/img/studies/jusspray-report.webp" data-preview="JusSpray monthly Amazon sales and traffic report">View sales report ↗</a></div>
+        <div class="citations"><a class="btn btn-a project-message" href="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20JusSpray%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20" target="_blank" rel="noopener noreferrer" data-contact="whatsapp"><svg width="20" height="20" aria-hidden="true"><use href="#whatsapp-icon"/></svg>WhatsApp Andrey</a><a class="btn btn-b" href="assets/img/studies/jusspray-report.webp" data-preview="JusSpray monthly Amazon sales and traffic report">View sales report ↗</a></div>
       </div>
     </article>
 
     <article class="study rv" id="water-bargain">
       <div class="water-art">
-        <a class="artwork" href="assets/img/studies/caps-design.webp" data-preview="Water Bargain · Main image"><img src="assets/img/studies/caps-design.webp" loading="lazy" alt="Blue cap, pull tab and bottle neck shown together"><span>Main image ↗</span></a>
-        <a class="artwork" href="assets/img/studies/gallery-design.webp" data-preview="Water Bargain · Gallery" data-panels="water-panels"><img src="assets/img/studies/gallery-design.webp" loading="lazy" alt="Water Bargain gallery showing the seal, fit and cap removal"><span>View gallery ↗</span></a>
+        <a class="artwork" href="assets/img/studies/caps-design.webp" data-preview="Water Bargain · Main image"><img src="assets/img/studies/caps-design-preview.webp" decoding="async" loading="lazy" alt="Blue cap, pull tab and bottle neck shown together"><span>Main image ↗</span></a>
+        <a class="artwork" href="assets/img/studies/gallery-design.webp" data-preview="Water Bargain · Gallery" data-panels="water-panels"><img src="assets/img/studies/gallery-design-preview.webp" decoding="async" loading="lazy" alt="Water Bargain gallery showing the seal, fit and cap removal"><span>View gallery ↗</span></a>
       </div>
       <div class="study-copy">
         <p class="eyebrow">Two Amazon A/B tests</p>
@@ -200,12 +159,13 @@
           <p>69 → 86 units sold · <a href="assets/img/studies/gallery-report.webp" data-preview="Water Bargain gallery A/B test report">View report ↗</a></p>
         </div>
         <p class="finding">Amazon estimated a 65% and 67% chance of a win, respectively. Neither test had a clear winner.</p>
+        <div class="citations"><a class="btn btn-a project-message" href="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20Water%20Bargain%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20" target="_blank" rel="noopener noreferrer" data-contact="whatsapp"><svg width="20" height="20" aria-hidden="true"><use href="#whatsapp-icon"/></svg>WhatsApp Andrey</a></div>
       </div>
     </article>
 
     <article class="study rv" id="chamaki">
       <a class="artwork" href="assets/img/studies/matcha-aplus-1.webp" data-preview="CHAMAKI · Gallery and A+" data-panels="matcha-panels">
-        <img src="assets/img/studies/matcha-aplus-1.webp" width="1024" height="587" loading="lazy" alt="CHAMAKI ceremonial matcha and a bowl of freshly whisked tea">
+        <img src="assets/img/studies/matcha-aplus-1-preview.webp" decoding="async" width="1024" height="587" loading="lazy" alt="CHAMAKI ceremonial matcha and a bowl of freshly whisked tea">
         <span>View gallery &amp; A+ ↗</span>
       </a>
       <div class="study-copy">
@@ -216,287 +176,366 @@
         <div class="outcome">0.16% <span>→</span> <b>0.56%</b></div>
         <dl><div><dt>Conversion rate</dt><dd>3.1% → 7.2%</dd></div><div><dt>Purchases</dt><dd>6 → 41</dd></div></dl>
         <p class="finding">Several parts of the listing changed at once. The figures reflect the combined update.</p>
-        <div class="citations"><a class="btn btn-b" href="assets/img/studies/chamaki-report.webp" data-preview="CHAMAKI campaign summary">View results ↗</a></div>
+        <div class="citations"><a class="btn btn-a project-message" href="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20CHAMAKI%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20" target="_blank" rel="noopener noreferrer" data-contact="whatsapp"><svg width="20" height="20" aria-hidden="true"><use href="#whatsapp-icon"/></svg>WhatsApp Andrey</a><a class="btn btn-b" href="assets/img/studies/chamaki-report.webp" data-preview="CHAMAKI campaign summary">View results ↗</a></div>
       </div>
     </article>
   </section>
 
   <!-- WORK -->
-  <section class="sec" id="work">
+  <section class="sec" id="work" aria-labelledby="portfolio-title">
     <div class="sec-head">
       <div>
         <p class="eyebrow">Selected work</p>
-        <h2 class="h-lg">One product.<br>The whole <span class="it">set.</span></h2>
+        <h2 class="h-lg" id="portfolio-title">One product.<br>The whole <span class="it">set.</span></h2>
       </div>
+      <a class="collection-link" href="#aplus">A+ content ↓</a>
     </div>
-
-    <article class="caseset rv" id="smartwatch" aria-labelledby="smartwatch-title">
-      <header class="caseset-head"><h3 id="smartwatch-title">Smartwatch</h3><span>Wearables</span></header>
-      <div class="caseset-grid images-6">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot shot-cover" src="assets/img/work/smartwatch/01.webp?v=555c760f" alt="Smartwatch main image" width="1200" height="1200"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/smartwatch/02-sm.webp?v=87478035" alt="Smartwatch listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/smartwatch/03-sm.webp?v=1a5b769c" alt="Smartwatch listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/smartwatch/04-sm.webp?v=06f5e802" alt="Smartwatch listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/smartwatch/05-sm.webp?v=f803314e" alt="Smartwatch listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/smartwatch/06-sm.webp?v=72468d1b" alt="Smartwatch listing slide" width="620" height="620"></div>
-      </div>
-    </article>
-
-    <article class="caseset rv" id="geemy-crimper" aria-labelledby="geemy-crimper-title">
-      <header class="caseset-head"><h3 id="geemy-crimper-title">Hair crimper</h3><span>Beauty</span></header>
-      <div class="caseset-grid images-6">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot shot-cover" src="assets/img/work/geemy-crimper/01.webp?v=942af960" alt="Hair crimper main image" width="1200" height="1200"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/geemy-crimper/02-sm.webp?v=7cd16ba4" alt="Hair crimper listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/geemy-crimper/03-sm.webp?v=d6725ab6" alt="Hair crimper listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/geemy-crimper/04-sm.webp?v=f5f4e3a0" alt="Hair crimper listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/geemy-crimper/05-sm.webp?v=3e3d8d37" alt="Hair crimper listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/geemy-crimper/06-sm.webp?v=e32936ed" alt="Hair crimper listing slide" width="620" height="620"></div>
-      </div>
-    </article>
-
-    <article class="caseset rv" id="pathlight" aria-labelledby="pathlight-title">
-      <header class="caseset-head"><h3 id="pathlight-title">Rechargeable work light</h3><span>Outdoor</span></header>
-      <div class="caseset-grid images-8">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot shot-cover" src="assets/img/work/pathlight/01-cover.jpg?v=74907567" alt="Rechargeable work light Amazon main image" width="1254" height="1254"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/pathlight/02-power-bank-sm.jpg?v=5862318b" alt="Work light power bank feature" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/pathlight/03-magnet-sm.jpg?v=ce47f010" alt="Work light magnetic mounting" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/pathlight/04-nine-modes-sm.jpg?v=ecc3f5b0" alt="Work light nine lighting modes" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/pathlight/05-beam-range-sm.jpg?v=54db80b1" alt="Work light beam range" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/pathlight/06-ip65-sm.jpg?v=34450d83" alt="Work light IP65 protection" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/pathlight/07-controls-sm.jpg?v=48843ff4" alt="Work light controls" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/pathlight/08-specifications-sm.jpg?v=3c1de2e7" alt="Work light specifications" width="620" height="620"></div>
-      </div>
-    </article>
-
-    <article class="caseset rv" id="laptop" aria-labelledby="laptop-title">
-      <header class="caseset-head"><h3 id="laptop-title">15.6-inch laptop</h3><span>Tech</span></header>
-      <div class="caseset-grid images-8">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot shot-cover" src="assets/img/work/laptop/01-cover.jpg?v=29e6d268" alt="Laptop Amazon main image" width="1254" height="1254"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/laptop/02-specifications-sm.jpg?v=cf4f1e57" alt="Laptop specifications" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/laptop/03-display-sm.jpg?v=8ddbb17c" alt="Laptop display feature" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/laptop/04-keyboard-sm.jpg?v=b7f6f9ca" alt="Laptop keyboard feature" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/laptop/05-hinge-180-sm.jpg?v=a7d9df22" alt="Laptop 180 degree hinge" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/laptop/06-battery-sm.jpg?v=07c531d1" alt="Laptop battery feature" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/laptop/07-ports-sm.jpg?v=21941f32" alt="Laptop ports" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/laptop/08-size-weight-sm.jpg?v=89848403" alt="Laptop size and weight" width="620" height="620"></div>
-      </div>
-    </article>
-
-    <article class="caseset rv" id="christmas-garland" aria-labelledby="christmas-garland-title">
-      <header class="caseset-head"><h3 id="christmas-garland-title">Christmas garland</h3><span>Seasonal</span></header>
-      <div class="caseset-grid images-6">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot shot-cover" src="assets/img/work/christmas-garland/01.webp?v=c9a21ad7" alt="Christmas garland main image" width="1200" height="1200"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/christmas-garland/02-sm.webp?v=ddd2edbb" alt="Christmas garland listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/christmas-garland/03-sm.webp?v=e61a9f95" alt="Christmas garland listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/christmas-garland/04-sm.webp?v=104cb6e6" alt="Christmas garland listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/christmas-garland/05-sm.webp?v=2bece7af" alt="Christmas garland listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/christmas-garland/06-sm.webp?v=eeba14ea" alt="Christmas garland listing slide" width="620" height="620"></div>
-      </div>
-    </article>
-
-    <article class="caseset rv" id="mens-accessories" aria-labelledby="mens-accessories-title">
-      <header class="caseset-head"><h3 id="mens-accessories-title">Men's accessory set</h3><span>Accessories</span></header>
-      <div class="caseset-grid images-6">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot shot-cover" src="assets/img/work/mens-accessories/01.webp?v=24c9cd9d" alt="Men&#x27;s accessory set main image" width="1200" height="1200"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/mens-accessories/02-sm.webp?v=24676294" alt="Men&#x27;s accessory set listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/mens-accessories/03-sm.webp?v=3a0b2c97" alt="Men&#x27;s accessory set listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/mens-accessories/04-sm.webp?v=552ad54b" alt="Men&#x27;s accessory set listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/mens-accessories/05-sm.webp?v=2fd38621" alt="Men&#x27;s accessory set listing slide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/mens-accessories/06-sm.webp?v=145c44d6" alt="Men&#x27;s accessory set listing slide" width="620" height="620"></div>
-      </div>
-    </article>
-    <article class="caseset rv" id="biodance" aria-labelledby="biodance-title">
-      <header class="caseset-head"><h3 id="biodance-title">BIODANCE</h3><span>Hydrogel mask</span></header>
-      <div class="caseset-grid images-6">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot shot-cover" src="assets/img/work/beauty/biodance/01.webp" alt="BIODANCE hydrogel mask — pack" width="1200" height="1200"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/biodance/02-sm.webp" alt="BIODANCE hydrogel mask — mask as it sets" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/biodance/03-sm.webp" alt="BIODANCE hydrogel mask — mask texture" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/biodance/04-sm.webp" alt="BIODANCE hydrogel mask — fit" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/biodance/05-sm.webp" alt="BIODANCE hydrogel mask — hydration guide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/biodance/06-sm.webp" alt="BIODANCE hydrogel mask — range comparison" width="620" height="620"></div>
-      </div>
-    </article>
-
-    <article class="caseset rv" id="mugler" aria-labelledby="mugler-title">
-      <header class="caseset-head"><h3 id="mugler-title">Mugler Angel</h3><span>Fragrance</span></header>
-      <div class="caseset-grid images-6">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot shot-cover" src="assets/img/work/beauty/mugler/01.webp" alt="Mugler Angel fragrance — star bottle" width="1200" height="1200"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/mugler/02-sm.webp" alt="Mugler Angel fragrance — fragrance notes" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/mugler/03-sm.webp" alt="Mugler Angel fragrance — refill" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/mugler/04-sm.webp" alt="Mugler Angel fragrance — scale in hand" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/mugler/05-sm.webp" alt="Mugler Angel fragrance — box" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/mugler/06-sm.webp" alt="Mugler Angel fragrance — collection" width="620" height="620"></div>
-      </div>
-    </article>
-
-    <article class="caseset rv" id="ouai" aria-labelledby="ouai-title">
-      <header class="caseset-head"><h3 id="ouai-title">OUAI</h3><span>Leave-in conditioner</span></header>
-      <div class="caseset-grid images-6">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot shot-cover" src="assets/img/work/beauty/ouai/01.webp" alt="OUAI leave-in conditioner — bottle" width="1200" height="1200"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/ouai/02-sm.webp" alt="OUAI leave-in conditioner — how to apply" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/ouai/03-sm.webp" alt="OUAI leave-in conditioner — hair texture" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/ouai/04-sm.webp" alt="OUAI leave-in conditioner — detangling" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/ouai/05-sm.webp" alt="OUAI leave-in conditioner — ingredients" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/ouai/06-sm.webp" alt="OUAI leave-in conditioner — spray in use" width="620" height="620"></div>
-      </div>
-    </article>
-
-    <article class="caseset rv" id="polo-red" aria-labelledby="polo-red-title">
-      <header class="caseset-head"><h3 id="polo-red-title">Polo Red</h3><span>Fragrance</span></header>
-      <div class="caseset-grid images-6">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot shot-cover" src="assets/img/work/beauty/polo-red/01.webp" alt="Polo Red fragrance — bottle" width="1200" height="1200"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/polo-red/02-sm.webp" alt="Polo Red fragrance — scent story" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/polo-red/03-sm.webp" alt="Polo Red fragrance — scale in hand" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/polo-red/04-sm.webp" alt="Polo Red fragrance — edition guide" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/polo-red/05-sm.webp" alt="Polo Red fragrance — comparison" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/polo-red/06-sm.webp" alt="Polo Red fragrance — packaging" width="620" height="620"></div>
-      </div>
-    </article>
-
-    <article class="caseset rv" id="joseon" aria-labelledby="joseon-title">
-      <header class="caseset-head"><h3 id="joseon-title">Beauty of Joseon</h3><span>Double cleansing</span></header>
-      <div class="caseset-grid images-6">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot shot-cover" src="assets/img/work/beauty/joseon/01.webp" alt="Beauty of Joseon double cleansing — cleansing set" width="1200" height="1200"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/joseon/02-sm.webp" alt="Beauty of Joseon double cleansing — duo overview" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/joseon/03-sm.webp" alt="Beauty of Joseon double cleansing — cleansing oil" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/joseon/04-sm.webp" alt="Beauty of Joseon double cleansing — gel cleanser" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/joseon/05-sm.webp" alt="Beauty of Joseon double cleansing — comparison" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/joseon/06-sm.webp" alt="Beauty of Joseon double cleansing — application order" width="620" height="620"></div>
-      </div>
-    </article>
-
-    <article class="caseset rv" id="lancome" aria-labelledby="lancome-title">
-      <header class="caseset-head"><h3 id="lancome-title">Lancôme</h3><span>Fragrance</span></header>
-      <div class="caseset-grid images-6">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot shot-cover" src="assets/img/work/beauty/lancome/01.webp" alt="Lancôme fragrance — bottle" width="1200" height="1200"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/lancome/02-sm.webp" alt="Lancôme fragrance — floral notes" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/lancome/03-sm.webp" alt="Lancôme fragrance — edition comparison" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/lancome/04-sm.webp" alt="Lancôme fragrance — fragrance composition" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/lancome/05-sm.webp" alt="Lancôme fragrance — scale in hand" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/lancome/06-sm.webp" alt="Lancôme fragrance — collection" width="620" height="620"></div>
-      </div>
-    </article>
-
-    <article class="caseset rv" id="medicube" aria-labelledby="medicube-title">
-      <header class="caseset-head"><h3 id="medicube-title">medicube</h3><span>Peptide serum</span></header>
-      <div class="caseset-grid images-6">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot shot-cover" src="assets/img/work/beauty/medicube/01.webp" alt="medicube peptide serum — bottle" width="1200" height="1200"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/medicube/02-sm.webp" alt="medicube peptide serum — serum texture" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/medicube/03-sm.webp" alt="medicube peptide serum — application" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/medicube/04-sm.webp" alt="medicube peptide serum — formula overview" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/medicube/05-sm.webp" alt="medicube peptide serum — ingredients" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/medicube/06-sm.webp" alt="medicube peptide serum — routine" width="620" height="620"></div>
-      </div>
-    </article>
-
-    <article class="caseset rv" id="eadem" aria-labelledby="eadem-title">
-      <header class="caseset-head"><h3 id="eadem-title">EADEM</h3><span>Lip balm</span></header>
-      <div class="caseset-grid images-6">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot shot-cover" src="assets/img/work/beauty/eadem/01.webp" alt="EADEM lip balm — tube" width="1200" height="1200"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/eadem/02-sm.webp" alt="EADEM lip balm — finish" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/eadem/03-sm.webp" alt="EADEM lip balm — applicator" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/eadem/04-sm.webp" alt="EADEM lip balm — shade on lips" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/eadem/05-sm.webp" alt="EADEM lip balm — application" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/eadem/06-sm.webp" alt="EADEM lip balm — shade guide" width="620" height="620"></div>
-      </div>
-    </article>
-
-    <article class="caseset rv" id="sol-de-janeiro" aria-labelledby="sol-de-janeiro-title">
-      <header class="caseset-head"><h3 id="sol-de-janeiro-title">Sol de Janeiro Cheirosa 40</h3><span>Body care</span></header>
-      <div class="caseset-grid images-6">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/sol-de-janeiro/01.webp" alt="Sol de Janeiro Cheirosa 40 — Mist and balm set" width="1200" height="1200"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/sol-de-janeiro/02-sm.webp" alt="Sol de Janeiro Cheirosa 40 — Balm texture" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/sol-de-janeiro/03-sm.webp" alt="Sol de Janeiro Cheirosa 40 — Mist and balm pairing" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/sol-de-janeiro/04-sm.webp" alt="Sol de Janeiro Cheirosa 40 — Product on skin" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/sol-de-janeiro/05-sm.webp" alt="Sol de Janeiro Cheirosa 40 — How to layer the two products" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/sol-de-janeiro/06-sm.webp" alt="Sol de Janeiro Cheirosa 40 — Scent notes" width="620" height="620"></div>
-      </div>
-    </article>
-
-    <article class="caseset rv" id="torriden" aria-labelledby="torriden-title">
-      <header class="caseset-head"><h3 id="torriden-title">Torriden DIVE IN</h3><span>Hyaluronic acid serum</span></header>
-      <div class="caseset-grid images-6">
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/torriden/01.webp" alt="Torriden DIVE IN — Serum on white" width="1200" height="1200"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/torriden/02-sm.webp" alt="Torriden DIVE IN — Serum overview" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/torriden/03-sm.webp" alt="Torriden DIVE IN — Dropper and texture" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/torriden/04-sm.webp" alt="Torriden DIVE IN — Hydration study" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/torriden/05-sm.webp" alt="Torriden DIVE IN — How to use the serum" width="620" height="620"></div>
-        <div class="zoomer"><img loading="lazy" decoding="async" class="shot" src="assets/img/work/beauty/torriden/06-sm.webp" alt="Torriden DIVE IN — Product range" width="620" height="620"></div>
-      </div>
-    </article>
-
+    <div class="project-filters" role="group" aria-label="Filter work by category" hidden>
+      <button type="button" aria-pressed="true" data-filter="all">All <span>16</span></button>
+      <button type="button" aria-pressed="false" data-filter="skincare">Skin &amp; body <span>6</span></button>
+      <button type="button" aria-pressed="false" data-filter="fragrance">Fragrance <span>3</span></button>
+      <button type="button" aria-pressed="false" data-filter="hair">Hair care <span>2</span></button>
+      <button type="button" aria-pressed="false" data-filter="tech">Tech <span>2</span></button>
+      <button type="button" aria-pressed="false" data-filter="home">Home &amp; outdoor <span>2</span></button>
+      <button type="button" aria-pressed="false" data-filter="accessories">Accessories <span>1</span></button>
+    </div>
+    <p class="filter-state" role="status"></p>
+    <div class="project-grid">
+      <article class="caseset" id="smartwatch" data-category="tech" aria-labelledby="smartwatch-title">
+        <a class="project-cover" href="assets/img/work/smartwatch/01.webp?v=60f02eec5" aria-haspopup="dialog" aria-labelledby="smartwatch-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20Smartwatch%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/smartwatch.webp?v=552de2840" alt="Smartwatch main image" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="smartwatch-title">Smartwatch</h3>
+          <span>Wearables</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/smartwatch.webp?v=552de2840" data-full="assets/img/work/smartwatch/01.webp?v=60f02eec5" alt="Smartwatch main image">
+          <img src="assets/img/work/smartwatch/02-sm.webp?v=5dc43b7d5" data-full="assets/img/work/smartwatch/02.webp?v=a223156d5" alt="Smartwatch listing slide">
+          <img src="assets/img/work/smartwatch/03-sm.webp?v=ca238487f" data-full="assets/img/work/smartwatch/03.webp?v=0594fa6b1" alt="Smartwatch listing slide">
+          <img src="assets/img/work/smartwatch/04-sm.webp?v=8bf000b84" data-full="assets/img/work/smartwatch/04.webp?v=179128186" alt="Smartwatch listing slide">
+          <img src="assets/img/work/smartwatch/05-sm.webp?v=03df88bcb" data-full="assets/img/work/smartwatch/05.webp?v=034f01785" alt="Smartwatch listing slide">
+          <img src="assets/img/work/smartwatch/06-sm.webp?v=2b27f7198" data-full="assets/img/work/smartwatch/06.webp?v=1460aa1dd" alt="Smartwatch listing slide">
+        </template>
+      </article>
+      <article class="caseset" id="biodance" data-category="skincare" aria-labelledby="biodance-title">
+        <a class="project-cover" href="assets/img/work/beauty/biodance/01.webp?v=ac77899eb" aria-haspopup="dialog" aria-labelledby="biodance-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20BIODANCE%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/biodance.webp?v=827048b11" alt="BIODANCE hydrogel mask — pack" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="biodance-title">BIODANCE</h3>
+          <span>Hydrogel mask</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/biodance.webp?v=827048b11" data-full="assets/img/work/beauty/biodance/01.webp?v=ac77899eb" alt="BIODANCE hydrogel mask — pack">
+          <img src="assets/img/work/beauty/biodance/02-sm.webp?v=3780eebf1" data-full="assets/img/work/beauty/biodance/02.webp?v=38fc2da33" alt="BIODANCE hydrogel mask — mask as it sets">
+          <img src="assets/img/work/beauty/biodance/03-sm.webp?v=d6cd2f2a0" data-full="assets/img/work/beauty/biodance/03.webp?v=cf7fc0285" alt="BIODANCE hydrogel mask — mask texture">
+          <img src="assets/img/work/beauty/biodance/04-sm.webp?v=31f2929a9" data-full="assets/img/work/beauty/biodance/04.webp?v=12990009e" alt="BIODANCE hydrogel mask — fit">
+          <img src="assets/img/work/beauty/biodance/05-sm.webp?v=21f67b13e" data-full="assets/img/work/beauty/biodance/05.webp?v=6c63b615d" alt="BIODANCE hydrogel mask — hydration guide">
+          <img src="assets/img/work/beauty/biodance/06-sm.webp?v=03944e86a" data-full="assets/img/work/beauty/biodance/06.webp?v=babbd0043" alt="BIODANCE hydrogel mask — range comparison">
+        </template>
+      </article>
+      <article class="caseset" id="mugler" data-category="fragrance" aria-labelledby="mugler-title">
+        <a class="project-cover" href="assets/img/work/beauty/mugler/01.webp?v=29dc7274f" aria-haspopup="dialog" aria-labelledby="mugler-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20Mugler%20Angel%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/mugler.webp?v=05b605d3b" alt="Mugler Angel fragrance — star bottle" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="mugler-title">Mugler Angel</h3>
+          <span>Fragrance</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/mugler.webp?v=05b605d3b" data-full="assets/img/work/beauty/mugler/01.webp?v=29dc7274f" alt="Mugler Angel fragrance — star bottle">
+          <img src="assets/img/work/beauty/mugler/02-sm.webp?v=cc8d825bd" data-full="assets/img/work/beauty/mugler/02.webp?v=f00fd5517" alt="Mugler Angel fragrance — fragrance notes">
+          <img src="assets/img/work/beauty/mugler/03-sm.webp?v=b372256b0" data-full="assets/img/work/beauty/mugler/03.webp?v=94d499938" alt="Mugler Angel fragrance — refill">
+          <img src="assets/img/work/beauty/mugler/04-sm.webp?v=2ca009eb2" data-full="assets/img/work/beauty/mugler/04.webp?v=6aab7d449" alt="Mugler Angel fragrance — scale in hand">
+          <img src="assets/img/work/beauty/mugler/05-sm.webp?v=06c8e370f" data-full="assets/img/work/beauty/mugler/05.webp?v=39e159f1a" alt="Mugler Angel fragrance — box">
+          <img src="assets/img/work/beauty/mugler/06-sm.webp?v=efbd0d514" data-full="assets/img/work/beauty/mugler/06.webp?v=f306ef167" alt="Mugler Angel fragrance — collection">
+        </template>
+      </article>
+      <article class="caseset" id="pathlight" data-category="home" aria-labelledby="pathlight-title">
+        <a class="project-cover" href="assets/img/work/pathlight/01-cover.jpg?v=62fb61412" aria-haspopup="dialog" aria-labelledby="pathlight-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20Rechargeable%20work%20light%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/pathlight.webp?v=3cfde6944" alt="Rechargeable work light Amazon main image" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="pathlight-title">Rechargeable work light</h3>
+          <span>Outdoor</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/pathlight.webp?v=3cfde6944" data-full="assets/img/work/pathlight/01-cover.jpg?v=62fb61412" alt="Rechargeable work light Amazon main image">
+          <img src="assets/img/work/pathlight/02-power-bank-sm.jpg?v=6c8bcef67" data-full="assets/img/work/pathlight/02-power-bank.jpg?v=76475655b" alt="Work light power bank feature">
+          <img src="assets/img/work/pathlight/03-magnet-sm.jpg?v=0872cd769" data-full="assets/img/work/pathlight/03-magnet.jpg?v=eaa8d504f" alt="Work light magnetic mounting">
+          <img src="assets/img/work/pathlight/04-nine-modes-sm.jpg?v=963bbd1b7" data-full="assets/img/work/pathlight/04-nine-modes.jpg?v=81bb29348" alt="Work light nine lighting modes">
+          <img src="assets/img/work/pathlight/05-beam-range-sm.jpg?v=92e69bba7" data-full="assets/img/work/pathlight/05-beam-range.jpg?v=51cb39c5a" alt="Work light beam range">
+          <img src="assets/img/work/pathlight/06-ip65-sm.jpg?v=790ec04f6" data-full="assets/img/work/pathlight/06-ip65.jpg?v=ceadadf2e" alt="Work light IP65 protection">
+          <img src="assets/img/work/pathlight/07-controls-sm.jpg?v=9d83611fe" data-full="assets/img/work/pathlight/07-controls.jpg?v=e85abb672" alt="Work light controls">
+          <img src="assets/img/work/pathlight/08-specifications-sm.jpg?v=d87e8bc45" data-full="assets/img/work/pathlight/08-specifications.jpg?v=58b7beda8" alt="Work light specifications">
+        </template>
+      </article>
+      <article class="caseset" id="ouai" data-category="hair" aria-labelledby="ouai-title">
+        <a class="project-cover" href="assets/img/work/beauty/ouai/01.webp?v=afc928128" aria-haspopup="dialog" aria-labelledby="ouai-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20OUAI%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/ouai.webp?v=4f0d11e45" alt="OUAI leave-in conditioner — bottle" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="ouai-title">OUAI</h3>
+          <span>Leave-in conditioner</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/ouai.webp?v=4f0d11e45" data-full="assets/img/work/beauty/ouai/01.webp?v=afc928128" alt="OUAI leave-in conditioner — bottle">
+          <img src="assets/img/work/beauty/ouai/02-sm.webp?v=1a6dd84ad" data-full="assets/img/work/beauty/ouai/02.webp?v=8cd5a3039" alt="OUAI leave-in conditioner — how to apply">
+          <img src="assets/img/work/beauty/ouai/03-sm.webp?v=24f73cbcf" data-full="assets/img/work/beauty/ouai/03.webp?v=d1321a92e" alt="OUAI leave-in conditioner — hair texture">
+          <img src="assets/img/work/beauty/ouai/04-sm.webp?v=f3b21af97" data-full="assets/img/work/beauty/ouai/04.webp?v=c3a548ba9" alt="OUAI leave-in conditioner — detangling">
+          <img src="assets/img/work/beauty/ouai/05-sm.webp?v=1009809d8" data-full="assets/img/work/beauty/ouai/05.webp?v=42cf9c867" alt="OUAI leave-in conditioner — ingredients">
+          <img src="assets/img/work/beauty/ouai/06-sm.webp?v=6ea0b7579" data-full="assets/img/work/beauty/ouai/06.webp?v=84eead83d" alt="OUAI leave-in conditioner — spray in use">
+        </template>
+      </article>
+      <article class="caseset" id="laptop" data-category="tech" aria-labelledby="laptop-title">
+        <a class="project-cover" href="assets/img/work/laptop/01-cover.jpg?v=44607fa78" aria-haspopup="dialog" aria-labelledby="laptop-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%2015.6-inch%20laptop%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/laptop.webp?v=f0f106066" alt="Laptop Amazon main image" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="laptop-title">15.6-inch laptop</h3>
+          <span>Tech</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/laptop.webp?v=f0f106066" data-full="assets/img/work/laptop/01-cover.jpg?v=44607fa78" alt="Laptop Amazon main image">
+          <img src="assets/img/work/laptop/02-specifications-sm.jpg?v=c4c95e4c1" data-full="assets/img/work/laptop/02-specifications.jpg?v=b13c9f79a" alt="Laptop specifications">
+          <img src="assets/img/work/laptop/03-display-sm.jpg?v=388b31eb1" data-full="assets/img/work/laptop/03-display.jpg?v=382965d4c" alt="Laptop display feature">
+          <img src="assets/img/work/laptop/04-keyboard-sm.jpg?v=c0b58c50e" data-full="assets/img/work/laptop/04-keyboard.jpg?v=6a992cd6a" alt="Laptop keyboard feature">
+          <img src="assets/img/work/laptop/05-hinge-180-sm.jpg?v=bf5a48b48" data-full="assets/img/work/laptop/05-hinge-180.jpg?v=782c04dc7" alt="Laptop 180 degree hinge">
+          <img src="assets/img/work/laptop/06-battery-sm.jpg?v=71d746992" data-full="assets/img/work/laptop/06-battery.jpg?v=ab46c1ab5" alt="Laptop battery feature">
+          <img src="assets/img/work/laptop/07-ports-sm.jpg?v=7010fcbce" data-full="assets/img/work/laptop/07-ports.jpg?v=c7d48f190" alt="Laptop ports">
+          <img src="assets/img/work/laptop/08-size-weight-sm.jpg?v=4e4d52c59" data-full="assets/img/work/laptop/08-size-weight.jpg?v=b48883d8f" alt="Laptop size and weight">
+        </template>
+      </article>
+      <article class="caseset" id="christmas-garland" data-category="home" aria-labelledby="christmas-garland-title">
+        <a class="project-cover" href="assets/img/work/christmas-garland/01.webp?v=f292764a2" aria-haspopup="dialog" aria-labelledby="christmas-garland-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20Christmas%20garland%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/christmas-garland.webp?v=754442410" alt="Christmas garland main image" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="christmas-garland-title">Christmas garland</h3>
+          <span>Seasonal</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/christmas-garland.webp?v=754442410" data-full="assets/img/work/christmas-garland/01.webp?v=f292764a2" alt="Christmas garland main image">
+          <img src="assets/img/work/christmas-garland/02-sm.webp?v=895645f74" data-full="assets/img/work/christmas-garland/02.webp?v=18c585389" alt="Christmas garland listing slide">
+          <img src="assets/img/work/christmas-garland/03-sm.webp?v=0b9366e58" data-full="assets/img/work/christmas-garland/03.webp?v=a76576639" alt="Christmas garland listing slide">
+          <img src="assets/img/work/christmas-garland/04-sm.webp?v=4d3972e2b" data-full="assets/img/work/christmas-garland/04.webp?v=7a0a80f5b" alt="Christmas garland listing slide">
+          <img src="assets/img/work/christmas-garland/05-sm.webp?v=f11a9371d" data-full="assets/img/work/christmas-garland/05.webp?v=47894eb56" alt="Christmas garland listing slide">
+          <img src="assets/img/work/christmas-garland/06-sm.webp?v=bf3329d16" data-full="assets/img/work/christmas-garland/06.webp?v=8e0ef8603" alt="Christmas garland listing slide">
+        </template>
+      </article>
+      <article class="caseset" id="mens-accessories" data-category="accessories" aria-labelledby="mens-accessories-title">
+        <a class="project-cover" href="assets/img/work/mens-accessories/01.webp?v=99a6d0322" aria-haspopup="dialog" aria-labelledby="mens-accessories-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20Men%27s%20accessory%20set%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/mens-accessories.webp?v=9fefb8823" alt="Men&#x27;s accessory set main image" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="mens-accessories-title">Men's accessory set</h3>
+          <span>Accessories</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/mens-accessories.webp?v=9fefb8823" data-full="assets/img/work/mens-accessories/01.webp?v=99a6d0322" alt="Men&#x27;s accessory set main image">
+          <img src="assets/img/work/mens-accessories/02-sm.webp?v=aa112b198" data-full="assets/img/work/mens-accessories/02.webp?v=4741729fa" alt="Men&#x27;s accessory set listing slide">
+          <img src="assets/img/work/mens-accessories/03-sm.webp?v=e5537f29c" data-full="assets/img/work/mens-accessories/03.webp?v=299e04593" alt="Men&#x27;s accessory set listing slide">
+          <img src="assets/img/work/mens-accessories/04-sm.webp?v=441174f5a" data-full="assets/img/work/mens-accessories/04.webp?v=008545c43" alt="Men&#x27;s accessory set listing slide">
+          <img src="assets/img/work/mens-accessories/05-sm.webp?v=20bab68ed" data-full="assets/img/work/mens-accessories/05.webp?v=faf00b754" alt="Men&#x27;s accessory set listing slide">
+          <img src="assets/img/work/mens-accessories/06-sm.webp?v=a3048a6ed" data-full="assets/img/work/mens-accessories/06.webp?v=727a59289" alt="Men&#x27;s accessory set listing slide">
+        </template>
+      </article>
+      <article class="caseset" id="geemy-crimper" data-category="hair" aria-labelledby="geemy-crimper-title">
+        <a class="project-cover" href="assets/img/work/geemy-crimper/01.webp?v=b9b91d09e" aria-haspopup="dialog" aria-labelledby="geemy-crimper-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20Hair%20crimper%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/geemy-crimper.webp?v=28d130d01" alt="Hair crimper main image" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="geemy-crimper-title">Hair crimper</h3>
+          <span>Beauty</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/geemy-crimper.webp?v=28d130d01" data-full="assets/img/work/geemy-crimper/01.webp?v=b9b91d09e" alt="Hair crimper main image">
+          <img src="assets/img/work/geemy-crimper/02-sm.webp?v=e91955b93" data-full="assets/img/work/geemy-crimper/02.webp?v=09c0b1b22" alt="Hair crimper listing slide">
+          <img src="assets/img/work/geemy-crimper/03-sm.webp?v=4fa6c893e" data-full="assets/img/work/geemy-crimper/03.webp?v=b2a2ede75" alt="Hair crimper listing slide">
+          <img src="assets/img/work/geemy-crimper/04-sm.webp?v=82ff1aedb" data-full="assets/img/work/geemy-crimper/04.webp?v=2abee35d7" alt="Hair crimper listing slide">
+          <img src="assets/img/work/geemy-crimper/05-sm.webp?v=e864b4be1" data-full="assets/img/work/geemy-crimper/05.webp?v=071658a51" alt="Hair crimper listing slide">
+          <img src="assets/img/work/geemy-crimper/06-sm.webp?v=dd5081d9c" data-full="assets/img/work/geemy-crimper/06.webp?v=078e66889" alt="Hair crimper listing slide">
+        </template>
+      </article>
+      <article class="caseset" id="joseon" data-category="skincare" aria-labelledby="joseon-title">
+        <a class="project-cover" href="assets/img/work/beauty/joseon/01.webp?v=83f89290a" aria-haspopup="dialog" aria-labelledby="joseon-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20Beauty%20of%20Joseon%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/joseon.webp?v=43d4a69e5" alt="Beauty of Joseon double cleansing — cleansing set" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="joseon-title">Beauty of Joseon</h3>
+          <span>Double cleansing</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/joseon.webp?v=43d4a69e5" data-full="assets/img/work/beauty/joseon/01.webp?v=83f89290a" alt="Beauty of Joseon double cleansing — cleansing set">
+          <img src="assets/img/work/beauty/joseon/02-sm.webp?v=38de61b23" data-full="assets/img/work/beauty/joseon/02.webp?v=19d0d8728" alt="Beauty of Joseon double cleansing — duo overview">
+          <img src="assets/img/work/beauty/joseon/03-sm.webp?v=7c0db649e" data-full="assets/img/work/beauty/joseon/03.webp?v=e49db994f" alt="Beauty of Joseon double cleansing — cleansing oil">
+          <img src="assets/img/work/beauty/joseon/04-sm.webp?v=096a9fc72" data-full="assets/img/work/beauty/joseon/04.webp?v=108b56475" alt="Beauty of Joseon double cleansing — gel cleanser">
+          <img src="assets/img/work/beauty/joseon/05-sm.webp?v=af1948258" data-full="assets/img/work/beauty/joseon/05.webp?v=efb7d4992" alt="Beauty of Joseon double cleansing — comparison">
+          <img src="assets/img/work/beauty/joseon/06-sm.webp?v=ed5e1450c" data-full="assets/img/work/beauty/joseon/06.webp?v=7eae9682b" alt="Beauty of Joseon double cleansing — application order">
+        </template>
+      </article>
+      <article class="caseset" id="polo-red" data-category="fragrance" aria-labelledby="polo-red-title">
+        <a class="project-cover" href="assets/img/work/beauty/polo-red/01.webp?v=4f47c619f" aria-haspopup="dialog" aria-labelledby="polo-red-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20Polo%20Red%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/polo-red.webp?v=c946ce879" alt="Polo Red fragrance — bottle" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="polo-red-title">Polo Red</h3>
+          <span>Fragrance</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/polo-red.webp?v=c946ce879" data-full="assets/img/work/beauty/polo-red/01.webp?v=4f47c619f" alt="Polo Red fragrance — bottle">
+          <img src="assets/img/work/beauty/polo-red/02-sm.webp?v=52aeb3bae" data-full="assets/img/work/beauty/polo-red/02.webp?v=c0df2b76f" alt="Polo Red fragrance — scent story">
+          <img src="assets/img/work/beauty/polo-red/03-sm.webp?v=f719f1ad2" data-full="assets/img/work/beauty/polo-red/03.webp?v=4a584a68e" alt="Polo Red fragrance — scale in hand">
+          <img src="assets/img/work/beauty/polo-red/04-sm.webp?v=6a899b5f4" data-full="assets/img/work/beauty/polo-red/04.webp?v=b4d572492" alt="Polo Red fragrance — edition guide">
+          <img src="assets/img/work/beauty/polo-red/05-sm.webp?v=5416f83d3" data-full="assets/img/work/beauty/polo-red/05.webp?v=d130eeb10" alt="Polo Red fragrance — comparison">
+          <img src="assets/img/work/beauty/polo-red/06-sm.webp?v=4b711e20d" data-full="assets/img/work/beauty/polo-red/06.webp?v=cb3ab4302" alt="Polo Red fragrance — packaging">
+        </template>
+      </article>
+      <article class="caseset" id="medicube" data-category="skincare" aria-labelledby="medicube-title">
+        <a class="project-cover" href="assets/img/work/beauty/medicube/01.webp?v=83f012149" aria-haspopup="dialog" aria-labelledby="medicube-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20medicube%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/medicube.webp?v=3c990be05" alt="medicube peptide serum — bottle" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="medicube-title">medicube</h3>
+          <span>Peptide serum</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/medicube.webp?v=3c990be05" data-full="assets/img/work/beauty/medicube/01.webp?v=83f012149" alt="medicube peptide serum — bottle">
+          <img src="assets/img/work/beauty/medicube/02-sm.webp?v=69e049258" data-full="assets/img/work/beauty/medicube/02.webp?v=8126a1216" alt="medicube peptide serum — serum texture">
+          <img src="assets/img/work/beauty/medicube/03-sm.webp?v=186ffe32d" data-full="assets/img/work/beauty/medicube/03.webp?v=076be6629" alt="medicube peptide serum — application">
+          <img src="assets/img/work/beauty/medicube/04-sm.webp?v=2728c7ad9" data-full="assets/img/work/beauty/medicube/04.webp?v=ca3cbf43b" alt="medicube peptide serum — formula overview">
+          <img src="assets/img/work/beauty/medicube/05-sm.webp?v=9c83a0a78" data-full="assets/img/work/beauty/medicube/05.webp?v=d6f84c344" alt="medicube peptide serum — ingredients">
+          <img src="assets/img/work/beauty/medicube/06-sm.webp?v=ea95d0195" data-full="assets/img/work/beauty/medicube/06.webp?v=2ad11c092" alt="medicube peptide serum — routine">
+        </template>
+      </article>
+      <article class="caseset" id="sol-de-janeiro" data-category="skincare" aria-labelledby="sol-de-janeiro-title">
+        <a class="project-cover" href="assets/img/work/beauty/sol-de-janeiro/01.webp?v=6ed74e8a9" aria-haspopup="dialog" aria-labelledby="sol-de-janeiro-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20Sol%20de%20Janeiro%20Cheirosa%2040%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/sol-de-janeiro.webp?v=deee6eaf0" alt="Sol de Janeiro Cheirosa 40 — Mist and balm set" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="sol-de-janeiro-title">Sol de Janeiro Cheirosa 40</h3>
+          <span>Body care</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/sol-de-janeiro.webp?v=deee6eaf0" data-full="assets/img/work/beauty/sol-de-janeiro/01.webp?v=6ed74e8a9" alt="Sol de Janeiro Cheirosa 40 — Mist and balm set">
+          <img src="assets/img/work/beauty/sol-de-janeiro/02-sm.webp?v=c11a782cb" data-full="assets/img/work/beauty/sol-de-janeiro/02.webp?v=c11a782cb" alt="Sol de Janeiro Cheirosa 40 — Balm texture">
+          <img src="assets/img/work/beauty/sol-de-janeiro/03-sm.webp?v=e9598f205" data-full="assets/img/work/beauty/sol-de-janeiro/03.webp?v=e9598f205" alt="Sol de Janeiro Cheirosa 40 — Mist and balm pairing">
+          <img src="assets/img/work/beauty/sol-de-janeiro/04-sm.webp?v=23b52016c" data-full="assets/img/work/beauty/sol-de-janeiro/04.webp?v=23b52016c" alt="Sol de Janeiro Cheirosa 40 — Product on skin">
+          <img src="assets/img/work/beauty/sol-de-janeiro/05-sm.webp?v=390f422ad" data-full="assets/img/work/beauty/sol-de-janeiro/05.webp?v=390f422ad" alt="Sol de Janeiro Cheirosa 40 — How to layer the two products">
+          <img src="assets/img/work/beauty/sol-de-janeiro/06-sm.webp?v=c80cac01a" data-full="assets/img/work/beauty/sol-de-janeiro/06.webp?v=c80cac01a" alt="Sol de Janeiro Cheirosa 40 — Scent notes">
+        </template>
+      </article>
+      <article class="caseset" id="lancome" data-category="fragrance" aria-labelledby="lancome-title">
+        <a class="project-cover" href="assets/img/work/beauty/lancome/01.webp?v=4518063ee" aria-haspopup="dialog" aria-labelledby="lancome-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20Lanc%C3%B4me%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/lancome.webp?v=e682fe655" alt="Lancôme fragrance — bottle" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="lancome-title">Lancôme</h3>
+          <span>Fragrance</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/lancome.webp?v=e682fe655" data-full="assets/img/work/beauty/lancome/01.webp?v=4518063ee" alt="Lancôme fragrance — bottle">
+          <img src="assets/img/work/beauty/lancome/02-sm.webp?v=57c349973" data-full="assets/img/work/beauty/lancome/02.webp?v=0bf2fc5fb" alt="Lancôme fragrance — floral notes">
+          <img src="assets/img/work/beauty/lancome/03-sm.webp?v=29c189ca7" data-full="assets/img/work/beauty/lancome/03.webp?v=fcf50b355" alt="Lancôme fragrance — edition comparison">
+          <img src="assets/img/work/beauty/lancome/04-sm.webp?v=d2cc3b748" data-full="assets/img/work/beauty/lancome/04.webp?v=7e9f8fb43" alt="Lancôme fragrance — fragrance composition">
+          <img src="assets/img/work/beauty/lancome/05-sm.webp?v=b55f217c1" data-full="assets/img/work/beauty/lancome/05.webp?v=cf87a9d77" alt="Lancôme fragrance — scale in hand">
+          <img src="assets/img/work/beauty/lancome/06-sm.webp?v=425d1aba1" data-full="assets/img/work/beauty/lancome/06.webp?v=9c6e8efe3" alt="Lancôme fragrance — collection">
+        </template>
+      </article>
+      <article class="caseset" id="eadem" data-category="skincare" aria-labelledby="eadem-title">
+        <a class="project-cover" href="assets/img/work/beauty/eadem/01.webp?v=8dc2f7982" aria-haspopup="dialog" aria-labelledby="eadem-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20EADEM%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/eadem.webp?v=3330195d9" alt="EADEM lip balm — tube" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="eadem-title">EADEM</h3>
+          <span>Lip balm</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/eadem.webp?v=3330195d9" data-full="assets/img/work/beauty/eadem/01.webp?v=8dc2f7982" alt="EADEM lip balm — tube">
+          <img src="assets/img/work/beauty/eadem/02-sm.webp?v=232793007" data-full="assets/img/work/beauty/eadem/02.webp?v=91c65602e" alt="EADEM lip balm — finish">
+          <img src="assets/img/work/beauty/eadem/03-sm.webp?v=b8f916418" data-full="assets/img/work/beauty/eadem/03.webp?v=0f387bb5c" alt="EADEM lip balm — applicator">
+          <img src="assets/img/work/beauty/eadem/04-sm.webp?v=fc83ee1d9" data-full="assets/img/work/beauty/eadem/04.webp?v=ed225882c" alt="EADEM lip balm — shade on lips">
+          <img src="assets/img/work/beauty/eadem/05-sm.webp?v=c1c0fc02b" data-full="assets/img/work/beauty/eadem/05.webp?v=d96f995ce" alt="EADEM lip balm — application">
+          <img src="assets/img/work/beauty/eadem/06-sm.webp?v=eb221133f" data-full="assets/img/work/beauty/eadem/06.webp?v=b770795f6" alt="EADEM lip balm — shade guide">
+        </template>
+      </article>
+      <article class="caseset" id="torriden" data-category="skincare" aria-labelledby="torriden-title">
+        <a class="project-cover" href="assets/img/work/beauty/torriden/01.webp?v=f6f5408f8" aria-haspopup="dialog" aria-labelledby="torriden-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20Torriden%20DIVE%20IN%20work.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/torriden.webp?v=5cd681a9a" alt="Torriden DIVE IN — Serum on white" width="640" height="640" loading="lazy" decoding="async">
+          <h3 id="torriden-title">Torriden DIVE IN</h3>
+          <span>Hyaluronic acid serum</span>
+        </a>
+        <template>
+          <img src="assets/img/portfolio/torriden.webp?v=5cd681a9a" data-full="assets/img/work/beauty/torriden/01.webp?v=f6f5408f8" alt="Torriden DIVE IN — Serum on white">
+          <img src="assets/img/work/beauty/torriden/02-sm.webp?v=8c3465592" data-full="assets/img/work/beauty/torriden/02.webp?v=7ad559aff" alt="Torriden DIVE IN — Serum overview">
+          <img src="assets/img/work/beauty/torriden/03-sm.webp?v=99c77bbd3" data-full="assets/img/work/beauty/torriden/03.webp?v=d585097c3" alt="Torriden DIVE IN — Dropper and texture">
+          <img src="assets/img/work/beauty/torriden/04-sm.webp?v=53c530221" data-full="assets/img/work/beauty/torriden/04.webp?v=5e543dde5" alt="Torriden DIVE IN — Hydration study">
+          <img src="assets/img/work/beauty/torriden/05-sm.webp?v=ce0b31aa7" data-full="assets/img/work/beauty/torriden/05.webp?v=544b296b8" alt="Torriden DIVE IN — How to use the serum">
+          <img src="assets/img/work/beauty/torriden/06-sm.webp?v=3fd40a2a7" data-full="assets/img/work/beauty/torriden/06.webp?v=0bbf1c72f" alt="Torriden DIVE IN — Product range">
+        </template>
+      </article>
+    </div>
+    <button class="btn btn-b more-projects" type="button" hidden>Show more work</button>
   </section>
 
   <!-- A+ CONTENT -->
-  <section class="sec" id="aplus">
+  <section class="sec" id="aplus" aria-labelledby="aplus-title">
     <div class="sec-head">
       <div>
-        <p class="eyebrow">A+ content</p>
-        <h2 class="h-lg">A+ content<br>in <span class="it">detail.</span></h2>
+        <p class="eyebrow">Brand stories</p>
+        <h2 class="h-lg" id="aplus-title">A+ content<br>in <span class="it">detail.</span></h2>
       </div>
+      <a class="collection-link" href="#work">Listing images ↑</a>
     </div>
-    <div class="aplus">
-      <figure class="aplus-item rv" id="aplus-nest">
-        <div class="aplus-frame" tabindex="0" aria-label="NEST New York A+ content">
-          <img src="assets/img/work/beauty/nest/aplus-01.webp" width="1464" height="600" alt="NEST New York Balinese Coconut A+ module 1" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/nest/aplus-02.webp" width="1464" height="600" alt="NEST New York Balinese Coconut A+ module 2" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/nest/aplus-03.webp" width="1464" height="600" alt="NEST New York Balinese Coconut A+ module 3" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/nest/aplus-04.webp" width="1464" height="600" alt="NEST New York Balinese Coconut A+ module 4" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/nest/aplus-05.webp" width="1464" height="600" alt="NEST New York Balinese Coconut A+ module 5" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/nest/aplus-06.webp" width="1464" height="600" alt="NEST New York Balinese Coconut A+ module 6" loading="lazy" decoding="async">
-        </div>
-        <span class="aplus-rail" aria-hidden="true"><i></i></span>
-        <span class="aplus-cue" aria-hidden="true">Scroll to explore<b></b></span>
-        <figcaption>NEST New York &#183; Balinese Coconut</figcaption>
-      </figure>
-      <figure class="aplus-item rv" id="aplus-ouai">
-        <div class="aplus-frame" tabindex="0" aria-label="OUAI A+ content">
-          <img src="assets/img/work/beauty/ouai/aplus-01.webp" alt="OUAI Leave-in conditioner A+ module 1" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/ouai/aplus-02.webp" alt="OUAI Leave-in conditioner A+ module 2" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/ouai/aplus-03.webp" alt="OUAI Leave-in conditioner A+ module 3" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/ouai/aplus-panel-04.webp" alt="OUAI Leave-in conditioner A+ module 4" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/ouai/aplus-04.webp" alt="OUAI Leave-in conditioner A+ module 5" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/ouai/aplus-panel-06.webp" alt="OUAI Leave-in conditioner A+ module 6" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/ouai/aplus-05.webp" alt="OUAI Leave-in conditioner A+ module 7" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/ouai/aplus-06.webp" alt="OUAI Leave-in conditioner A+ module 8" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/ouai/aplus-07.webp" alt="OUAI Leave-in conditioner A+ module 9" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/ouai/aplus-08.webp" alt="OUAI Leave-in conditioner A+ module 10" width="1464" height="600" loading="lazy" decoding="async">
-        </div>
-        <span class="aplus-rail" aria-hidden="true"><i></i></span>
-        <span class="aplus-cue" aria-hidden="true">Scroll to explore<b></b></span>
-        <figcaption>OUAI &#183; Leave-in conditioner</figcaption>
-      </figure>
-      <figure class="aplus-item rv" id="aplus-laneige">
-        <div class="aplus-frame" tabindex="0" aria-label="LANEIGE A+ content">
-          <img src="assets/img/work/beauty/laneige/aplus-01.webp" alt="LANEIGE Lip serum A+ module 1" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/laneige/aplus-02.webp" alt="LANEIGE Lip serum A+ module 2" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/laneige/aplus-03.webp" alt="LANEIGE Lip serum A+ module 3" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/laneige/aplus-04.webp" alt="LANEIGE Lip serum A+ module 4" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/laneige/aplus-05.webp" alt="LANEIGE Lip serum A+ module 5" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/laneige/aplus-06.webp" alt="LANEIGE Lip serum A+ module 6" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/laneige/aplus-panel-07.webp" alt="LANEIGE Lip serum A+ module 7" width="1464" height="600" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/laneige/aplus-panel-08.webp" alt="LANEIGE Lip serum A+ module 8" width="1464" height="600" loading="lazy" decoding="async">
-        </div>
-        <span class="aplus-rail" aria-hidden="true"><i></i></span>
-        <span class="aplus-cue" aria-hidden="true">Scroll to explore<b></b></span>
-        <figcaption>LANEIGE &#183; Lip serum</figcaption>
-      </figure>
-      <figure class="aplus-item rv" id="aplus-medicube">
-        <div class="aplus-frame" tabindex="0" aria-label="medicube A+ content">
-          <img src="assets/img/work/beauty/medicube/aplus-01.webp" width="1464" height="600" alt="medicube Pink Peptide Serum A+ module 1" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/medicube/aplus-02.webp" width="1464" height="600" alt="medicube Pink Peptide Serum A+ module 2" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/medicube/aplus-03.webp" width="1464" height="600" alt="medicube Pink Peptide Serum A+ module 3" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/medicube/aplus-04.webp" width="1464" height="600" alt="medicube Pink Peptide Serum A+ module 4" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/medicube/aplus-05.webp" width="1464" height="600" alt="medicube Pink Peptide Serum A+ module 5" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/medicube/aplus-06.webp" width="1464" height="600" alt="medicube Pink Peptide Serum A+ module 6" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/medicube/aplus-07.webp" width="1464" height="600" alt="medicube Pink Peptide Serum A+ module 7" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/medicube/aplus-08.webp" width="1464" height="600" alt="medicube Pink Peptide Serum A+ module 8" loading="lazy" decoding="async">
-          <img src="assets/img/work/beauty/medicube/aplus-09.webp" width="1464" height="600" alt="medicube Pink Peptide Serum A+ module 9" loading="lazy" decoding="async">
-        </div>
-        <span class="aplus-rail" aria-hidden="true"><i></i></span>
-        <span class="aplus-cue" aria-hidden="true">Scroll to explore<b></b></span>
-        <figcaption>medicube &#183; Pink Peptide Serum</figcaption>
-      </figure>
+    <div class="project-filters" role="group" aria-label="Filter A+ content by category" hidden>
+      <button type="button" aria-pressed="true" data-filter="all">All <span>4</span></button>
+      <button type="button" aria-pressed="false" data-filter="fragrance">Fragrance <span>1</span></button>
+      <button type="button" aria-pressed="false" data-filter="hair">Hair care <span>1</span></button>
+      <button type="button" aria-pressed="false" data-filter="lips">Lip care <span>1</span></button>
+      <button type="button" aria-pressed="false" data-filter="skincare">Skincare <span>1</span></button>
+    </div>
+    <p class="filter-state" role="status"></p>
+    <div class="project-grid">
+      <article class="caseset" id="aplus-nest" data-category="fragrance" aria-labelledby="aplus-nest-title">
+        <a class="project-cover" href="assets/img/work/beauty/nest/aplus-01.webp" aria-haspopup="dialog" aria-labelledby="aplus-nest-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20NEST%20New%20York%20Balinese%20Coconut%20A%2B%20content.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/aplus-nest.webp" width="732" height="300" loading="lazy" decoding="async" alt="NEST New York Balinese Coconut A+ content">
+          <h3 id="aplus-nest-title">NEST New York Balinese Coconut</h3>
+          <span>Fragrance</span>
+        </a>
+        <template>
+          <img src="assets/img/work/beauty/nest/aplus-01.webp" width="1340" height="549" alt="NEST New York Balinese Coconut A+ module 1">
+          <img src="assets/img/work/beauty/nest/aplus-02.webp" width="1340" height="549" alt="NEST New York Balinese Coconut A+ module 2">
+          <img src="assets/img/work/beauty/nest/aplus-03.webp" width="1340" height="549" alt="NEST New York Balinese Coconut A+ module 3">
+          <img src="assets/img/work/beauty/nest/aplus-04.webp" width="1340" height="549" alt="NEST New York Balinese Coconut A+ module 4">
+          <img src="assets/img/work/beauty/nest/aplus-05.webp" width="1340" height="549" alt="NEST New York Balinese Coconut A+ module 5">
+          <img src="assets/img/work/beauty/nest/aplus-06.webp" width="1340" height="549" alt="NEST New York Balinese Coconut A+ module 6">
+        </template>
+      </article>
+      <article class="caseset" id="aplus-ouai" data-category="hair" aria-labelledby="aplus-ouai-title">
+        <a class="project-cover" href="assets/img/work/beauty/ouai/aplus-01.webp" aria-haspopup="dialog" aria-labelledby="aplus-ouai-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20OUAI%20Leave-in%20conditioner%20A%2B%20content.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/aplus-ouai.webp" width="732" height="300" loading="lazy" decoding="async" alt="OUAI Leave-in conditioner A+ content">
+          <h3 id="aplus-ouai-title">OUAI Leave-in conditioner</h3>
+          <span>Hair care</span>
+        </a>
+        <template>
+          <img src="assets/img/work/beauty/ouai/aplus-01.webp" width="1340" height="549" alt="OUAI Leave-in conditioner A+ module 1">
+          <img src="assets/img/work/beauty/ouai/aplus-02.webp" width="1340" height="549" alt="OUAI Leave-in conditioner A+ module 2">
+          <img src="assets/img/work/beauty/ouai/aplus-03.webp" width="1340" height="549" alt="OUAI Leave-in conditioner A+ module 3">
+          <img src="assets/img/work/beauty/ouai/aplus-panel-04.webp" width="1340" height="549" alt="OUAI Leave-in conditioner A+ module 4">
+          <img src="assets/img/work/beauty/ouai/aplus-04.webp" width="1340" height="549" alt="OUAI Leave-in conditioner A+ module 5">
+          <img src="assets/img/work/beauty/ouai/aplus-panel-06.webp" width="1340" height="549" alt="OUAI Leave-in conditioner A+ module 6">
+          <img src="assets/img/work/beauty/ouai/aplus-05.webp" width="1340" height="549" alt="OUAI Leave-in conditioner A+ module 7">
+          <img src="assets/img/work/beauty/ouai/aplus-06.webp" width="1340" height="549" alt="OUAI Leave-in conditioner A+ module 8">
+          <img src="assets/img/work/beauty/ouai/aplus-07.webp" width="1340" height="549" alt="OUAI Leave-in conditioner A+ module 9">
+          <img src="assets/img/work/beauty/ouai/aplus-08.webp" width="1340" height="549" alt="OUAI Leave-in conditioner A+ module 10">
+        </template>
+      </article>
+      <article class="caseset" id="aplus-laneige" data-category="lips" aria-labelledby="aplus-laneige-title">
+        <a class="project-cover" href="assets/img/work/beauty/laneige/aplus-01.webp" aria-haspopup="dialog" aria-labelledby="aplus-laneige-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20LANEIGE%20Lip%20serum%20A%2B%20content.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/aplus-laneige.webp" width="732" height="300" loading="lazy" decoding="async" alt="LANEIGE Lip serum A+ content">
+          <h3 id="aplus-laneige-title">LANEIGE Lip serum</h3>
+          <span>Lip care</span>
+        </a>
+        <template>
+          <img src="assets/img/work/beauty/laneige/aplus-01.webp" width="1340" height="549" alt="LANEIGE Lip serum A+ module 1">
+          <img src="assets/img/work/beauty/laneige/aplus-02.webp" width="1340" height="549" alt="LANEIGE Lip serum A+ module 2">
+          <img src="assets/img/work/beauty/laneige/aplus-03.webp" width="1340" height="549" alt="LANEIGE Lip serum A+ module 3">
+          <img src="assets/img/work/beauty/laneige/aplus-04.webp" width="1340" height="549" alt="LANEIGE Lip serum A+ module 4">
+          <img src="assets/img/work/beauty/laneige/aplus-05.webp" width="1340" height="549" alt="LANEIGE Lip serum A+ module 5">
+          <img src="assets/img/work/beauty/laneige/aplus-06.webp" width="1340" height="549" alt="LANEIGE Lip serum A+ module 6">
+          <img src="assets/img/work/beauty/laneige/aplus-panel-07.webp" width="1340" height="549" alt="LANEIGE Lip serum A+ module 7">
+          <img src="assets/img/work/beauty/laneige/aplus-panel-08.webp" width="1340" height="549" alt="LANEIGE Lip serum A+ module 8">
+        </template>
+      </article>
+      <article class="caseset" id="aplus-medicube" data-category="skincare" aria-labelledby="aplus-medicube-title">
+        <a class="project-cover" href="assets/img/work/beauty/medicube/aplus-01.webp" aria-haspopup="dialog" aria-labelledby="aplus-medicube-title" data-chat="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%20saw%20your%20medicube%20Pink%20Peptide%20Serum%20A%2B%20content.%20Could%20you%20review%20my%20Amazon%20listing%3F%20Here%E2%80%99s%20the%20link%3A%20">
+          <img src="assets/img/portfolio/aplus-medicube.webp" width="732" height="300" loading="lazy" decoding="async" alt="medicube Pink Peptide Serum A+ content">
+          <h3 id="aplus-medicube-title">medicube Pink Peptide Serum</h3>
+          <span>Skincare</span>
+        </a>
+        <template>
+          <img src="assets/img/work/beauty/medicube/aplus-01.webp" width="1340" height="549" alt="medicube Pink Peptide Serum A+ module 1">
+          <img src="assets/img/work/beauty/medicube/aplus-02.webp" width="1340" height="549" alt="medicube Pink Peptide Serum A+ module 2">
+          <img src="assets/img/work/beauty/medicube/aplus-03.webp" width="1340" height="549" alt="medicube Pink Peptide Serum A+ module 3">
+          <img src="assets/img/work/beauty/medicube/aplus-04.webp" width="1340" height="549" alt="medicube Pink Peptide Serum A+ module 4">
+          <img src="assets/img/work/beauty/medicube/aplus-05.webp" width="1340" height="549" alt="medicube Pink Peptide Serum A+ module 5">
+          <img src="assets/img/work/beauty/medicube/aplus-06.webp" width="1340" height="549" alt="medicube Pink Peptide Serum A+ module 6">
+          <img src="assets/img/work/beauty/medicube/aplus-07.webp" width="1340" height="549" alt="medicube Pink Peptide Serum A+ module 7">
+          <img src="assets/img/work/beauty/medicube/aplus-08.webp" width="1340" height="549" alt="medicube Pink Peptide Serum A+ module 8">
+          <img src="assets/img/work/beauty/medicube/aplus-09.webp" width="1340" height="549" alt="medicube Pink Peptide Serum A+ module 9">
+        </template>
+      </article>
     </div>
   </section>
 
@@ -581,6 +620,51 @@
           <p>Send me your ASIN. I’ll flag a question your listing leaves unanswered.</p>
         </div>
       </a>
+    </div>
+  </section>
+
+  <!-- WHAT IT COSTS -->
+  <section class="sec" id="math">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">The cost of a flat gallery</p>
+        <h2 class="h-lg">What if more visitors<br><span class="it">placed an order?</span></h2>
+      </div>
+    </div>
+
+    <div class="calc panel">
+      <div class="calc-in">
+        <label>
+          <span>Monthly sessions<b id="c-sessions">8,000</b></span>
+          <input type="range" id="in-sessions" min="500" max="60000" step="500" value="8000" aria-label="Monthly sessions">
+        </label>
+        <label>
+          <span>Current conversion<b id="c-cvr">9.0%</b></span>
+          <input type="range" id="in-cvr" min="20" max="250" step="5" value="90" aria-label="Current conversion rate">
+        </label>
+        <label>
+          <span>Average order value<b id="c-price">$34</b></span>
+          <input type="range" id="in-price" min="8" max="250" step="1" value="34" aria-label="Average order value">
+        </label>
+        <p class="calc-note">This example assumes a <b>13% relative increase</b> in conversion. Traffic and average order value stay the same.</p>
+      </div>
+
+      <div class="calc-out">
+        <div class="calc-row">
+          <span>Current monthly revenue</span>
+          <b id="o-now">$24,480</b>
+        </div>
+        <div class="calc-row">
+          <span>With 13% higher conversion</span>
+          <b id="o-after">$27,662</b>
+        </div>
+        <div class="calc-gap">
+          <span>Potential monthly increase</span>
+          <b id="o-gap">$3,182</b>
+          <em id="o-year">$38,189 a year</em>
+        </div>
+        <a class="btn btn-a" href="#contact">Review my listing &#8594;</a>
+      </div>
     </div>
   </section>
 
@@ -730,6 +814,7 @@
     <div class="foot-links">
       <a href="#results">Case studies</a>
       <a href="#work">Work</a>
+      <a href="#aplus">A+ content</a>
       <a href="#process">Process</a>
       <a href="#contact">Contact</a>
     </div>
@@ -778,14 +863,35 @@
   <form method="dialog">
     <h2 id="report-title"></h2>
     <button type="button" class="report-zoom" aria-pressed="false">Zoom in</button>
-    <button class="report-close" aria-label="Close image" autofocus>×</button>
+    <button class="report-close" aria-label="Close image" autofocus>Close <span aria-hidden="true">×</span></button>
   </form>
   <div class="report-scroll" tabindex="0" role="region" aria-label="Scroll to explore">
     <div class="report-content"></div>
   </div>
 </dialog>
 
-<script src="js/app.js?v=f879f3f7e"></script>
+<dialog id="gallery" aria-labelledby="gallery-title">
+  <header>
+    <div class="gallery-info">
+      <h2 id="gallery-title"></h2>
+      <span class="gallery-count" aria-live="polite"></span>
+    </div>
+    <button type="button" class="gallery-zoom" aria-pressed="false">Zoom in</button>
+    <button type="button" class="gallery-close" aria-label="Close gallery" autofocus>Close <span aria-hidden="true">×</span></button>
+  </header>
+  <div class="gallery-stage" tabindex="0" role="region" aria-label="Project images"><img alt="" decoding="async"><div class="gallery-stack" hidden></div></div>
+  <div class="gallery-controls">
+    <button type="button" class="gallery-prev" aria-label="Previous slide">←</button>
+    <div class="gallery-thumbs" role="group" aria-label="Choose slide"></div>
+    <button type="button" class="gallery-next" aria-label="Next slide">→</button>
+  </div>
+  <footer>
+    <button class="gallery-back" type="button">← Back</button>
+    <a class="btn btn-a project-message" target="_blank" rel="noopener noreferrer" data-contact="whatsapp"><svg width="19" height="19" aria-hidden="true"><use href="#whatsapp-icon"/></svg>WhatsApp Andrey</a>
+  </footer>
+</dialog>
+<script src="js/gallery.js?v=d70fdf52b"></script>
+<script src="js/app.js?v=2603a41ed"></script>
 <button id="analytics-settings" type="button" hidden>Privacy settings</button>
 <aside id="analytics-choice" role="region" aria-labelledby="analytics-title" hidden>
   <strong id="analytics-title">Allow analytics and session replay?</strong>

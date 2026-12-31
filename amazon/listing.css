@@ -1,7 +1,7 @@
-@font-face{font-family:Cygre;src:url(/assets/fonts/Cygre-Book.ttf);font-display:swap}
-@font-face{font-family:Cygre;src:url(/assets/fonts/Cygre-SemiBold.ttf);font-weight:600;font-display:swap}
-@font-face{font-family:Cygre;src:url(/assets/fonts/Cygre-ExtraBold.ttf);font-weight:800;font-display:swap}
-@font-face{font-family:Instrument;src:url(/assets/fonts/InstrumentSerif-Italic.ttf);font-style:italic;font-display:swap}
+@font-face{font-family:Cygre;src:url(/assets/fonts/Cygre-Book.woff2);font-display:swap}
+@font-face{font-family:Cygre;src:url(/assets/fonts/Cygre-SemiBold.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:Cygre;src:url(/assets/fonts/Cygre-ExtraBold.woff2);font-weight:800;font-display:swap}
+@font-face{font-family:Instrument;src:url(/assets/fonts/InstrumentSerif-Italic.woff2);font-style:italic;font-display:swap}
 *{box-sizing:border-box}
 :root{color-scheme:dark;--sky:#69b1ff;--text:#f6f5ee;--soft:#bebfca;--line:#303135}
 html{scroll-behavior:smooth;scroll-padding-top:22px}
