@@ -104,7 +104,7 @@
       const page = new URL(url.pathname,site);
       if (here.source !== 'direct') page.searchParams.set('utm_source',here.source);
       if (here.ref) page.searchParams.set('utm_medium','email');
-      ym(counter,'init',{ssr:true,clickmap:true,webvisor:true,trackLinks:false,accurateTrackBounce:true,
+      ym(counter,'init',{ssr:true,clickmap:true,webvisor:!/^\/amazon-image-checker(?:\/|$)/.test(location.pathname),trackLinks:false,accurateTrackBounce:true,
         url:page.href,referrer:from && /^https?:$/.test(from.protocol) ? from.origin+'/' : ''});
       const tag = document.createElement('script');
       tag.async = true;
@@ -165,7 +165,15 @@
         const {visit,source} = current();
         return {visit,source};
       },
-      received() { goal('inquiry_success'); }
+      received() {
+        if (!active) return;
+        goal('inquiry_success');
+        // Aggregate only the on-site form path. Never send input values or URL parameters.
+        if (enabled && /^\/[a-z0-9-]{1,60}\/$/.test(url.pathname)) {
+          const label = current().source === 'search' ? 'searchInquiryPage' : 'inquiryPage';
+          try { window.ym?.(counter, 'params', {[label]:url.pathname}); } catch {}
+        }
+      }
     };
   }
   function clear() {

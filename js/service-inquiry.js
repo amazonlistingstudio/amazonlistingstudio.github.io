@@ -42,10 +42,10 @@ function resetStatus(){
  submit.disabled=false;
  selectOffer();
 }
-if(Object.hasOwn(leads,segment)){
+if(Object.hasOwn(leads,segment) && document.querySelector('.splash #intro') && document.querySelector('.splash .actions a.button[href="#request"]')){
  document.querySelector('#intro').textContent=leads[segment];
  request.value=segment==='series'?'trial':'agency';
- const cta=document.querySelector('.actions .button');
+ const cta=document.querySelector('.splash .actions a.button[href="#request"]');
  cta.dataset.choice=request.value;
  cta.firstChild.textContent=segment==='series'?'Start with one image ':'Discuss a partnership ';
 }

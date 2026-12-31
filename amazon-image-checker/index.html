@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin">
+<script>
+/* One anonymous count per document. No visitor ID, URL, cookies or referrer. */
+(function () {
+  if (location.origin !== 'https://deyartsdesign.com') return;
+  const args = new URLSearchParams(location.search);
+  const check = (args.get('src') || args.get('utm_source') || '').toLowerCase() === 'website-check';
+  const count = () => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open', {
+    method:'POST', mode:'cors', body:check ? 'check' : 'amazon',
+    credentials:'omit', referrerPolicy:'no-referrer', redirect:'error', keepalive:true
+  }).catch(() => {});
+  if (document.prerendering) document.addEventListener('prerenderingchange',count,{once:true});
+  else count();
+})();
+</script>
+<script src="/analytics.js?v=66c644a9b"></script>
+<link rel="stylesheet" href="../analytics.css?v=bcb05b08a">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Amazon Listing Image Checker | Andrey</title>
+<meta name="description" content="See your main image at phone size. Check its resolution, shape, background and estimated product fill before you upload it to Amazon."><link rel="canonical" href="https://deyartsdesign.com/amazon-image-checker/"><meta property="og:url" content="https://deyartsdesign.com/amazon-image-checker/"><meta property="og:title" content="Free Amazon Listing Image Checker"><meta property="og:description" content="See your main image at phone size. Check its resolution, shape, background and estimated product fill before you upload it to Amazon."><meta property="og:image" content="https://deyartsdesign.com/assets/amazon-design/mugler-angel-star-shaped-perfume-bottle.webp"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="/assets/fonts/Cygre-ExtraBold.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/amazon/listing.css?v=c1494f3d0">
+<link rel="stylesheet" href="/css/services.css?v=3497c6aa6">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Free Amazon Listing Image Checker", "description": "See your main image at phone size. Check its resolution, shape, background and estimated product fill before you upload it to Amazon.", "url": "https://deyartsdesign.com/amazon-image-checker/", "applicationCategory": "DesignApplication", "operatingSystem": "Browser", "image": "https://deyartsdesign.com/assets/amazon-design/mugler-angel-star-shaped-perfume-bottle.webp"}</script><script defer src="/js/service-inquiry.js?v=f11c79349"></script>
+<script defer src="/js/services.js?v=dbba91593"></script>
+<script defer src="/js/checker.js?v=ca081e81c"></script><link rel="stylesheet" href="/css/organic.css?v=bd09c351e">
+</head>
+<body style="--accent:#99c9ff">
+<header><nav class="wrap"><a class="wordmark" href="/">Andrey</a><a href="/services/">Services</a><a href="#request">Review</a><a class="chat" href="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%E2%80%99m%20interested%20in%20Free%20Amazon%20Listing%20Image%20Checker.%20Could%20you%20review%20my%20listing%3F%20https%3A%2F%2Fdeyartsdesign.com%2Famazon-image-checker%2F" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a></nav></header>
+<main class="wrap">
+<section class="tool">
+ <div class="toolintro"><p class="label"><i></i>Free tool · Main image</p>
+ <h1>Amazon image<br><em>checker.</em></h1>
+ <p class="lead" id="intro">See your main image at phone size. Check its resolution, shape, background and estimated product fill before you upload it to Amazon.</p>
+ <div class="drop ym-hide-content">
+ <div class="actions"><button type="button" class="button" id="choose">Choose a photo <span>↑</span></button>
+ <button type="button" id="example">Use an example</button></div>
+ <input id="local" type="file" accept="image/png,image/jpeg,image/webp" hidden class="ym-disable-keys">
+ <p id="formats">Or drop a JPG, PNG or WebP here · Up to 15 MB</p>
+ <p>Checked on this device. Your image stays in your browser.</p>
+ <p id="feedback" role="status" aria-live="polite"></p></div>
+ </div>
+ <div class="preview ym-hide-content"><div class="bar"><span id="preview-label">Example · Mugler Angel</span><button hidden id="clear" type="button">Clear ×</button></div>
+ <div class="paper"><canvas width="600" height="600" aria-label="Your image preview" hidden></canvas><img id="product-photo" alt="Mugler Angel star-shaped bottle on white" src="/assets/amazon-design/mugler-angel-star-shaped-perfume-bottle.webp"><div id="outline" hidden></div></div>
+ <div class="bar modes" role="group" aria-label="Preview size"><button type="button" data-size="100%" aria-pressed="true">Full view</button><button type="button" data-size="132px" aria-pressed="false">Phone · 132 px</button></div></div>
+</section>
+<section class="results" id="check-results" hidden tabindex="-1">
+ <p class="label" id="which"></p><h2>Your image <em>check.</em></h2><dl id="numbers"></dl>
+ <p class="method">The outline estimates the longest visible product span in a square thumbnail. Shadows, pale objects and busy backgrounds can change the estimate. This is a visual guide, not an Amazon approval or a category compliance test.</p>
+ <div class="actions"><a class="button" data-choice="review" href="#request">Get three written tips ↘</a><button type="button" id="again">Check another image</button></div></section>
+<section class="story"><h2>Try the <em>phone view.</em></h2><div><p>Switch to the small preview and take a quick look. Can you tell what the item is and how many pieces come with it? If a key feature disappears, try a different angle before adding more detail.</p><p>The preview is a 132 px simulation. Actual search layouts vary by device. Compare the image with the requirements for your product category before publishing.</p><a href="https://sellercentral.amazon.com/seller-forums/discussions/t/3cd8bb69-073a-4e6e-83f2-42c71cbbde17" target="_blank" rel="noopener noreferrer">Amazon image guidance ↗</a></div></section>
+<section class="other"><h2>Explore <em>more.</em></h2><div class="related"><a href="/main-image/">Main images <b>↗</b></a><a href="/amazon-listing-image-audit/">Free image audit <b>↗</b></a><a href="/amazon-image-ab-testing/">Image A/B tests <b>↗</b></a></div></section><section class="split panel" id="request">
+<div><p class="label"><i></i>Direct to Andrey</p><h2>Send me<br><em>your listing.</em></h2>
+<p class="note" id="explain">I’ll review your images and email you three written suggestions.</p>
+<p class="contact">No ASIN yet? Select “Not on Amazon yet?” to enter a product name, or send your brief via <a href="mailto:hello@deyartsdesign.com">email</a> or <a href="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%E2%80%99m%20interested%20in%20Free%20Amazon%20Listing%20Image%20Checker.%20Could%20you%20review%20my%20listing%3F%20https%3A%2F%2Fdeyartsdesign.com%2Famazon-image-checker%2F" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>.</p></div>
+<form id="inquiry" class="ym-hide-content ym-disable-keys" method="post" action="https://oxtihgkurkozsatjcfbw.supabase.co/functions/v1/amazon-request">
+<label>I’m interested in<select class="ym-disable-keys" name="request"><option value="review">Three written suggestions</option><option value="trial">One gallery image</option><option value="agency">A full gallery or partnership</option></select></label>
+<div class="product-mode"><label for="listing-input">Amazon link or ASIN</label><button type="button" class="mode-switch">Not on Amazon yet?</button></div>
+<input class="ym-disable-keys" id="listing-input" name="product" type="text" required maxlength="1500" autocomplete="off" autocapitalize="off" placeholder="Paste an Amazon link or ASIN" spellcheck="false">
+<label>Your email<input class="ym-disable-keys" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@company.com"></label>
+<label hidden aria-hidden="true">Leave blank<input class="ym-disable-keys" type="text" tabindex="-1" name="company" autocomplete="off"></label>
+<button class="button" type="submit"><span id="buttonText">Request my review</span><span>↗</span></button>
+<p class="status" role="status" aria-live="polite"></p>
+<a id="draft" hidden href="mailto:hello@deyartsdesign.com">Open an email draft instead ↗</a>
+<p class="fine">I’ll use your email and product details to reply to this request. No newsletter.</p>
+</form>
+</section>
+</main>
+<dialog id="zoom" aria-label="Image viewer"><div class="viewer-bar"><span class="caption"></span><button class="close" type="button" autofocus>Close ×</button></div><img alt=""><div class="viewer-bar"><output aria-live="polite"></output><div><button class="back" type="button" aria-label="Previous image">←</button><button class="next" type="button" aria-label="Next image">→</button></div></div></dialog>
+<footer class="wrap"><a href="/" class="wordmark">Andrey</a><a href="mailto:hello@deyartsdesign.com">hello@deyartsdesign.com</a><a href="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%E2%80%99m%20interested%20in%20Free%20Amazon%20Listing%20Image%20Checker.%20Could%20you%20review%20my%20listing%3F%20https%3A%2F%2Fdeyartsdesign.com%2Famazon-image-checker%2F" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></footer>
+<button id="analytics-settings" type="button" hidden>Privacy settings</button>
+<aside id="analytics-choice" role="region" aria-labelledby="analytics-title" hidden>
+  <strong id="analytics-title">Allow anonymous usage analytics?</strong>
+  <p>Page loads are counted anonymously. With your permission, I use <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener noreferrer">Yandex Metrica</a> cookies and can match visits to my emails. Form entries stay private. Change your choice in the footer.</p>
+  <div><button type="button" data-decline>Decline</button><button type="button" data-accept>Allow</button></div>
+</aside>
+</body></html>

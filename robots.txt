@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://deyartsdesign.com/sitemap.xml
+Sitemap: https://deyartsdesign.com/images.xml
