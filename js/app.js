@@ -78,7 +78,40 @@
       zoom.textContent = active ? "Fit width" : "Zoom in";
       zoom.setAttribute("aria-pressed", String(active));
     }
+    const tabs=viewer.querySelector('.study-tabs');
+    let pages=[], activePage=0;
     function openStudy(link) {
+      const byHref=new Map();
+      for (const item of link.closest('.study').querySelectorAll('[data-preview]')){
+        if (!byHref.has(item.href)) byHref.set(item.href,item);
+      }
+      pages=[...byHref.values()];
+      activePage=pages.findIndex(item=>item.href===link.href);
+      const artwork=pages.some(item=>item.classList.contains('artwork'));
+      tabs.replaceChildren();
+      pages.forEach((item,i)=>{
+        const btn=document.createElement('button');
+        btn.type='button';
+        btn.textContent=artwork ? item.classList.contains('artwork')?'Design':'Report' :
+          item.querySelector('span')?.textContent.replace(' ↗','')||'Report '+(i+1);
+        btn.onclick=()=>choose(i);
+        tabs.append(btn);
+      });
+      tabs.hidden=pages.length<2;
+      showPage(link);
+      showPortfolioViewer(viewer, link);
+      box.scrollTo(0,0);
+    }
+    function choose(index){
+      if(!pages[index] || activePage===index) return;
+      const direction=Math.sign(index-activePage);
+      activePage=index;
+      showPage(pages[index]);
+      box.scrollTo(0,0);
+      easeInSlide(content,direction);
+    }
+    function showPage(link) {
+      [...tabs.children].forEach((tab,i)=>tab.setAttribute('aria-pressed',String(i===activePage)));
       var template = document.getElementById(link.dataset.panels || "");
       var name = link.dataset.preview;
       title.textContent = name;
@@ -96,9 +129,14 @@
         if (link.href.includes("caps-design")) content.classList.add("single-cap");
       }
       setZoom(false);
-      showPortfolioViewer(viewer, link);
-      box.scrollTo(0, 0);
     }
+    pageGesture(viewer.querySelector('form'),{dismiss:viewer, handle:true});
+    pageGesture(box,{
+      enabled:()=>phoneLayout() && !content.classList.contains('magnified'),
+      dismiss:viewer, step:dir=>choose(activePage+dir),
+      drag:dx=>{content.style.translate=Math.max(-48,Math.min(48,dx*.32))+'px 0';},
+      restore:()=>content.style.removeProperty('translate')
+    });
 
     document.querySelectorAll("[data-preview]").forEach(function (link) {
       link.addEventListener("click", function (event) {
@@ -127,6 +165,8 @@
     });
     viewer.addEventListener("close", function () {
       content.replaceChildren();
+      pages=[];
+      tabs.replaceChildren();
     });
   }
 
@@ -172,6 +212,7 @@
       return src.replace(/-sm(?=\.[a-z]+(?:\?|$))/i, "");
     };
     var openLightbox = function (thumb) {
+      if (window.openTrimmerSlide?.(thumb)) return;
       var original = thumb.currentSrc || thumb.src;
       var full = fullSource(original);
       largeImage.alt = thumb.alt || "Expanded listing slide";
