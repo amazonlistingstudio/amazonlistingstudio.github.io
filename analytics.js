@@ -28,6 +28,14 @@
   let from;
   try { from = new URL(document.referrer); } catch { from = null; }
   function source() {
+    const channel = incomingChannel();
+    const id = document.querySelector('meta[name="seller-guide"]')?.content;
+    if (!link && !campaign && /^g[0-9]{3,5}$/.test(id || '') && (!from || from.origin !== site)) {
+      return channel + '-' + id;
+    }
+    return channel;
+  }
+  function incomingChannel() {
     if (link) return 'email';
     if (campaign) return campaign;
     if (!from || from.origin === site) return 'direct';

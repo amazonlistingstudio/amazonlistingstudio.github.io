@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin">
+<script>
+/* One anonymous count per document. No visitor ID, URL, cookies or referrer. */
+(function () {
+  if (location.origin !== 'https://deyartsdesign.com') return;
+  const args = new URLSearchParams(location.search);
+  const check = (args.get('src') || args.get('utm_source') || '').toLowerCase() === 'website-check';
+  const count = () => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open', {
+    method:'POST', mode:'cors', body:check ? 'check' : 'amazon',
+    credentials:'omit', referrerPolicy:'no-referrer', redirect:'error', keepalive:true
+  }).catch(() => {});
+  if (document.prerendering) document.addEventListener('prerenderingchange',count,{once:true});
+  else count();
+})();
+</script>
+<script src="/analytics.js?v=66c644a9b"></script>
+<link rel="stylesheet" href="../analytics.css?v=bcb05b08a">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon listing image and A+ Content guides | Andrey</title>
+<meta name="description" content="How to choose, sequence and test Amazon product photos. Explore gallery layouts and conversion experiments for online brands."><link rel="canonical" href="https://deyartsdesign.com/guides/">
+<meta property="og:url" content="https://deyartsdesign.com/guides/"><meta property="og:type" content="website">
+<meta property="og:title" content="Amazon listing image and A+ Content guides"><meta property="og:description" content="How to choose, sequence and test Amazon product photos. Explore gallery layouts and conversion experiments for online brands.">
+<meta property="og:image" content="https://deyartsdesign.com/assets/amazon-design/vgr-grooming-kit-laid-out-with-all-attachments.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" href="/guides/feed.xml" title="Amazon seller guides">
+<link rel="stylesheet" href="/guides.css?v=9821f7e4ac">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "url": "https://deyartsdesign.com/guides/", "headline": "Amazon listing image and A+ Content guides", "description": "How to choose, sequence and test Amazon product photos. Explore gallery layouts and conversion experiments for online brands.", "image": ["https://deyartsdesign.com/assets/amazon-design/vgr-grooming-kit-laid-out-with-all-attachments.jpg", "https://deyartsdesign.com/assets/amazon-design/vgr-guide-combs-and-trimming-examples.jpg"], "author": {"@type": "Person", "name": "Andrey", "url": "https://deyartsdesign.com/"}}</script>
+</head><body><header><a class="brand" href="/">ANDREY</a><a href="/guides/">Seller guides</a><a class="action" href="/amazon-listing-image-audit/">Get a review ↗</a></header><main><div class="intro"><h1>Amazon listing <em>guides</em></h1><p>Practical image tests, A+ examples and real project results for sellers.</p></div><div class="stories"><a class="story" href="/guide-amazon-listing-image-order/"><figure><img src="/assets/amazon-design/vgr-grooming-kit-laid-out-with-all-attachments.jpg" width="1200" height="1200" alt="VGR grooming kit laid out with all attachments" fetchpriority="high"></figure><div><div class="stamp"><span class="topic">Gallery</span><time datetime="2026-12-31">Dec 31, 2026</time></div>
+  <h2>Which Amazon listing image should come second?</h2><p>A shopper looking at a beard trimmer can recognize it in a second. Figuring out which comb will leave a short, even beard takes longer. That gap is where I’d spend the second image.</p><span class="more">Read guide ↗</span></div></a></div></main>
+<footer><a href="/">Andrey</a><a href="/services/">Design services</a><a href="/guides/feed.xml">RSS</a><a href="mailto:hello@deyartsdesign.com">hello@deyartsdesign.com</a></footer>
+<button id="analytics-settings" type="button" hidden>Privacy settings</button>
+<aside id="analytics-choice" role="region" aria-labelledby="analytics-title" hidden>
+  <strong id="analytics-title">Allow analytics and session replay?</strong>
+  <p>Page loads are counted anonymously. With your permission, I use <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener noreferrer">Yandex Metrica</a> cookies and session replay and can match visits to my emails. Form entries stay private. Change your choice in the footer.</p>
+  <div><button type="button" data-decline>Decline</button><button type="button" data-accept>Allow</button></div>
+</aside>
+</body></html>

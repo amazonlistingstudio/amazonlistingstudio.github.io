@@ -1,0 +1,50 @@
+name: Publish reviewed seller guides
+on:
+  schedule:
+    - cron: '17 7,14 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: release-seller-guides
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Validate calendar and render due guide
+        id: release
+        run: python3 .github/editorial/release.py --release
+      - name: Update site and verify public release
+        if: steps.release.outputs.latest != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LATEST: ${{ steps.release.outputs.latest }}
+        run: |
+          set -euo pipefail
+          git add -- 'guide-*/index.html' guides/index.html guides/feed.xml sitemap.xml
+          changed=no
+          if ! git diff --cached --quiet; then
+            git -c user.name='Andrey' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Update seller guides through $LATEST"
+            git push origin HEAD:main
+            changed=yes
+          fi
+          live() {
+            local page="https://deyartsdesign.com"
+            curl --fail --silent --max-time 20 "$page$LATEST" | grep -F "rel=\"canonical\" href=\"$page$LATEST\"" >/dev/null &&
+            curl --fail --silent --max-time 20 "$page/guides/" | grep -F "href=\"$LATEST\"" >/dev/null &&
+            curl --fail --silent --max-time 20 "$page/sitemap.xml" | grep -F "<loc>$page$LATEST</loc>" >/dev/null
+          }
+          if [[ "$changed" == yes || "$GITHUB_EVENT_NAME" == workflow_dispatch ]] || ! live; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+            sleep 25
+          fi
+          for n in {1..14}; do
+            if live; then echo "Verified $LATEST"; exit 0; fi
+            sleep 20
+          done
+          exit 1

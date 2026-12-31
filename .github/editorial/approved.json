@@ -1,0 +1,1381 @@
+[
+ {
+  "n": 1,
+  "slug": "amazon-listing-image-order",
+  "topic": "Gallery",
+  "title": "Which Amazon listing image should come second?",
+  "dek": "A shopper looking at a beard trimmer can recognize it in a second. Figuring out which comb will leave a short, even beard takes longer. That gap is where I’d spend the second image.",
+  "sections": [
+   [
+    "Start with a purchase decision",
+    "Imagine you have two shots ready. One shows a motor in close-up. The other shows the combs next to examples of the lengths they leave. Both belong in a product gallery. Which would you put immediately after the main photo?",
+    "I’d look for the question a buyer needs answered before the rest of the pitch matters. If a buyer wants to keep a particular length, a motor diagram can wait. If the box contents are confusing because several kits share a product page, a clear inventory may have to go first.",
+    "In the VGR example, a flat lay helps you count the tools. The length guide helps you choose one. Cover the captions for a moment and look at the difference between those two jobs."
+   ],
+   [
+    "Build a sequence you can test",
+    "Put the current gallery in a row on your phone. Give every frame a question a buyer might ask. “Which attachments do I get?” and “Which one do I use?” are useful labels. “Premium quality” gives you no way to tell whether a picture works.",
+    "Look for a question that nobody answers until the fifth or sixth image. Move that answer into the second slot on a copy of the gallery. Leave the other artwork alone so you can tell what changed.",
+    "For a trimmer I’d try the length guide first, then the contents, a close-up of the attachment mechanism and a view of the tool in use. For a replacement part I’d start with fit. The product determines the order."
+   ],
+   [
+    "Try it before you pay for a reshoot",
+    "Show the first two frames to someone who hasn’t read the listing. Ask them to choose an attachment for the trim they want and explain why. If they can point to it, you have a useful second image. If they start guessing, note the first word or measurement they went looking for.",
+    "You can run that check with rough crops. A polished layout won’t fix a missing view of the comb or an unclear link between a number and a result."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/vgr-grooming-kit-laid-out-with-all-attachments.jpg",
+    "alt": "VGR grooming kit laid out with all attachments",
+    "w": 1200,
+    "h": 1200
+   },
+   {
+    "src": "/assets/amazon-design/vgr-guide-combs-and-trimming-examples.jpg",
+    "alt": "VGR guide combs and trimming examples",
+    "w": 1200,
+    "h": 1200
+   }
+  ],
+  "target": "amazon-listing-image-audit",
+  "button": "Ask for three notes on your image order",
+  "date": "2026-12-31"
+ },
+ {
+  "n": 2,
+  "slug": "robot-vacuum-a-plus-test",
+  "topic": "A+ Content",
+  "title": "What changed in a robot vacuum A+ test on Amazon?",
+  "dek": "The least glamorous part of this Rowenta project is a hand taking a mop pad off a vacuum. That’s the picture I’d keep if a brand asked me to cut the page down.",
+  "sections": [
+   [
+    "A room gives the map a job",
+    "A line on a floor plan can tell you where a robot travels. A room with chairs gives that line a purpose. You can follow the path past a table leg and judge what navigation looks like in a space you recognize.",
+    "The sequence then moves to controls and clearance. The app earns its place by showing a decision the owner can make. A low piece of furniture gives the next frame a different job. A buyer can start thinking about the gap beneath their own sofa."
+   ],
+   [
+    "The moment after cleaning",
+    "I like to ask a brand to finish the demonstration. When the robot stops, what has to happen before the next run? On this page, a close view of the removable pad makes the maintenance step visible. The final parts layout gives the buyer a chance to check the contents.",
+    "If you’re preparing a shoot for an appliance, put that last minute of use on the shot list. A hand reaching for a tab or releasing a latch can tell a shopper more about ownership than another wide view of the room."
+   ],
+   [
+    "Read the result with care",
+    "In the Amazon A/B report for this product, conversion moved from 1.21% to 1.89%. That is a difference of 0.68 percentage points. The report estimated a 95% probability that the new version would outperform the original.",
+    "The test compared versions. It cannot tell us whether the pad photo, navigation diagram or another change made the difference. If I wanted to investigate the maintenance question alone, I’d keep the rest of the page fixed and vary that one module in a follow-up test."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/rowenta-robot-vacuum-mapping-a-room.webp",
+    "alt": "Rowenta robot vacuum mapping a room",
+    "w": 1831,
+    "h": 751
+   },
+   {
+    "src": "/assets/amazon-design/rowenta-mop-pad-removal-detail.webp",
+    "alt": "Rowenta mop pad removal detail",
+    "w": 1833,
+    "h": 753
+   }
+  ],
+  "target": "case-rowenta",
+  "button": "Open the Rowenta design and A/B report",
+  "date": "2027-01-02"
+ },
+ {
+  "n": 3,
+  "slug": "amazon-main-image-phone-test",
+  "topic": "Main image",
+  "title": "Can shoppers recognize your Amazon main image on a phone?",
+  "dek": "A watch face can look beautifully detailed on a monitor and turn into a black circle in a small search result. My first check takes less time than opening the design file.",
+  "sections": [
+   [
+    "Look away from the original",
+    "Open the image at a small size and close the large preview. Otherwise you’ll keep filling in details from memory. Ask someone else to tell you what they see and where the strap ends.",
+    "In the watch example, the face, side button and strap form the silhouette. If two of those shapes merge, changing the camera angle may help more than sharpening the whole file."
+   ],
+   [
+    "Compare two crops at the same size",
+    "Keep the canvas square. Try one crop with a little more space around the watch and another with the product larger. Compare both side by side at the same width. A crop that clips the buckle or hides the side button can cost more information than it gains in size.",
+    "On the site I use a 132 px preview to make this easy to repeat. It’s a simulation. The exact size a shopper sees depends on the device and search layout."
+   ],
+   [
+    "Know when to stop",
+    "Once the product is recognizable, put the wrist shot beside it. That second view should answer a different question about scale. If someone recognizes the watch but can’t judge the fit, you already know which picture needs work.",
+    "The checker runs in your browser. Its estimate of product fill can be off for pale edges or heavy shadows, so trust the visible outline when those disagree."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/black-smartwatch-on-a-white-background.webp",
+    "alt": "Black smartwatch on a white background",
+    "w": 1200,
+    "h": 1200
+   },
+   {
+    "src": "/assets/img/work/smartwatch/02.webp",
+    "alt": "Smartwatch feature icons over an on-wrist view",
+    "w": 1200,
+    "h": 1200
+   }
+  ],
+  "target": "amazon-image-checker",
+  "button": "Try the free main image checker",
+  "date": "2027-01-05"
+ },
+ {
+  "n": 4,
+  "slug": "matcha-listing-photography",
+  "topic": "Gallery",
+  "title": "Which matcha photos belong in the gallery and which belong in A+?",
+  "dek": "A finished latte makes me want a drink. A spoonful of matcha tells me what I’ll receive. When the product is a powder, that distinction changes the shot list.",
+  "sections": [
+   [
+    "Photograph the thing that arrives",
+    "For CHAMAKI the scoop gives the powder a visible edge and a scale reference. Leave enough of the utensil in frame for someone to recognize it. An extreme macro of the powder can look like a patch of green fabric.",
+    "Put the serving suggestion nearby. A shopper should be able to move from ingredient to drink without wondering whether the pouch contains a premixed latte."
+   ],
+   [
+    "Save a small lesson for A+",
+    "A whisking sequence can slow down a gallery when the shopper is still working out what’s inside the package. Lower on the page there’s room to show the bowl, the tool and the change in texture.",
+    "Try covering the instructions on your sequence. If you can still put the photos in order, the process is probably visible. If every tile looks like the same cup, ask for a halfway shot."
+   ],
+   [
+    "What the numbers cover",
+    "The CHAMAKI report shows ad click-through rate moving from 0.16% to 0.56% and conversion from 3.1% to 7.2%. Several parts of the listing changed together. Those numbers belong to the combined update. They don’t tell us what the scoop photo achieved on its own."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/chamaki-matcha-powder-on-a-wooden-scoop.webp",
+    "alt": "CHAMAKI matcha powder on a wooden scoop",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/assets/amazon-design/chamaki-matcha-whisking-sequence.webp",
+    "alt": "CHAMAKI matcha whisking sequence",
+    "w": 1024,
+    "h": 286
+   }
+  ],
+  "target": "case-chamaki",
+  "button": "See the CHAMAKI gallery and results",
+  "date": "2027-01-07"
+ },
+ {
+  "n": 5,
+  "slug": "amazon-cap-image-test",
+  "topic": "Testing",
+  "title": "When more units sold still leaves an Amazon image test undecided",
+  "dek": "One gallery version sold 86 units. The other sold 69. Would you put “winning design” above that chart? I’d leave that line out.",
+  "sections": [
+   [
+    "Separate the two experiments",
+    "Water Bargain tested the main image and supporting gallery separately. In the main image report the unit counts were 57 and 70. In the gallery report they were 69 and 86. Combining those into a single lift would erase the distinction between the two experiments.",
+    "The cap also poses two different design questions. Can a shopper see how to lift the tab? Can they tell whether the cap will fit their bottle? The answer to one might be a detailed photo. The other may need an accurate view of the opening."
+   ],
+   [
+    "Read beyond the bar height",
+    "The estimated probabilities of a win were 65% for the main image and 67% for the gallery. Both comparisons left considerable uncertainty. Higher observed sales gave us a direction to investigate, without settling the question.",
+    "If the next test is about fit, I’d preserve the main image, price and gallery order. Change just the compatibility frame and decide what would count as a useful result before starting."
+   ],
+   [
+    "A question for your next review",
+    "Ask the person presenting the numbers to show both versions, the periods, the conversion measure and the estimate of uncertainty. If all you see is a pair of totals, you’re missing information you need to make the decision."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/water-bargain-cap-with-pull-tab-and-three-detail-views.webp",
+    "alt": "Water Bargain cap with pull tab and three detail views",
+    "w": 569,
+    "h": 601
+   },
+   {
+    "src": "/assets/amazon-design/water-bargain-bottle-seal-and-compatibility-gallery.webp",
+    "alt": "Water Bargain bottle seal and compatibility gallery",
+    "w": 800,
+    "h": 308
+   }
+  ],
+  "target": "case-water-bargain",
+  "button": "Read both Water Bargain reports",
+  "date": "2027-01-09"
+ },
+ {
+  "n": 6,
+  "slug": "cosmetic-shade-guide",
+  "topic": "Gallery",
+  "title": "How to compare lip shades without making every swatch look alike",
+  "dek": "A shopper who has already picked a gloss may still be stuck between two adjacent shades. The gallery can make that last choice easier.",
+  "sections": [
+   [
+    "Keep one light source",
+    "Ask for a row of samples with the same amount of product, distance and exposure. A change in the light can make two similar tints appear farther apart than they really are.",
+    "In the LANEIGE example a single application shot gives context. The comparison view lets someone move between the shades without mentally correcting for a different crop each time."
+   ],
+   [
+    "Match the selector",
+    "Copy each shade name from the live variant selector. Ask someone to pick a swatch, then find it on the page. A shorthand used by the studio can make that simple task surprisingly hard.",
+    "Where the shade names are long, place them close to their own sample. Check at phone width that a two-line name doesn’t drift into the next column."
+   ],
+   [
+    "Check the closest pair",
+    "View the two most similar colors together on a second screen. If they merge, review the original photos and the labels before adjusting saturation. A digital preview can help narrow a choice, but it can’t promise an exact match on every display."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/laneige-glaze-craze-tinted-lip-serum-with-model.webp",
+    "alt": "LANEIGE Glaze Craze tinted lip serum with model",
+    "w": 1340,
+    "h": 549
+   },
+   {
+    "src": "/assets/amazon-design/laneige-shade-comparison-across-six-lip-swatches.webp",
+    "alt": "LANEIGE shade comparison across six lip swatches",
+    "w": 1340,
+    "h": 549
+   }
+  ],
+  "target": "amazon-lip-care-design",
+  "button": "Explore lip care listing examples",
+  "date": "2027-01-12"
+ },
+ {
+  "n": 7,
+  "slug": "amazon-cookware-set-count",
+  "topic": "Gallery",
+  "title": "How many pans are in a ten-piece cookware set?",
+  "dek": "A pot and its lid may count as two pieces. A buyer looking at a nested stack may count them as one. Work out where the two counts diverge before you plan the layout.",
+  "sections": [
+   [
+    "Start with the packing list",
+    "Lay every item on the table and group the lids by the vessels they fit. Check the list against the exact variation being photographed. Leave the styling tools on another table."
+   ],
+   [
+    "Give the pieces some room",
+    "Shoot the full inventory with a small gap around each rim. Then nest the pots for the storage photo. In the first picture I want to count them. In the second I want to imagine the shelf space they’ll need."
+   ],
+   [
+    "Try a kitchen question",
+    "If a friend asks whether the largest pan has a lid, can you point to the answer without reading the whole description? If two vessels share a lid, that’s worth explaining in a supporting frame."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/stainless-steel-cookware-set-with-matching-lids.webp",
+    "alt": "Stainless steel cookware set with matching lids",
+    "w": 1200,
+    "h": 1200
+   },
+   {
+    "src": "/assets/amazon-design/pots-stacked-for-compact-storage.webp",
+    "alt": "Pots stacked for compact storage",
+    "w": 1200,
+    "h": 1200
+   }
+  ],
+  "target": "amazon-kitchen-design",
+  "button": "See kitchen product design",
+  "date": "2027-01-14"
+ },
+ {
+  "n": 8,
+  "slug": "laptop-port-diagram",
+  "topic": "Gallery",
+  "title": "How to show laptop ports without a wall of specs",
+  "dek": "A commuter needs to know whether a cable will plug in on the side closest to a desk outlet. A line in a spec table won’t tell them.",
+  "sections": [
+   [
+    "Take a pair of side views",
+    "Shoot both edges with the laptop facing the same way. Leave a hinge or the front lip in view so the reader has a landmark. Mirroring a photograph for symmetry can put a port on the wrong side."
+   ],
+   [
+    "Use labels sparingly",
+    "Keep the names directly beneath the sockets. For neighboring connectors, follow each line with a fingertip at phone size. A line crossing a second socket deserves another layout."
+   ],
+   [
+    "Check the model number",
+    "A connector’s shape alone doesn’t establish its charging or display capabilities. Use the manufacturer’s specifications for the exact configuration. If two versions have different ports, give each its own diagram."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/laptop-side-connectors-with-port-labels.jpg",
+    "alt": "Laptop side connectors with port labels",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "src": "/assets/img/work/laptop/04-keyboard.jpg",
+    "alt": "Laptop keyboard and trackpad viewed from above",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "target": "amazon-electronics-design",
+  "button": "View electronics examples",
+  "date": "2027-01-16"
+ },
+ {
+  "n": 9,
+  "slug": "amazon-skin-care-texture",
+  "topic": "Gallery",
+  "title": "How do you photograph a serum’s texture for Amazon?",
+  "dek": "A drop hanging from a pipette and a swipe across skin describe different moments. If the buyer is worried about a sticky finish, the first one can only take you so far.",
+  "sections": [
+   [
+    "Set up a repeatable comparison",
+    "Keep the amount of serum, lighting direction and surface consistent. Photograph a drop as it lands, then the same sample as it spreads. Keep the unedited files together so you can check what the highlights actually looked like."
+   ],
+   [
+    "Show the contact point",
+    "In a dropper close-up I look for the narrow edge where the liquid meets the surface. If that disappears into a white background, shift the light to the side before darkening the whole picture."
+   ],
+   [
+    "Separate appearance from performance",
+    "A photograph can show a thin layer catching the light. It cannot establish how quickly a formula absorbs on every skin type. Keep the caption about the visible texture and use substantiated product information for anything stronger."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/torriden-serum-texture-in-a-clear-drop.webp",
+    "alt": "Torriden serum texture in a clear drop",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/assets/img/work/beauty/torriden/05.webp",
+    "alt": "Torriden facial serum application",
+    "w": 1400,
+    "h": 1400
+   }
+  ],
+  "target": "beauty",
+  "button": "Browse skincare galleries",
+  "date": "2027-01-19"
+ },
+ {
+  "n": 10,
+  "slug": "amazon-image-test-price",
+  "topic": "Testing",
+  "title": "What if your Amazon redesign and price changed together?",
+  "dek": "The JusSpray report contains a tempting pair of numbers. Units ordered per session went from 8.72% in November to 24.14% in December 2025. The price moved too.",
+  "sections": [
+   [
+    "Check the denominator",
+    "In the earlier period the listing had 147 units ordered across 1,685 sessions. In the later period it had 483 across 2,001. Dividing units by sessions reproduces the reported percentages. That measure can include several units in a single order."
+   ],
+   [
+    "Reconstruct the timeline",
+    "Put the gallery release, average selling price, discounts and traffic changes on one calendar. Mark anything you can’t verify. Here, even the known price change makes it impossible to isolate how much of the difference came from creative work."
+   ],
+   [
+    "Design the next comparison",
+    "For a travel product, I’d test a bag-scale photo against the current image while keeping the offer stable. Before launch, write down the question the photo is meant to answer. In this example it’s whether the bottle fits the buyer’s routine away from home."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/jusspray-travel-skincare-gallery-and-routine-panels.webp",
+    "alt": "JusSpray travel skincare gallery and routine panels",
+    "w": 800,
+    "h": 2625
+   }
+  ],
+  "target": "case-jusspray",
+  "button": "See the JusSpray report",
+  "date": "2027-01-21"
+ },
+ {
+  "n": 11,
+  "slug": "work-light-mounting",
+  "topic": "Gallery",
+  "title": "How to show a magnetic work light actually holding in place",
+  "dek": "A bright patch under the hood tells a mechanic where the beam lands. It can leave the most useful detail outside the frame. What’s holding the light?",
+  "sections": [
+   [
+    "Back up slightly",
+    "Frame the light, its contact surface and enough of the engine bay to orient the viewer. Keep the mounting point clear of hands. A viewer who sees fingers supporting the housing can’t tell whether it stays up by itself."
+   ],
+   [
+    "Show the adjustment",
+    "Use a close detail to explain which part swivels and where the controls sit. Keep the mounting surface in the same position in both views. The reader can then track what moved."
+   ],
+   [
+    "Check what the image implies",
+    "A magnetic base won’t attach to every panel. Verify the surface used in the demonstration and avoid suggesting universal compatibility. Ask a mechanic to point to a plausible place to mount it on their own vehicle."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/magnetic-work-light-mounted-underneath-a-car-hood.jpg",
+    "alt": "Magnetic work light mounted underneath a car hood",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "src": "/assets/amazon-design/work-light-controls-and-charge-indicator.jpg",
+    "alt": "Work light controls and charge indicator",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "target": "amazon-tool-listing-design",
+  "button": "Explore tool listing design",
+  "date": "2027-01-23"
+ },
+ {
+  "n": 12,
+  "slug": "amazon-a-plus-mobile-layout",
+  "topic": "A+ Content",
+  "title": "How to plan mobile A+ Content for a step-by-step routine",
+  "dek": "A wide preparation sequence looks obvious on a studio display. Shrink it to a phone and the whisk, bowl and instruction can land in three different places.",
+  "sections": [
+   [
+    "Cut the strip into moments",
+    "For a matcha routine I’d save separate crops of the powder, first pour and whisking. Keep the action in the middle of each crop so there’s room to build a narrower version."
+   ],
+   [
+    "Read one panel alone",
+    "Hide the neighboring panels. Can you tell what the hand is doing and what the mixture should look like next? Pair each instruction with its own image before considering a decorative background."
+   ],
+   [
+    "Check the actual preview",
+    "Compare the mobile and desktop previews in the editor available to your account. Watch for a caption that appears under the wrong action when the layout stacks. Keep the source crops until you’ve seen both."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/chamaki-morning-matcha-routine.webp",
+    "alt": "CHAMAKI morning matcha routine",
+    "w": 1024,
+    "h": 587
+   },
+   {
+    "src": "/assets/amazon-design/chamaki-tea-preparation-stages.webp",
+    "alt": "CHAMAKI tea preparation stages",
+    "w": 1024,
+    "h": 225
+   }
+  ],
+  "target": "amazon-mobile-a-plus-design",
+  "button": "View mobile A+ examples",
+  "date": "2027-01-26"
+ },
+ {
+  "n": 13,
+  "slug": "amazon-beauty-mask-instructions",
+  "topic": "Gallery",
+  "title": "The missing middle of a face mask demonstration",
+  "dek": "A pouch and a finished beauty shot leave a practical gap. The shopper still needs to know which section of the mask goes where.",
+  "sections": [
+   [
+    "Lay the pieces out",
+    "Photograph the sections in the orientation they’ll have on the face. Keep the openings visible. In the BIODANCE example, seeing how the pieces divide makes the next view easier to interpret."
+   ],
+   [
+    "Follow the same orientation",
+    "Switching from a flat lay to a mirrored portrait can flip a distinctive edge. Compare the cutouts in both shots. If the shape becomes hard to recognize, a closer view of the application may be more useful than another headline."
+   ],
+   [
+    "Describe what changes",
+    "When the material changes appearance during use, show that change under consistent lighting. Check the actual package directions before adding timing. Keep a material demonstration separate from claims about what happens to skin."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/img/work/beauty/biodance/04.webp",
+    "alt": "BIODANCE diagram of the two-piece mask and formula",
+    "w": 1280,
+    "h": 1280
+   },
+   {
+    "src": "/assets/amazon-design/biodance-mask-at-application-and-after-it-turns-transparent.webp",
+    "alt": "BIODANCE mask at application and after it turns transparent",
+    "w": 1280,
+    "h": 1280
+   }
+  ],
+  "target": "beauty",
+  "button": "Explore beauty listing images",
+  "date": "2027-01-28"
+ },
+ {
+  "n": 14,
+  "slug": "amazon-comparison-chart",
+  "topic": "A+ Content",
+  "title": "Which rows belong in an Amazon comparison chart?",
+  "dek": "A customer looking at four similar boxes has one decision to make. Which one goes into the basket? Repeating the same promise across four columns makes that harder.",
+  "sections": [
+   [
+    "Cross out identical rows",
+    "On a working copy, strike through everything shared by the products. If a common feature matters, place it once above the table. The remaining rows are candidates for the comparison."
+   ],
+   [
+    "Name the difference plainly",
+    "For a mask range the useful distinction might be the formula or the intended step in a routine. For products used together, a sequence may work better. The Torriden lineup shows why comparing every bottle as if it were an alternative can be misleading."
+   ],
+   [
+    "Give someone a task",
+    "Ask them to locate one specific product using only the chart. If they have to leave the page to match the package to its name, enlarge that part of the column and cut a lower priority row."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/biodance-mask-comparison-by-formula-and-pack-color.webp",
+    "alt": "BIODANCE mask comparison by formula and pack color",
+    "w": 1280,
+    "h": 1280
+   },
+   {
+    "src": "/assets/amazon-design/torriden-skincare-range-grouped-by-routine.webp",
+    "alt": "Torriden skincare range grouped by routine",
+    "w": 1400,
+    "h": 1400
+   }
+  ],
+  "target": "amazon-product-comparison-design",
+  "button": "See comparison chart design",
+  "date": "2027-01-30"
+ },
+ {
+  "n": 15,
+  "slug": "amazon-kit-contents",
+  "topic": "Gallery",
+  "title": "Which accessories actually come in the box?",
+  "dek": "A wallet beside a bag can look like a styling prop. A detachable strap attached to the bag can disappear from the buyer’s mental inventory altogether.",
+  "sections": [
+   [
+    "Inventory the exact SKU",
+    "Ask the person who packs the order to open a finished unit. Photograph the contents as a reference. A marketing sample can contain a spare or a gift insert that doesn’t ship to customers."
+   ],
+   [
+    "Separate the accessories",
+    "For a crossbody set I’d unclip the strap and lay it beside the bag and wallet in a supporting image. Keep the ends visible so someone can recognize the clips. Use the dressed shot later to show how it hangs."
+   ],
+   [
+    "Run a packing check",
+    "Give a teammate the image and an empty box. Ask what they would pack. Their answer is a quick way to find the difference between the set you meant to show and the set a buyer expects."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/crossbody-bag-with-matching-accessories.webp",
+    "alt": "Crossbody bag with matching accessories",
+    "w": 1200,
+    "h": 1200
+   },
+   {
+    "src": "/assets/img/work/mens-accessories/03.webp",
+    "alt": "Shoulder strap and bag pictured as a gift set",
+    "w": 1200,
+    "h": 1200
+   }
+  ],
+  "target": "amazon-bundle-design",
+  "button": "View bundle image examples",
+  "date": "2027-02-02"
+ },
+ {
+  "n": 16,
+  "slug": "amazon-perfume-refill",
+  "topic": "Gallery",
+  "title": "How to keep a perfume refill from looking like a second bottle",
+  "dek": "A refill demonstration needs two containers in the same frame. That makes it surprisingly easy to imply a bundle.",
+  "sections": [
+   [
+    "Decide which item is for sale",
+    "First photograph the exact product a shopper will receive. Give it a distinct shape and angle that carry through into the demonstration. Keep a reference photo of the retail box in the shoot folder."
+   ],
+   [
+    "Make the connection visible",
+    "In the Mugler example the narrow refill meets the star-shaped bottle. Crop close enough to show the connection, but keep the shoulders of both vessels in frame. A tiny nozzle by itself gives little context."
+   ],
+   [
+    "Test a cropped screenshot",
+    "Show the demonstration alone and ask someone what arrives in the parcel. If they expect both items, add an accurate inclusion note to the supporting image or change the composition. Verify the compatible version with the brand first."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/mugler-angel-refill-held-over-the-bottle.webp",
+    "alt": "Mugler Angel refill held over the bottle",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/assets/img/work/beauty/mugler/05.webp",
+    "alt": "Mugler Angel carton and fragrance bottle",
+    "w": 1400,
+    "h": 1400
+   }
+  ],
+  "target": "amazon-fragrance-design",
+  "button": "See fragrance design examples",
+  "date": "2027-02-04"
+ },
+ {
+  "n": 17,
+  "slug": "amazon-appliance-clearance",
+  "topic": "A+ Content",
+  "title": "Will the robot vacuum fit under my sofa?",
+  "dek": "A robot vacuum can fit beneath a sofa at the front and get stuck at a low crossbar farther in. A single room photo can’t explain that difference.",
+  "sections": [
+   [
+    "Choose a useful measurement",
+    "Get the height at the tallest fixed point from the product team. Check whether a sensor rises above the body. A measurement to the rim can look convincing and still answer the wrong question."
+   ],
+   [
+    "Put the two edges in view",
+    "Shoot close to floor level so the gap and the top of the appliance are visible together. A side-on view makes the relationship easier to judge than a dramatic angle from above."
+   ],
+   [
+    "Invite the right comparison",
+    "Ask a buyer to measure the lowest obstruction along the intended route. Keep any operating clearance recommended by the manufacturer separate from physical height. A fit photo should give the customer a way to check their own space."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/rowenta-robot-passing-under-furniture.webp",
+    "alt": "Rowenta robot passing under furniture",
+    "w": 1831,
+    "h": 744
+   },
+   {
+    "src": "/assets/amazon-design/rowenta-x-plorer-robot-vacuum-overview-panel.webp",
+    "alt": "Rowenta X-Plorer robot vacuum overview panel",
+    "w": 1831,
+    "h": 746
+   }
+  ],
+  "target": "amazon-appliance-design",
+  "button": "View appliance A+ examples",
+  "date": "2027-02-06"
+ },
+ {
+  "n": 18,
+  "slug": "amazon-listing-hair-care",
+  "topic": "Gallery",
+  "title": "How to show when a leave-in spray fits into a routine",
+  "dek": "If the buyer can’t tell whether the spray goes on damp or dry hair, another picture of the finished style is unlikely to settle it.",
+  "sections": [
+   [
+    "Find the starting state",
+    "Review the current directions with the brand. Pick the most common approved use and show the hair at that point. A towel, comb or visible section of damp hair can make the timing clear."
+   ],
+   [
+    "Show one action at a time",
+    "The OUAI material offers several ways to use the product. I’d give one routine a clear beginning and end before introducing the other options. A close crop can show where the hands are working without letting the bottle obscure the action."
+   ],
+   [
+    "Check the sequence silently",
+    "Hide the caption and ask someone when they’d reach for the spray. If the answer changes as soon as the text returns, check whether the photo and instruction imply different moments."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/four-ways-to-apply-ouai-leave-in-conditioner.webp",
+    "alt": "Four ways to apply OUAI leave-in conditioner",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/assets/amazon-design/ouai-conditioner-application-on-damp-hair.webp",
+    "alt": "OUAI conditioner application on damp hair",
+    "w": 1340,
+    "h": 549
+   }
+  ],
+  "target": "amazon-hair-care-design",
+  "button": "Explore hair care design",
+  "date": "2027-02-09"
+ },
+ {
+  "n": 19,
+  "slug": "amazon-product-fill",
+  "topic": "Main image",
+  "title": "Why a pale bottle can fool a product image checker",
+  "dek": "A transparent cap can almost disappear against a white background. An automated outline may decide the bottle ends at the shoulder.",
+  "sections": [
+   [
+    "Check the highest point",
+    "Compare the small preview with the full photo. Look for a missing cap, a pale edge or a faint dispenser. A tool estimating the longest visible span can miss those areas even when the file contains the entire product."
+   ],
+   [
+    "Look at the other extreme",
+    "A pronounced shadow can make the estimated outline larger than the item itself. Compare the visible product edge to the canvas edge manually before cropping closer."
+   ],
+   [
+    "Keep the actual shape",
+    "If the bottle needs separation, try controlling reflections at the shoot. A narrow dark card placed outside the frame can define a clear edge in glass. Keep a truthful reference alongside the edited image so the cap still looks transparent."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/img/work/beauty/torriden/01.webp",
+    "alt": "Torriden Dive In serum bottle on white",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/assets/img/work/beauty/torriden/02.webp",
+    "alt": "Torriden serum dropper surrounded by water",
+    "w": 1400,
+    "h": 1400
+   }
+  ],
+  "target": "amazon-image-checker",
+  "button": "Check a photo on your device",
+  "date": "2027-02-11"
+ },
+ {
+  "n": 20,
+  "slug": "smartwatch-calling-demo",
+  "topic": "Gallery",
+  "title": "What can a watch actually do when a call comes in?",
+  "dek": "A number pad fills a tiny watch screen convincingly. I still have a question. Can I leave my phone at home?",
+  "sections": [
+   [
+    "Write down the dependency",
+    "Check the manual for the exact model. If the calling feature needs a nearby paired phone, include that condition in the same picture as the promise. Keep cellular and Bluetooth versions separate."
+   ],
+   [
+    "Photograph the moment of choice",
+    "Frame the wrist with the incoming call controls visible. Use a demo contact. If the wearer can only dismiss the call, a picture of someone talking into the watch would tell the wrong story."
+   ],
+   [
+    "Read the picture without the heading",
+    "Ask a colleague where the phone is during that call. A confidently wrong answer is a good reason to change the scene before you spend time polishing the headline."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/smartwatch-call-controls-and-number-pad.webp",
+    "alt": "Smartwatch call controls and number pad",
+    "w": 1200,
+    "h": 1200
+   },
+   {
+    "src": "/assets/img/work/smartwatch/02.webp",
+    "alt": "Smartwatch feature icons over an on-wrist view",
+    "w": 1200,
+    "h": 1200
+   }
+  ],
+  "target": "amazon-electronics-design",
+  "button": "See more electronics galleries",
+  "date": "2027-02-13"
+ },
+ {
+  "n": 21,
+  "slug": "lip-gloss-applicator",
+  "topic": "Gallery",
+  "title": "What a close-up of a lip gloss applicator leaves out",
+  "dek": "In a close crop, the tip of a lip gloss wand can look almost as wide as a lip. I like the detail, but a buyer needs a sense of how the tip fits.",
+  "sections": [
+   [
+    "Pick a side",
+    "Shoot from an angle that shows the profile and contact surface together. If a recess holds most of the gloss, a straight overhead shot can hide the shape responsible for that."
+   ],
+   [
+    "Include a normal application",
+    "Place the close-up beside an application shot using the same shade. Keep the amount of gloss plausible. A generous ribbon of tint in a studio composition may be far more than a person uses in one pass."
+   ],
+   [
+    "Try a different caption",
+    "Replace a line about precision with the action the customer can see. Can the narrow edge follow the lip line? Show the edge doing that job."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/laneige-applicator-detail-with-a-ribbon-of-tint.webp",
+    "alt": "LANEIGE applicator detail with a ribbon of tint",
+    "w": 1340,
+    "h": 549
+   },
+   {
+    "src": "/assets/amazon-design/laneige-lip-serum-and-model-applying-the-gloss.webp",
+    "alt": "LANEIGE lip serum and model applying the gloss",
+    "w": 1340,
+    "h": 549
+   }
+  ],
+  "target": "amazon-lip-care-design",
+  "button": "Browse lip product examples",
+  "date": "2027-02-16"
+ },
+ {
+  "n": 22,
+  "slug": "amazon-laptop-hinge",
+  "topic": "Gallery",
+  "title": "How far does that laptop hinge really open?",
+  "dek": "A flat laptop viewed from above looks a lot like two rectangles. The interesting part of a folding screen is easier to see from the side.",
+  "sections": [
+   [
+    "Give the movement a fixed point",
+    "Set the base on a level desk and lock the camera low. Keep the keyboard in the same place in each shot. That gives the customer a reference for how far the lid has moved."
+   ],
+   [
+    "Check the limit on the actual unit",
+    "Open the display only as far as the manufacturer allows. A flat hinge alone says nothing about touchscreen support or tablet mode. Avoid sketching an arc beyond the position you can demonstrate."
+   ],
+   [
+    "Put that movement to work",
+    "A second photograph taken across the table can show a colleague reading the screen. If the benefit is sharing a diagram, use a diagram that remains legible from that angle."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/laptop-hinge-opening-through-180-degrees.jpg",
+    "alt": "Laptop hinge opening through 180 degrees",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "src": "/assets/amazon-design/laptop-display-with-screen-specifications.jpg",
+    "alt": "Laptop display with screen specifications",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "target": "amazon-electronics-design",
+  "button": "Explore electronics listing design",
+  "date": "2027-02-18"
+ },
+ {
+  "n": 23,
+  "slug": "work-light-beam-comparison",
+  "topic": "Testing",
+  "title": "How to compare beam patterns without changing the exposure",
+  "dek": "Take two photos of a work light on automatic exposure. The camera may brighten the darker scene enough to hide the very difference you wanted to show.",
+  "sections": [
+   [
+    "Fix the scene",
+    "Mark the position of the lamp and tripod. Keep the target wall, ambient light, battery condition and camera settings consistent. Include something with a familiar outline at the edge of the frame."
+   ],
+   [
+    "Name the mode in use",
+    "Use the wording printed on the control or in the manual. A customer looking for a wide spread needs to know which setting produced it. Place each name close to its own beam."
+   ],
+   [
+    "Watch the edges",
+    "Check whether the center of the bright beam has clipped to white. If it has, adjust exposure and repeat the whole set. Leave measured output claims to verified specifications."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/work-light-beam-patterns-in-a-grid.jpg",
+    "alt": "Work light beam patterns in a grid",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "src": "/assets/img/work/pathlight/05-beam-range.jpg",
+    "alt": "Outdoor beam distance illustration",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "target": "amazon-tool-listing-design",
+  "button": "View work light examples",
+  "date": "2027-02-20"
+ },
+ {
+  "n": 24,
+  "slug": "amazon-skincare-ingredient-image",
+  "topic": "A+ Content",
+  "title": "How to turn a serum ingredient list into a useful picture",
+  "dek": "A serum drop can show the color of a formula. It cannot tell me how much of a particular ingredient is in the bottle.",
+  "sections": [
+   [
+    "Choose a source first",
+    "Put the current carton and approved product copy beside the layout. Circle the exact ingredient name. Watch for an ingredient blend and a single ingredient with similar names. A percentage for one may describe something quite different from the other."
+   ],
+   [
+    "Give the detail a place",
+    "I’d keep the dropper in view and put the ingredient name near the formula detail. If the approved wording includes a qualification, make it readable at the same time as the claim."
+   ],
+   [
+    "Read the smallest crop",
+    "Cover the outer edges of the composition. Does the center now suggest a stronger result than the original copy? Move the qualification or simplify the statement until they stay together."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/img/work/beauty/medicube/aplus-04.webp",
+    "alt": "medicube formula details with pink serum droplets",
+    "w": 1340,
+    "h": 549
+   },
+   {
+    "src": "/assets/img/work/beauty/medicube/03.webp",
+    "alt": "medicube formula details beside the dropper",
+    "w": 1400,
+    "h": 1400
+   }
+  ],
+  "target": "beauty",
+  "button": "Explore skincare examples",
+  "date": "2027-02-23"
+ },
+ {
+  "n": 25,
+  "slug": "amazon-perfume-range",
+  "topic": "Gallery",
+  "title": "How can buyers tell similar perfume bottles apart?",
+  "dek": "Several bottles can share the same silhouette and even the same cap. A buyer who remembers a scent by name still needs to match it to the correct selection.",
+  "sections": [
+   [
+    "Make a contact sheet",
+    "Export every variant at the size of the smallest preview you plan to use. Shuffle the pictures. Put the live option names on a separate page and try pairing them up."
+   ],
+   [
+    "Find another cue",
+    "If bottle colors are too close, check which part of the actual packaging distinguishes them. Bring that detail into focus. Keep the name and color consistent in the comparison graphic."
+   ],
+   [
+    "Follow one choice",
+    "Select a fragrance and look at the next few photos. A switch to a different bottle halfway through can undo a perfectly clear opening image. Label any range overview explicitly."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/img/work/beauty/nest/aplus-03.webp",
+    "alt": "NEST fragrance range in soft light",
+    "w": 1340,
+    "h": 549
+   },
+   {
+    "src": "/assets/amazon-design/nest-fragrance-collection-in-different-colors.webp",
+    "alt": "NEST fragrance collection in different colors",
+    "w": 1340,
+    "h": 549
+   }
+  ],
+  "target": "amazon-variation-images",
+  "button": "See variation image design",
+  "date": "2027-02-25"
+ },
+ {
+  "n": 26,
+  "slug": "bag-pocket-layout",
+  "topic": "Gallery",
+  "title": "What fits inside a crossbody bag?",
+  "dek": "A hand holding a bag answers a question about scale. To find out whether my phone and wallet will fit together, I need to see past the zipper.",
+  "sections": [
+   [
+    "Pick a realistic load",
+    "Use ordinary objects with documented sizes. Photograph them together beside the open bag. Load the same objects into the actual sample and keep a recognizable corner of each one in view."
+   ],
+   [
+    "Show the tight spot",
+    "Point the camera toward the opening. A rigid phone can be narrower than the inside of a pocket and still be awkward to get through the zipper. Try the movement before shooting."
+   ],
+   [
+    "Finish with the bag closed",
+    "If the contents make the sides bulge, let the photo show that. The finished shape matters to someone planning to wear it across a coat. Mention which props are for scale."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/open-bag-with-pocket-compartments.webp",
+    "alt": "Open bag with pocket compartments",
+    "w": 1200,
+    "h": 1200
+   },
+   {
+    "src": "/assets/amazon-design/close-view-of-the-patterned-bag-material.webp",
+    "alt": "Close view of the patterned bag material",
+    "w": 1200,
+    "h": 1200
+   }
+  ],
+  "target": "amazon-accessories-design",
+  "button": "See accessory listing examples",
+  "date": "2027-02-27"
+ },
+ {
+  "n": 27,
+  "slug": "matcha-drink-ideas",
+  "topic": "A+ Content",
+  "title": "How many serving ideas should a matcha page show?",
+  "dek": "A row of beautiful green drinks can leave a shopper with one practical question. Which of these can I make with the powder in this packet?",
+  "sections": [
+   [
+    "Separate the powder from the recipe",
+    "Keep the product visible. Include a short serving suggestion that names the additions in the pictured drink. A glass of iced milk and a bowl of whisked tea depend on different preparations."
+   ],
+   [
+    "Choose a meaningful contrast",
+    "A hot and an iced preparation give the buyer a choice. Two nearly identical lattes in different glasses might belong in your campaign photography instead."
+   ],
+   [
+    "Trim the list at the shoot",
+    "Write the first step of each preparation beside its thumbnail. If every first step is the same, consider showing it once before the gallery branches into serving ideas."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/chamaki-daily-drink-ideas.webp",
+    "alt": "CHAMAKI daily drink ideas",
+    "w": 966,
+    "h": 784
+   },
+   {
+    "src": "/assets/amazon-design/chamaki-hot-and-iced-drinks-on-a-dark-background.webp",
+    "alt": "CHAMAKI hot and iced drinks on a dark background",
+    "w": 1024,
+    "h": 1024
+   }
+  ],
+  "target": "amazon-food-design",
+  "button": "View food listing design",
+  "date": "2027-03-02"
+ },
+ {
+  "n": 28,
+  "slug": "trimmer-head-change",
+  "topic": "Gallery",
+  "title": "Which way does the trimmer head come off?",
+  "dek": "A floating trimmer head makes the seam visible. It can also make a twist fitting look like something you pull straight up.",
+  "sections": [
+   [
+    "Watch the mechanism",
+    "Ask someone familiar with the sample to change the head according to the instructions. Record where their thumb rests and what moves first. Check that the release is visible from the chosen angle."
+   ],
+   [
+    "Choose a frame on each side of the change",
+    "Keep the handle facing the same way. Use a close view of the connection while it is exposed, then a wider shot of the head seated correctly. Add an arrow only after checking its direction."
+   ],
+   [
+    "Test the image with an object",
+    "Give a reviewer the illustrated instructions and ask them to point to the release on the device. If they point to the power switch, you have found the crop to fix."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/img/work/vgr-trimmer/07.jpg",
+    "alt": "VGR interchangeable head mechanism",
+    "w": 1200,
+    "h": 1200
+   },
+   {
+    "src": "/assets/amazon-design/vgr-trimmer-and-motor-detail.jpg",
+    "alt": "VGR trimmer and motor detail",
+    "w": 1200,
+    "h": 1200
+   }
+  ],
+  "target": "amazon-grooming-design",
+  "button": "Explore grooming product examples",
+  "date": "2027-03-04"
+ },
+ {
+  "n": 29,
+  "slug": "garland-length-doorway",
+  "topic": "Gallery",
+  "title": "Will one garland cover the whole doorway?",
+  "dek": "A garland hanging in a loose curve looks inviting. It also uses up more length than a straight run between the same hooks.",
+  "sections": [
+   [
+    "Keep a record of the setup",
+    "Measure the sample and count how many lengths the stylist uses. Photograph the whole door frame before moving closer. If the scene requires more than one pack, keep that information beside the shot."
+   ],
+   [
+    "Make the route visible",
+    "Overlay a simple path on a separate diagram. Mark the top and the drops down either side. Someone with a measuring tape can follow the same route at home."
+   ],
+   [
+    "Offer a smaller arrangement",
+    "Show how a single length looks across the top or on a chair. Now a customer can see what to expect from the unit being sold even if the hero installation is elaborate."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/decorated-doorway-with-a-seasonal-garland.webp",
+    "alt": "Decorated doorway with a seasonal garland",
+    "w": 1200,
+    "h": 1200
+   },
+   {
+    "src": "/assets/amazon-design/three-ways-to-display-the-garland-at-home.webp",
+    "alt": "Three ways to display the garland at home",
+    "w": 1200,
+    "h": 1200
+   }
+  ],
+  "target": "amazon-home-product-design",
+  "button": "See home product galleries",
+  "date": "2027-03-06"
+ },
+ {
+  "n": 30,
+  "slug": "robot-vacuum-app-screenshot",
+  "topic": "A+ Content",
+  "title": "Does your smart appliance need an app screenshot?",
+  "dek": "A phone floating next to a vacuum tells me the two are connected. I’d keep the phone in the frame if I could also see what the connection lets me do.",
+  "sections": [
+   [
+    "Pick a task worth seeing",
+    "Choose an action the current model supports. If the user can choose a room, show the selected room in the app and that part of the floor plan alongside it."
+   ],
+   [
+    "Use a clean demonstration account",
+    "Capture a sample map. Remove home addresses, customer names, network details and notifications. Confirm the screen is available in the language and version you sell."
+   ],
+   [
+    "Zoom in on the decision",
+    "Shrink the entire layout to phone width. If the selected state has become invisible, crop closer to that control. Keep enough of the interface to make its location recognizable."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/rowenta-app-controls-alongside-the-vacuum.webp",
+    "alt": "Rowenta app controls alongside the vacuum",
+    "w": 1830,
+    "h": 723
+   },
+   {
+    "src": "/assets/amazon-design/rowenta-floor-navigation-path-diagram.webp",
+    "alt": "Rowenta floor navigation path diagram",
+    "w": 1831,
+    "h": 751
+   }
+  ],
+  "target": "amazon-appliance-design",
+  "button": "Explore appliance design",
+  "date": "2027-03-09"
+ },
+ {
+  "n": 31,
+  "slug": "hair-product-texture-comparison",
+  "topic": "Gallery",
+  "title": "What can hair texture photos actually tell a buyer?",
+  "dek": "A lineup of curls can help someone find hair that resembles their own. Put those photographs in the wrong order and they start looking like stages of a treatment.",
+  "sections": [
+   [
+    "Decide what the lineup means",
+    "If the point is to show different hair types, give each image the same amount of space and a descriptive label. Avoid directional arrows or a progression from dim to bright."
+   ],
+   [
+    "Keep the crop consistent",
+    "Compare similar areas of hair at a similar distance. A tight view of one curl and a wide portrait of another make it hard to compare anything except the styling."
+   ],
+   [
+    "Ask for the interpretation",
+    "Show the layout with its heading covered. If a reader sees a transformation where you meant to show variety, change the arrangement before adding more copy."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/ouai-hair-textures-shown-side-by-side.webp",
+    "alt": "OUAI hair textures shown side by side",
+    "w": 1340,
+    "h": 549
+   },
+   {
+    "src": "/assets/img/work/beauty/ouai/aplus-02.webp",
+    "alt": "OUAI spray bottle and texture close-up",
+    "w": 1340,
+    "h": 549
+   }
+  ],
+  "target": "amazon-hair-care-design",
+  "button": "Browse hair care galleries",
+  "date": "2027-03-11"
+ },
+ {
+  "n": 32,
+  "slug": "amazon-wallet-dimensions",
+  "topic": "Gallery",
+  "title": "Which measurement belongs to the wallet?",
+  "dek": "Place a wallet beside a matching shoulder bag and a width label between them. Which item did you measure? That question is easy to miss when you have both samples on your desk.",
+  "sections": [
+   [
+    "Give each object its own baseline",
+    "Put the measurement line next to the edge it describes. Leave a small but visible gap between groups. Check that the endpoints still align after the product is resized."
+   ],
+   [
+    "Name the state",
+    "Is the wallet closed or unfolded? Is the bag measured across the base or the opening? Match the label to the way the sample was measured."
+   ],
+   [
+    "Try a partial view",
+    "Cover the bag and read the wallet measurements. Then reverse the exercise. If the unit disappears with the other product, each group needs a little more context."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/img/work/mens-accessories/02.webp",
+    "alt": "Wallet dimensions alongside the bag",
+    "w": 1200,
+    "h": 1200
+   },
+   {
+    "src": "/assets/amazon-design/crossbody-bag-shown-on-two-outfits.webp",
+    "alt": "Crossbody bag shown on two outfits",
+    "w": 1200,
+    "h": 1200
+   }
+  ],
+  "target": "amazon-accessories-design",
+  "button": "See accessory projects",
+  "date": "2027-03-13"
+ },
+ {
+  "n": 33,
+  "slug": "cookware-compatibility-image",
+  "topic": "Gallery",
+  "title": "Will this pan work on my cooktop?",
+  "dek": "A row of small stove symbols is tidy until a buyer tries to distinguish an induction coil from a radiant heating element on a phone.",
+  "sections": [
+   [
+    "Start with the exact base",
+    "Check the model and size against the manufacturer’s compatibility information. Sets can contain pieces with different construction. Make exceptions visible beside the relevant piece."
+   ],
+   [
+    "Use names alongside symbols",
+    "Write the cooktop types in the words a shopper uses. If a size restriction applies, place it next to the supported type. Keep a diagram of the base construction separate if it crowds the answer."
+   ],
+   [
+    "Test without color",
+    "Look at a grayscale preview. Can you still distinguish a supported surface from an excluded one? A text label survives even if the colors blend together."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/pan-with-cooking-surface-compatibility-icons.webp",
+    "alt": "Pan with cooking surface compatibility icons",
+    "w": 1200,
+    "h": 1200
+   },
+   {
+    "src": "/assets/amazon-design/cookware-base-shown-in-five-layers.webp",
+    "alt": "Cookware base shown in five layers",
+    "w": 1200,
+    "h": 1200
+   }
+  ],
+  "target": "amazon-kitchen-design",
+  "button": "Explore cookware designs",
+  "date": "2027-03-16"
+ },
+ {
+  "n": 34,
+  "slug": "perfume-gift-box",
+  "topic": "Gallery",
+  "title": "Does the perfume arrive gift wrapped?",
+  "dek": "A ribbon in a studio photograph can set an expectation for the parcel. The first question I’d ask a stylist is whether the ribbon actually ships.",
+  "sections": [
+   [
+    "Open a normal unit",
+    "Use a retail unit from the relevant batch. Photograph the outside of its box, then open it to show how the bottle sits inside. Check any seasonal differences before reusing the picture."
+   ],
+   [
+    "Move extra styling aside",
+    "Give flowers, wrapping paper or a tray a separate setting from the contents view. If gift wrapping is optional, make that distinction clear where you show it."
+   ],
+   [
+    "Use the arrival test",
+    "Show the sequence to someone buying a present. Ask what they expect to take out of the shipping carton. Compare the answer to the retail pack before approving the gallery."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/img/work/beauty/nest/aplus-05.webp",
+    "alt": "NEST fragrance gifting presentation",
+    "w": 1340,
+    "h": 549
+   },
+   {
+    "src": "/assets/img/work/beauty/mugler/05.webp",
+    "alt": "Mugler Angel carton and fragrance bottle",
+    "w": 1400,
+    "h": 1400
+   }
+  ],
+  "target": "amazon-fragrance-design",
+  "button": "View fragrance design",
+  "date": "2027-03-18"
+ },
+ {
+  "n": 35,
+  "slug": "robot-vacuum-modes",
+  "topic": "A+ Content",
+  "title": "How do you show the difference between cleaning modes?",
+  "dek": "Mode names make sense to an engineer who built the product. A new owner may just want to know what to choose after breakfast.",
+  "sections": [
+   [
+    "Find the difference in the manual",
+    "For each setting, record what actually changes. It might be the route, intensity or duration. If the route stays the same, two different paths across a room would be misleading."
+   ],
+   [
+    "Hold the room still",
+    "If routes do differ, reuse the same furniture plan and camera angle. Place the starting point in the same position. A buyer can follow what changed without having to relearn the room."
+   ],
+   [
+    "Connect it to the controls",
+    "Use the mode name the owner will see in the app. A short use case can sit below it. Read both together and check that the choice still makes sense without a sales headline."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/amazon-design/rowenta-robot-vacuum-cleaning-mode-diagram.webp",
+    "alt": "Rowenta robot vacuum cleaning mode diagram",
+    "w": 1831,
+    "h": 752
+   },
+   {
+    "src": "/assets/amazon-design/rowenta-cleaning-route-around-furniture.webp",
+    "alt": "Rowenta cleaning route around furniture",
+    "w": 1831,
+    "h": 744
+   }
+  ],
+  "target": "amazon-a-plus-content",
+  "button": "Explore A+ page examples",
+  "date": "2027-03-20"
+ },
+ {
+  "n": 36,
+  "slug": "appliance-maintenance-photos",
+  "topic": "A+ Content",
+  "title": "The appliance photo I’d take after the demo ends",
+  "dek": "After the floor is clean, a photographer might pack up. I’d ask for one more setup with the robot upside down and the cleaning pad still attached.",
+  "sections": [
+   [
+    "Look for the first touch",
+    "Watch how the demonstrator reaches for the part. Keep the point of contact visible. Hands can give an excellent sense of scale while accidentally covering the very latch that matters."
+   ],
+   [
+    "Show what comes away",
+    "Take a second view with the part lifted just clear of its mounting point. Keep the machine facing the same way. A separate inventory photo can show which spare parts come with the model."
+   ],
+   [
+    "Check the handoff",
+    "Give the two shots to someone who missed the demo. Ask them to identify the removable part in the inventory photo. If they can, the sequence connects the job to the piece they’ll handle."
+   ]
+  ],
+  "pics": [
+   {
+    "src": "/assets/img/studies/rowenta-6.webp",
+    "alt": "Rowenta removable cleaning pad in hand",
+    "w": 1833,
+    "h": 753
+   },
+   {
+    "src": "/assets/amazon-design/rowenta-robot-vacuum-accessories-and-parts.webp",
+    "alt": "Rowenta robot vacuum accessories and parts",
+    "w": 1829,
+    "h": 868
+   }
+  ],
+  "target": "case-rowenta",
+  "button": "See the full Rowenta project",
+  "date": "2027-03-23"
+ }
+]
