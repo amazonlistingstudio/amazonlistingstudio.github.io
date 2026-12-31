@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin">
+<script>
+/* One anonymous count per document. No visitor ID, URL, cookies or referrer. */
+(function () {
+  if (location.origin !== 'https://deyartsdesign.com') return;
+  const args = new URLSearchParams(location.search);
+  const check = (args.get('src') || args.get('utm_source') || '').toLowerCase() === 'website-check';
+  const count = () => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open', {
+    method:'POST', mode:'cors', body:check ? 'check' : 'amazon',
+    credentials:'omit', referrerPolicy:'no-referrer', redirect:'error', keepalive:true
+  }).catch(() => {});
+  if (document.prerendering) document.addEventListener('prerenderingchange',count,{once:true});
+  else count();
+})();
+</script>
+<script src="/analytics.js?v=710e63cc1"></script>
+<link rel="stylesheet" href="../analytics.css?v=bcb05b08a">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon Main Image Design and Retouching | Andrey</title>
+<meta name="description" content="I prepare the product image shoppers see in search. I check the silhouette, pack count and label at thumbnail size before moving to full resolution.">
+<link rel="canonical" href="https://deyartsdesign.com/main-image/">
+<meta property="og:url" content="https://deyartsdesign.com/main-image/"><meta property="og:title" content="Amazon Main Image Design and Retouching">
+<meta property="og:description" content="I prepare the product image shoppers see in search. I check the silhouette, pack count and label at thumbnail size before moving to full resolution.">
+<meta property="og:image" content="https://deyartsdesign.com/assets/img/work/beauty/mugler/01.webp">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="/assets/fonts/Cygre-ExtraBold.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/amazon/listing.css?v=c1494f3d0">
+<link rel="stylesheet" href="/css/services.css?v=3497c6aa6">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "url": "https://deyartsdesign.com/main-image/", "name": "Amazon Main Image Design and Retouching", "description": "I prepare the product image shoppers see in search. I check the silhouette, pack count and label at thumbnail size before moving to full resolution.", "provider": {"@type": "Person", "name": "Andrey", "url": "https://deyartsdesign.com/"}, "image": "https://deyartsdesign.com/assets/img/work/beauty/mugler/01.webp"}</script>
+<script defer src="/js/service-inquiry.js?v=2c218fe2d"></script>
+<script defer src="/js/services.js?v=dbba91593"></script>
+</head>
+<body style="--accent:#bad9ff">
+<header><nav class="wrap"><a class="wordmark" href="/">Andrey</a><a href="/services/">Services</a><a href="#request">Contact</a><a class="chat" href="https://wa.me/79114595465?text=Hi%20Andrey%2C%20I%E2%80%99d%20like%20to%20discuss%20main%20images%20for%20my%20product.%20https%3A%2F%2Fdeyartsdesign.com%2Fmain-image%2F" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a></nav></header>
+<main class="wrap">
+<section class="splash"><div class="writing"><p class="label"><i></i>Amazon listing designer</p><h1>Amazon main<br><em>images.</em></h1><p class="lead" id="intro">I prepare the product image shoppers see in search. I check the silhouette, pack count and label at thumbnail size before moving to full resolution.</p>
+<div class="actions"><a href="#request" data-choice="review" class="button">Free listing review <span>↘</span></a><a href="#work" class="subtle">See examples ↓</a></div></div><a href="/assets/img/work/beauty/mugler/01.webp" class="art" data-example="mugler" data-caption="Mugler Angel star-shaped bottle on white" aria-haspopup="dialog" aria-label="Enlarge Mugler Angel star-shaped bottle on white"><img src="/assets/img/work/beauty/mugler/01.webp" alt="Mugler Angel star-shaped bottle on white" fetchpriority="high" decoding="async"></a></section>
+<section id="work"><h2>Selected <em>work.</em></h2><div class="work-grid"><article class="square"><a href="/assets/img/work/beauty/biodance/01.webp" class="art" data-example="biodance" data-caption="BIODANCE mask" aria-haspopup="dialog" aria-label="Enlarge BIODANCE mask"><img src="/assets/img/work/beauty/biodance/01.webp" alt="BIODANCE mask — Make the pack count clear" loading="lazy" decoding="async"></a><div><small>BIODANCE mask</small><h3>Make the pack count clear</h3><p>The outer pack and a single sheet explain the format. The label stays facing the shopper.</p></div></article><article class="square"><a href="/assets/img/work/smartwatch/01.webp" class="art" data-example="smartwatch" data-caption="Smartwatch" aria-haspopup="dialog" aria-label="Enlarge Smartwatch"><img src="/assets/img/work/smartwatch/01.webp" alt="Smartwatch — Keep the shape recognizable" loading="lazy" decoding="async"></a><div><small>Smartwatch</small><h3>Keep the shape recognizable</h3><p>The open strap makes the watch profile visible against white. The screen stays easy to distinguish from the bezel.</p></div></article><article class="square"><a href="/assets/img/studies/caps-design-preview.webp" class="art" data-example="water-bargain" data-caption="Water Bargain caps" aria-haspopup="dialog" aria-label="Enlarge Water Bargain caps"><img src="/assets/img/studies/caps-design-preview.webp" alt="Water Bargain caps — Explain a small mechanism" loading="lazy" decoding="async"></a><div><small>Water Bargain caps</small><h3>Explain a small mechanism</h3><p>A hand pulls the tab on the cap. Three smaller views show its shape from different angles.</p></div></article></div></section><section class="story"><h2>Testing one change</h2><div><p>For Water Bargain, the main image and supporting gallery had separate tests. Main-image conversion moved from 0.157% to 0.182%, with a 65% estimated chance of a win. The result was inconclusive. I would test the next angle separately before changing the gallery.</p><a href="/#water-bargain">See the design and report ↗</a></div></section>
+<section class="faq"><h2>Common <em>questions.</em></h2><div><details><summary>What should I send for a retouch?</summary><p>Send the highest-resolution product photo, packaging artwork and an exact list of what ships with this variation.</p></details><details><summary>Can you prepare another version for a test?</summary><p>Yes. We can change one element, such as the viewing angle, and leave the rest of the composition consistent.</p></details></div></section><section class="other"><h2>Related <em>services.</em></h2><div class="related"><a href="/amazon-listing-design/">Listing design<b>↗</b></a><a href="/amazon-infographics/">Infographics<b>↗</b></a><a href="/amazon-fragrance-design/">Fragrance<b>↗</b></a></div></section><section class="split panel" id="request">
+<div><p class="label"><i></i>Direct to Andrey</p><h2>Send me<br><em>your listing.</em></h2>
+<p class="note" id="explain">I’ll review your images and email you three written suggestions.</p>
+<p class="contact">No ASIN yet? Select “Not on Amazon yet?” to enter a product name, or send your brief via <a href="mailto:hello@deyartsdesign.com">email</a> or <a href="https://wa.me/79114595465?text=Hi%20Andrey%2C%20I%E2%80%99d%20like%20to%20discuss%20main%20images%20for%20my%20product.%20https%3A%2F%2Fdeyartsdesign.com%2Fmain-image%2F" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>.</p></div>
+<form id="inquiry" class="ym-hide-content ym-disable-keys" method="post" action="https://oxtihgkurkozsatjcfbw.supabase.co/functions/v1/amazon-request">
+<label>I’m interested in<select class="ym-disable-keys" name="request"><option value="review">Three written suggestions</option><option value="trial">One gallery image</option><option value="agency">A full gallery or partnership</option></select></label>
+<div class="product-mode"><label for="listing-input">Amazon link or ASIN</label><button type="button" class="mode-switch">Not on Amazon yet?</button></div>
+<input class="ym-disable-keys" id="listing-input" name="product" type="text" required maxlength="1500" autocomplete="off" autocapitalize="off" placeholder="Paste an Amazon link or ASIN" spellcheck="false">
+<label>Your email<input class="ym-disable-keys" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@company.com"></label>
+<label hidden aria-hidden="true">Leave blank<input class="ym-disable-keys" type="text" tabindex="-1" name="company" autocomplete="off"></label>
+<button class="button" type="submit"><span id="buttonText">Request my review</span><span>↗</span></button>
+<p class="status" role="status" aria-live="polite"></p>
+<a id="draft" hidden href="mailto:hello@deyartsdesign.com">Open an email draft instead ↗</a>
+<p class="fine">I’ll use your email and product details to reply to this request. No newsletter.</p>
+</form>
+</section>
+</main>
+<dialog id="zoom" aria-label="Image viewer"><div class="viewer-bar"><span class="caption"></span><button class="close" type="button" autofocus>Close ×</button></div><img alt=""><div class="viewer-bar"><output aria-live="polite"></output><div><button class="back" type="button" aria-label="Previous image">←</button><button class="next" type="button" aria-label="Next image">→</button></div></div></dialog>
+<footer class="wrap"><a href="/" class="wordmark">Andrey</a><a href="mailto:hello@deyartsdesign.com">hello@deyartsdesign.com</a><a href="https://wa.me/79114595465?text=Hi%20Andrey%2C%20I%E2%80%99d%20like%20to%20discuss%20main%20images%20for%20my%20product.%20https%3A%2F%2Fdeyartsdesign.com%2Fmain-image%2F" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></footer>
+<button id="analytics-settings" type="button" hidden>Privacy settings</button>
+<aside id="analytics-choice" role="region" aria-labelledby="analytics-title" hidden>
+  <strong id="analytics-title">Allow analytics and session replay?</strong>
+  <p>Page loads are counted anonymously. With your permission, I use <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener noreferrer">Yandex Metrica</a> cookies and session replay and can match visits to my emails. Form entries stay private. Change your choice in the footer.</p>
+  <div><button type="button" data-decline>Decline</button><button type="button" data-accept>Allow</button></div>
+</aside>
+</body></html>

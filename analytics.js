@@ -142,6 +142,8 @@
       }
       if (a?.protocol === 'mailto:') track('email_click');
       else if (a?.hostname === 'wa.me') track('whatsapp_click',project);
+      else if (a?.dataset.example) track('case_open',a.dataset.example);
+      else if (a?.matches('a.art[data-caption]')) track('slide_open');
       else if (a?.classList.contains('project-cover')) track('case_open',project);
       else if (a?.hasAttribute('data-preview')) track(a.classList.contains('artwork')?'case_open':'report_open',project);
       else if (a?.matches('#work a[href^="/#"]')) track('case_open',a.hash.slice(1));
