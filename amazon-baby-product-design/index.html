@@ -3,21 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin">
-<script>
-/* One anonymous count per document. No visitor ID, URL, cookies or referrer. */
-(function () {
-  if (location.origin !== 'https://deyartsdesign.com') return;
-  const args = new URLSearchParams(location.search);
-  const check = (args.get('src') || args.get('utm_source') || '').toLowerCase() === 'website-check';
-  const count = () => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open', {
-    method:'POST', mode:'cors', body:check ? 'check' : 'amazon',
-    credentials:'omit', referrerPolicy:'no-referrer', redirect:'error', keepalive:true
-  }).catch(() => {});
-  if (document.prerendering) document.addEventListener('prerenderingchange',count,{once:true});
-  else count();
-})();
-</script>
-<script src="/analytics.js?v=66c644a9b"></script>
+<script data-section="service" src="/analytics.js?v=e247ebedf"></script>
 <link rel="stylesheet" href="../analytics.css?v=bcb05b08a">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amazon Baby Product Listing Design | Andrey</title>
@@ -29,7 +15,7 @@
 <script defer src="/js/services.js?v=dbba91593"></script>
 <link rel="stylesheet" href="/css/organic.css?v=bd09c351e">
 </head>
-<body style="--accent:#a8d7ce">
+<body style="--accent:#a8d7ce"><noscript><img hidden alt="" width="1" height="1" crossorigin="anonymous" referrerpolicy="no-referrer" src="https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open?page=service"></noscript>
 <header><nav class="wrap"><a class="wordmark" href="/">Andrey</a><a href="/services/">Services</a><a href="#request">Contact</a><a class="chat" href="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%E2%80%99m%20interested%20in%20Amazon%20Baby%20Product%20Listing%20Design.%20Could%20you%20review%20my%20listing%3F%20https%3A%2F%2Fdeyartsdesign.com%2Famazon-baby-product-design%2F" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a></nav></header>
 <main class="wrap">
 <section class="splash fresh"><div class="writing"><p class="label"><i></i>Amazon listing designer</p><h1>Baby gear,<br><em>unpacked.</em></h1><p class="lead" id="intro">I plan Amazon images for baby and kids’ products around the decisions parents make. A diaper bag, for instance, needs a packing view and a clear list of what ships.</p><div class="actions"><a href="#request" data-choice="review" class="button">Free listing review <span>↘</span></a><a href="#work" class="subtle">See details ↓</a></div></div><div class="diagram kids"><small>Illustrative example</small><h3>Pack the bag</h3><span>What comes with it?</span><div class="diagramrows"><div><strong>Changing mat</strong><span>Included</span></div><div aria-hidden="true" class="dotbox"><i></i></div><div><strong>Bottle</strong><span>Prop</span></div><div aria-hidden="true" class="dotbox"><i class="hollow"></i></div><div><strong>Wipes</strong><span>Prop</span></div><div aria-hidden="true" class="dotbox"><i class="hollow"></i></div></div></div></section><section id="work"><h2>Sample <em>brief.</em></h2><div class="work-grid"><article class="square"><div><small>01 / Pack</small><h3>Give each item a place</h3><p>An overhead view connects each compartment to the item it holds. I distinguish the included changing pad from props such as bottles.</p></div></article><article class="square"><div><small>02 / Carry</small><h3>Show the bag in use</h3><p>I pair an adult carrying the bag with one unobstructed view of the straps. The silhouette stays visible on a small screen.</p></div></article><article class="square"><div><small>03 / Clean</small><h3>Find the care label</h3><p>A detail photo identifies the lining. Only care instructions supplied for that material go into the caption.</p></div></article></div></section><section class="story"><h2>What to <em>send.</em></h2><div><p>Send the open and closed dimensions, a photo of each included part and the exact wording for age or care information. I mark any missing detail before laying out a slide.</p><div class="paths"><a href="/#work-kids" class="route">Baby and kids examples ↗</a><a href="/#aplus-kids" class="route">Kids A+ ↗</a></div></div></section><section class="faq"><h2>Project <em>notes.</em></h2><div><details open><summary>What if the bag comes in two sizes?</summary><p>I can use the same camera angle and scale for both bags, then show the different measurements in one comparison.</p></details></div></section><section class="other"><h2>Explore <em>more.</em></h2><div class="related"><a href="/amazon-infographics/">Infographics <b>↗</b></a><a href="/amazon-listing-redesign/">Listing redesign <b>↗</b></a><a href="/amazon-bundle-design/">Bundles &amp; kits <b>↗</b></a></div></section><section class="split panel" id="request">

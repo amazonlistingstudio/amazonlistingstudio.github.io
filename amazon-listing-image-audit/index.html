@@ -3,21 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin">
-<script>
-/* One anonymous count per document. No visitor ID, URL, cookies or referrer. */
-(function () {
-  if (location.origin !== 'https://deyartsdesign.com') return;
-  const args = new URLSearchParams(location.search);
-  const check = (args.get('src') || args.get('utm_source') || '').toLowerCase() === 'website-check';
-  const count = () => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open', {
-    method:'POST', mode:'cors', body:check ? 'check' : 'amazon',
-    credentials:'omit', referrerPolicy:'no-referrer', redirect:'error', keepalive:true
-  }).catch(() => {});
-  if (document.prerendering) document.addEventListener('prerenderingchange',count,{once:true});
-  else count();
-})();
-</script>
-<script src="/analytics.js?v=66c644a9b"></script>
+<script data-section="service" src="/analytics.js?v=e247ebedf"></script>
 <link rel="stylesheet" href="../analytics.css?v=bcb05b08a">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free Amazon Listing Image Audit | Andrey</title>
@@ -29,7 +15,7 @@
 <script defer src="/js/services.js?v=dbba91593"></script>
 <link rel="stylesheet" href="/css/organic.css?v=bd09c351e">
 </head>
-<body style="--accent:#8cdacb">
+<body style="--accent:#8cdacb"><noscript><img hidden alt="" width="1" height="1" crossorigin="anonymous" referrerpolicy="no-referrer" src="https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open?page=service"></noscript>
 <header><nav class="wrap"><a class="wordmark" href="/">Andrey</a><a href="/services/">Services</a><a href="#request">Contact</a><a class="chat" href="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%E2%80%99m%20interested%20in%20Free%20Amazon%20Listing%20Image%20Audit.%20Could%20you%20review%20my%20listing%3F%20https%3A%2F%2Fdeyartsdesign.com%2Famazon-listing-image-audit%2F" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a></nav></header>
 <main class="wrap">
 <section class="splash fresh"><div class="writing"><p class="label"><i></i>Amazon listing designer</p><h1>Three useful<br><em>changes.</em></h1><p class="lead" id="intro">Send one ASIN and I’ll email three written recommendations for your Amazon images. I look at the search thumbnail, the first swipe and the question most likely to go unanswered.</p><div class="actions"><a href="#request" data-choice="review" class="button">Request three suggestions <span>↘</span></a><a href="#work" class="subtle">See details ↓</a></div></div><a href="/assets/amazon-design/laptop-side-connectors-with-port-labels.jpg" class="art" data-caption="Laptop side connectors with port labels" aria-haspopup="dialog" aria-label="Enlarge Laptop side connectors with port labels"><img width="1254" height="1254" src="/assets/amazon-design/laptop-side-connectors-with-port-labels.jpg" alt="Laptop side connectors with port labels" decoding="async" fetchpriority="high"></a></section><section id="work"><h2>Design <em>decisions.</em></h2><div class="work-grid"><article class="square"><a href="/assets/amazon-design/black-smartwatch-on-a-white-background.webp" class="art" data-caption="Black smartwatch on a white background" aria-haspopup="dialog" aria-label="Enlarge Black smartwatch on a white background"><img width="1200" height="1200" src="/assets/amazon-design/black-smartwatch-on-a-white-background.webp" alt="Black smartwatch on a white background" decoding="async" loading="lazy"></a><div><small>01 / Free image audit</small><h3>At thumbnail size</h3><p>Can you recognize the shape and tell what is included? I check the product outline against the white background.</p></div></article><article class="square"><a href="/assets/amazon-design/laptop-display-with-screen-specifications.jpg" class="art" data-caption="Laptop display with screen specifications" aria-haspopup="dialog" aria-label="Enlarge Laptop display with screen specifications"><img width="1254" height="1254" src="/assets/amazon-design/laptop-display-with-screen-specifications.jpg" alt="Laptop display with screen specifications" decoding="async" loading="lazy"></a><div><small>02 / Free image audit</small><h3>On the first swipe</h3><p>A screen can look impressive without identifying the configuration. I check which specification the buyer sees first.</p></div></article><article class="square"><a href="/assets/amazon-design/vgr-grooming-kit-laid-out-with-all-attachments.jpg" class="art" data-caption="VGR grooming kit laid out with all attachments" aria-haspopup="dialog" aria-label="Enlarge VGR grooming kit laid out with all attachments"><img width="1200" height="1200" src="/assets/amazon-design/vgr-grooming-kit-laid-out-with-all-attachments.jpg" alt="VGR grooming kit laid out with all attachments" decoding="async" loading="lazy"></a><div><small>03 / Free image audit</small><h3>Before a decision</h3><p>I compare the kit picture with the contents list and flag anything that looks like an extra accessory.</p></div></article></div></section><section class="story"><h2>What to <em>send.</em></h2><div><p>Each note names a specific image, the buying question it raises and one practical edit to try. The free review is written feedback. Design files are a separate project.</p><div class="paths"><a href="/amazon-image-checker/" class="route">Try the image checker ↗</a><a href="/case-water-bargain/" class="route">Water Bargain case study ↗</a></div></div></section><section class="faq"><h2>Project <em>notes.</em></h2><div><details open><summary>Can I try a check myself?</summary><p>Yes. Use the image checker below for a local preview, then send the listing if you want feedback on the whole sequence.</p></details></div></section><section class="other"><h2>Explore <em>more.</em></h2><div class="related"><a href="/main-image/">Main images <b>↗</b></a><a href="/amazon-premium-a-plus-design/">Premium A+ <b>↗</b></a><a href="/amazon-listing-redesign/">Listing redesign <b>↗</b></a></div></section><section class="split panel" id="request">

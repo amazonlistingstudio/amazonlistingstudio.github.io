@@ -3,21 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin">
-<script>
-/* One anonymous count per document. No visitor ID, URL, cookies or referrer. */
-(function () {
-  if (location.origin !== 'https://deyartsdesign.com') return;
-  const args = new URLSearchParams(location.search);
-  const check = (args.get('src') || args.get('utm_source') || '').toLowerCase() === 'website-check';
-  const count = () => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open', {
-    method:'POST', mode:'cors', body:check ? 'check' : 'amazon',
-    credentials:'omit', referrerPolicy:'no-referrer', redirect:'error', keepalive:true
-  }).catch(() => {});
-  if (document.prerendering) document.addEventListener('prerenderingchange',count,{once:true});
-  else count();
-})();
-</script>
-<script src="/analytics.js?v=66c644a9b"></script>
+<script data-section="case" src="/analytics.js?v=e247ebedf"></script>
 <link rel="stylesheet" href="../analytics.css?v=bcb05b08a">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JusSpray — Travel Skincare A+ Design | Andrey</title>
@@ -29,7 +15,7 @@
 <script defer src="/js/services.js?v=dbba91593"></script>
 <link rel="stylesheet" href="/css/organic.css?v=bd09c351e">
 </head>
-<body style="--accent:#addbcb">
+<body style="--accent:#addbcb"><noscript><img hidden alt="" width="1" height="1" crossorigin="anonymous" referrerpolicy="no-referrer" src="https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open?page=case"></noscript>
 <header><nav class="wrap"><a class="wordmark" href="/">Andrey</a><a href="/services/">Services</a><a href="#request">Contact</a><a class="chat" href="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%E2%80%99m%20interested%20in%20JusSpray%20%E2%80%94%20Travel%20Skincare%20A%2B%20Design.%20Could%20you%20review%20my%20listing%3F%20https%3A%2F%2Fdeyartsdesign.com%2Fcase-jusspray%2F" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a></nav></header>
 <main class="wrap">
 <section class="splash fresh"><div class="writing"><p class="label"><i></i>Case study · JusSpray</p><h1>JusSpray<br><em>Skincare.</em></h1><p class="lead" id="intro">I used a travel bag to establish scale before showing the bottle and explaining how to use it. The sequence lets a shopper follow the routine on a phone.</p><div class="actions"><a href="#request" data-choice="review" class="button">Discuss my product <span>↘</span></a><a href="#work" class="subtle">See details ↓</a></div></div><a href="/assets/amazon-design/jusspray-travel-skincare-gallery-and-routine-panels.webp" class="art" data-caption="JusSpray travel skincare gallery and routine panels" aria-haspopup="dialog" aria-label="Enlarge JusSpray travel skincare gallery and routine panels"><img width="800" height="2625" src="/assets/amazon-design/jusspray-travel-skincare-gallery-and-routine-panels.webp" alt="JusSpray travel skincare gallery and routine panels" decoding="async" fetchpriority="high"></a></section><section id="work" class="story metrics"><div><p>Units ordered per session</p><h2>8.72% → 24.14%</h2><p>1,685 → 2,001 sessions · 147 → 483 units ordered</p></div><div><p>The report compares November and December 2025. The average selling price also changed. The difference cannot be attributed to design alone.</p><div class="paths"><a href="/assets/img/studies/jusspray-report.webp" class="route">View sales report ↗</a></div></div></section><section class="studyart"><h2>Travel Skincare A+ Design</h2><div><a class="art long" data-caption="JusSpray skincare product gallery" href="/assets/img/studies/jusspray-design.webp"><img src="/assets/img/studies/jusspray-design.webp" loading="lazy" alt="JusSpray skincare product gallery"></a><a class="art long" data-caption="JusSpray complete travel routine" href="/assets/img/studies/jusspray-long.webp"><img src="/assets/img/studies/jusspray-long.webp" loading="lazy" alt="JusSpray complete travel routine"></a></div></section><section class="other"><h2>Explore <em>more.</em></h2><div class="related"><a href="/beauty/">Beauty &amp; skincare <b>↗</b></a><a href="/amazon-listing-image-audit/">Free image audit <b>↗</b></a><a href="/services/">All services <b>↗</b></a></div></section><section class="split panel" id="request">

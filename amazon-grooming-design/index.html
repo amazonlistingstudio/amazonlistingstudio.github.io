@@ -3,21 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin">
-<script>
-/* One anonymous count per document. No visitor ID, URL, cookies or referrer. */
-(function () {
-  if (location.origin !== 'https://deyartsdesign.com') return;
-  const args = new URLSearchParams(location.search);
-  const check = (args.get('src') || args.get('utm_source') || '').toLowerCase() === 'website-check';
-  const count = () => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open', {
-    method:'POST', mode:'cors', body:check ? 'check' : 'amazon',
-    credentials:'omit', referrerPolicy:'no-referrer', redirect:'error', keepalive:true
-  }).catch(() => {});
-  if (document.prerendering) document.addEventListener('prerenderingchange',count,{once:true});
-  else count();
-})();
-</script>
-<script src="/analytics.js?v=66c644a9b"></script>
+<script data-section="service" src="/analytics.js?v=e247ebedf"></script>
 <link rel="stylesheet" href="../analytics.css?v=bcb05b08a">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amazon Grooming and Hair Tool Listing Design | Andrey</title>
@@ -35,7 +21,7 @@
 <script defer src="/js/services.js?v=dbba91593"></script>
 <link rel="stylesheet" href="/css/organic.css?v=bd09c351e">
 </head>
-<body style="--accent:#e6b287">
+<body style="--accent:#e6b287"><noscript><img hidden alt="" width="1" height="1" crossorigin="anonymous" referrerpolicy="no-referrer" src="https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open?page=service"></noscript>
 <header><nav class="wrap"><a class="wordmark" href="/">Andrey</a><a href="/services/">Services</a><a href="#request">Contact</a><a class="chat" href="https://wa.me/79114595465?text=Hi%20Andrey%2C%20I%E2%80%99d%20like%20to%20discuss%20grooming%20%26%20tools%20for%20my%20product.%20https%3A%2F%2Fdeyartsdesign.com%2Famazon-grooming-design%2F" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a></nav></header>
 <main class="wrap">
 <section class="splash"><div class="writing"><p class="label"><i></i>Amazon listing designer</p><h1>Grooming<br><em>tools.</em></h1><p class="lead" id="intro">I turn product photos and technical details into Amazon images for trimmers, styling tools and grooming kits.</p>

@@ -3,21 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin">
-<script>
-/* One anonymous count per document. No visitor ID, URL, cookies or referrer. */
-(function () {
-  if (location.origin !== 'https://deyartsdesign.com') return;
-  const args = new URLSearchParams(location.search);
-  const check = (args.get('src') || args.get('utm_source') || '').toLowerCase() === 'website-check';
-  const count = () => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open', {
-    method:'POST', mode:'cors', body:check ? 'check' : 'amazon',
-    credentials:'omit', referrerPolicy:'no-referrer', redirect:'error', keepalive:true
-  }).catch(() => {});
-  if (document.prerendering) document.addEventListener('prerenderingchange',count,{once:true});
-  else count();
-})();
-</script>
-<script src="/analytics.js?v=66c644a9b"></script>
+<script data-section="case" src="/analytics.js?v=e247ebedf"></script>
 <link rel="stylesheet" href="../analytics.css?v=bcb05b08a">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Water Bargain — Amazon Cap Image Tests | Andrey</title>
@@ -29,7 +15,7 @@
 <script defer src="/js/services.js?v=dbba91593"></script>
 <link rel="stylesheet" href="/css/organic.css?v=bd09c351e">
 </head>
-<body style="--accent:#99c9ff">
+<body style="--accent:#99c9ff"><noscript><img hidden alt="" width="1" height="1" crossorigin="anonymous" referrerpolicy="no-referrer" src="https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open?page=case"></noscript>
 <header><nav class="wrap"><a class="wordmark" href="/">Andrey</a><a href="/services/">Services</a><a href="#request">Contact</a><a class="chat" href="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%E2%80%99m%20interested%20in%20Water%20Bargain%20%E2%80%94%20Amazon%20Cap%20Image%20Tests.%20Could%20you%20review%20my%20listing%3F%20https%3A%2F%2Fdeyartsdesign.com%2Fcase-water-bargain%2F" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a></nav></header>
 <main class="wrap">
 <section class="splash fresh"><div class="writing"><p class="label"><i></i>Case study · Water Bargain</p><h1>Water Bargain<br><em>Image tests.</em></h1><p class="lead" id="intro">A close-up of the tab addresses opening. The supporting images cover seal, fit and reuse. Amazon tested the main image and supporting gallery separately.</p><div class="actions"><a href="#request" data-choice="review" class="button">Discuss my product <span>↘</span></a><a href="#work" class="subtle">See details ↓</a></div></div><a href="/assets/amazon-design/water-bargain-cap-with-pull-tab-and-three-detail-views.webp" class="art" data-caption="Water Bargain cap with pull tab and three detail views" aria-haspopup="dialog" aria-label="Enlarge Water Bargain cap with pull tab and three detail views"><img width="569" height="601" src="/assets/amazon-design/water-bargain-cap-with-pull-tab-and-three-detail-views.webp" alt="Water Bargain cap with pull tab and three detail views" decoding="async" fetchpriority="high"></a></section><section id="work" class="story metrics"><div><p>Main image conversion</p><h2>0.157% → 0.182%</h2><p>Main image 57 → 70 units · Gallery 69 → 86 units</p></div><div><p>Gallery conversion moved from 0.175% to 0.209%. The estimated win probabilities were 65% for the main image and 67% for the gallery. Neither experiment identified a clear winner.</p><div class="paths"><a href="/assets/img/studies/caps-report.webp" class="route">View main image test ↗</a><a href="/assets/img/studies/gallery-report.webp" class="route">View gallery test ↗</a></div></div></section><section class="studyart"><h2>Amazon Cap Image Tests</h2><div><a class="art long" href="/assets/img/studies/caps-design.webp" data-caption="Water Bargain cap with pull tab and three detail views"><img src="/assets/img/studies/caps-design.webp" loading="lazy" alt="Water Bargain cap with pull tab and three detail views"></a><a class="art long" href="/assets/img/studies/gallery-design.webp" data-caption="Water Bargain bottle seal and compatibility gallery"><img src="/assets/img/studies/gallery-design.webp" loading="lazy" alt="Water Bargain bottle seal and compatibility gallery"></a></div></section><section class="other"><h2>Explore <em>more.</em></h2><div class="related"><a href="/amazon-image-ab-testing/">Image A/B tests <b>↗</b></a><a href="/amazon-listing-image-audit/">Free image audit <b>↗</b></a><a href="/services/">All services <b>↗</b></a></div></section><section class="split panel" id="request">

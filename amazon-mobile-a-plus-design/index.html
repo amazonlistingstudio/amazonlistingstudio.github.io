@@ -3,21 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin">
-<script>
-/* One anonymous count per document. No visitor ID, URL, cookies or referrer. */
-(function () {
-  if (location.origin !== 'https://deyartsdesign.com') return;
-  const args = new URLSearchParams(location.search);
-  const check = (args.get('src') || args.get('utm_source') || '').toLowerCase() === 'website-check';
-  const count = () => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open', {
-    method:'POST', mode:'cors', body:check ? 'check' : 'amazon',
-    credentials:'omit', referrerPolicy:'no-referrer', redirect:'error', keepalive:true
-  }).catch(() => {});
-  if (document.prerendering) document.addEventListener('prerenderingchange',count,{once:true});
-  else count();
-})();
-</script>
-<script src="/analytics.js?v=66c644a9b"></script>
+<script data-section="service" src="/analytics.js?v=e247ebedf"></script>
 <link rel="stylesheet" href="../analytics.css?v=bcb05b08a">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amazon Mobile A+ Content Adaptation | Andrey</title>
@@ -29,7 +15,7 @@
 <script defer src="/js/services.js?v=dbba91593"></script>
 <link rel="stylesheet" href="/css/organic.css?v=bd09c351e">
 </head>
-<body style="--accent:#efb3ba">
+<body style="--accent:#efb3ba"><noscript><img hidden alt="" width="1" height="1" crossorigin="anonymous" referrerpolicy="no-referrer" src="https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open?page=service"></noscript>
 <header><nav class="wrap"><a class="wordmark" href="/">Andrey</a><a href="/services/">Services</a><a href="#request">Contact</a><a class="chat" href="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%E2%80%99m%20interested%20in%20Amazon%20Mobile%20A%2B%20Content%20Adaptation.%20Could%20you%20review%20my%20listing%3F%20https%3A%2F%2Fdeyartsdesign.com%2Famazon-mobile-a-plus-design%2F" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a></nav></header>
 <main class="wrap">
 <section class="splash fresh"><div class="writing"><p class="label"><i></i>Amazon listing designer</p><h1>A+ for<br><em>small screens.</em></h1><p class="lead" id="intro">I adapt desktop Amazon A+ designs for phones. The crop, headline and product detail each need enough room for a shopper to understand the module on the first pass.</p><div class="actions"><a href="#request" data-choice="review" class="button">Free listing review <span>↘</span></a><a href="#work" class="subtle">See details ↓</a></div></div><a href="/assets/amazon-design/laneige-lip-serum-and-model-applying-the-gloss.webp" class="art" data-caption="LANEIGE lip serum and model applying the gloss" aria-haspopup="dialog" aria-label="Enlarge LANEIGE lip serum and model applying the gloss"><img width="1340" height="549" src="/assets/amazon-design/laneige-lip-serum-and-model-applying-the-gloss.webp" alt="LANEIGE lip serum and model applying the gloss" decoding="async" fetchpriority="high"></a></section><section id="work"><h2>Design <em>decisions.</em></h2><div class="work-grid"><article class="banner"><a href="/assets/amazon-design/ouai-conditioner-application-on-damp-hair.webp" class="art" data-caption="OUAI conditioner application on damp hair" aria-haspopup="dialog" aria-label="Enlarge OUAI conditioner application on damp hair"><img width="1340" height="549" src="/assets/amazon-design/ouai-conditioner-application-on-damp-hair.webp" alt="OUAI conditioner application on damp hair" decoding="async" loading="lazy"></a><div><small>01 / Mobile A+</small><h3>Keep the action visible</h3><p>The conditioner application needs the hand, the product and the hair in frame. A narrow crop starts with that interaction.</p></div></article><article class="banner"><a href="/assets/amazon-design/laneige-close-up-application-steps.webp" class="art" data-caption="LANEIGE close-up application steps" aria-haspopup="dialog" aria-label="Enlarge LANEIGE close-up application steps"><img width="1340" height="549" src="/assets/amazon-design/laneige-close-up-application-steps.webp" alt="LANEIGE close-up application steps" decoding="async" loading="lazy"></a><div><small>02 / Mobile A+</small><h3>Pair the step with the result</h3><p>I keep each lip treatment instruction close to its demo so scrolling does not separate them.</p></div></article><article class="banner"><a href="/assets/amazon-design/rowenta-mop-pad-removal-detail.webp" class="art" data-caption="Rowenta mop pad removal detail" aria-haspopup="dialog" aria-label="Enlarge Rowenta mop pad removal detail"><img width="1833" height="753" src="/assets/amazon-design/rowenta-mop-pad-removal-detail.webp" alt="Rowenta mop pad removal detail" decoding="async" loading="lazy"></a><div><small>03 / Mobile A+</small><h3>Protect the detail</h3><p>A close-up of a fabric pad can carry its own module. A short caption gets more space when the wider scene is removed.</p></div></article></div></section><section class="story"><h2>What to <em>send.</em></h2><div><p>Send the desktop source and mobile slot dimensions. I mark where each image can be cropped safely, then rebuild text, spacing and focal points at the smaller width.</p><div class="paths"><a href="/#aplus-ouai" class="route">OUAI A+ ↗</a></div></div></section><section class="faq"><h2>Project <em>notes.</em></h2><div><details open><summary>Will you simply resize the wide banner?</summary><p>I check it at phone width first. When a resize makes type too small, I change the composition or split the idea across available modules.</p></details></div></section><section class="other"><h2>Explore <em>more.</em></h2><div class="related"><a href="/amazon-premium-a-plus-design/">Premium A+ <b>↗</b></a><a href="/amazon-a-plus-content/">A+ content <b>↗</b></a><a href="/amazon-grooming-design/">Grooming &amp; tools <b>↗</b></a></div></section><section class="split panel" id="request">

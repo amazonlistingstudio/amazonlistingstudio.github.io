@@ -36,7 +36,10 @@ def img(p,lazy=False):
 def frame(u,title,desc,t,content,article=False):
  tmpl=read('/case-rowenta/index.html')
  header=tmpl[:tmpl.index('<title>')];footer=tmpl[tmpl.index('<button id="analytics-settings"'):]
- if 'analytics.js?' not in header:raise ValueError('analytics missing')
+ if 'analytics.js?' not in header or 'data-section="case"' not in header:raise ValueError('analytics missing')
+ section='article' if article else 'other'
+ header=header.replace('data-section="case"',f'data-section="{section}"')
+ pixel=re.search(r'<noscript><img [^>]+amazon-metrics/open\?page=case"></noscript>',tmpl)[0].replace('page=case','page='+section)
  if article:
   header+=f'<meta name="seller-guide" content="g{t["n"]:03}">\n'
   header=re.sub(r'/analytics.js\?v=[a-z0-9]+','/analytics.js?v='+hashlib.sha256((SITE/'analytics.js').read_bytes()).hexdigest()[:9],header)
@@ -52,7 +55,7 @@ def frame(u,title,desc,t,content,article=False):
 <link rel="alternate" type="application/rss+xml" href="/guides/feed.xml" title="Amazon seller guides">
 <link rel="stylesheet" href="/guides.css?v={style}">
 <script type="application/ld+json">{json.dumps(meta,ensure_ascii=False)}</script>
-</head><body>{nav()}<main>{content}</main>
+</head><body>{pixel}{nav()}<main>{content}</main>
 <footer><a href="/">Andrey</a><a href="/services/">Design services</a><a href="/guides/feed.xml">RSS</a><a href="mailto:hello@deyartsdesign.com">hello@deyartsdesign.com</a></footer>
 {footer}'''
 def stamp(t):

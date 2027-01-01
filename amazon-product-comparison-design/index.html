@@ -3,21 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin">
-<script>
-/* One anonymous count per document. No visitor ID, URL, cookies or referrer. */
-(function () {
-  if (location.origin !== 'https://deyartsdesign.com') return;
-  const args = new URLSearchParams(location.search);
-  const check = (args.get('src') || args.get('utm_source') || '').toLowerCase() === 'website-check';
-  const count = () => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open', {
-    method:'POST', mode:'cors', body:check ? 'check' : 'amazon',
-    credentials:'omit', referrerPolicy:'no-referrer', redirect:'error', keepalive:true
-  }).catch(() => {});
-  if (document.prerendering) document.addEventListener('prerenderingchange',count,{once:true});
-  else count();
-})();
-</script>
-<script src="/analytics.js?v=66c644a9b"></script>
+<script data-section="service" src="/analytics.js?v=e247ebedf"></script>
 <link rel="stylesheet" href="../analytics.css?v=bcb05b08a">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amazon Product Comparison Chart Design | Andrey</title>
@@ -29,7 +15,7 @@
 <script defer src="/js/services.js?v=dbba91593"></script>
 <link rel="stylesheet" href="/css/organic.css?v=bd09c351e">
 </head>
-<body style="--accent:#f4acba">
+<body style="--accent:#f4acba"><noscript><img hidden alt="" width="1" height="1" crossorigin="anonymous" referrerpolicy="no-referrer" src="https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open?page=service"></noscript>
 <header><nav class="wrap"><a class="wordmark" href="/">Andrey</a><a href="/services/">Services</a><a href="#request">Contact</a><a class="chat" href="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%E2%80%99m%20interested%20in%20Amazon%20Product%20Comparison%20Chart%20Design.%20Could%20you%20review%20my%20listing%3F%20https%3A%2F%2Fdeyartsdesign.com%2Famazon-product-comparison-design%2F" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a></nav></header>
 <main class="wrap">
 <section class="splash fresh"><div class="writing"><p class="label"><i></i>Amazon listing designer</p><h1>Make variants<br><em>easy to tell apart.</em></h1><p class="lead" id="intro">I design comparison charts for related Amazon products. A range is easier to shop when each column answers the same question in the same order.</p><div class="actions"><a href="#request" data-choice="review" class="button">Free listing review <span>↘</span></a><a href="#work" class="subtle">See details ↓</a></div></div><a href="/assets/amazon-design/mugler-angel-bottles-compared-across-five-fragrances.webp" class="art" data-caption="Mugler Angel bottles compared across five fragrances" aria-haspopup="dialog" aria-label="Enlarge Mugler Angel bottles compared across five fragrances"><img width="1400" height="1400" src="/assets/amazon-design/mugler-angel-bottles-compared-across-five-fragrances.webp" alt="Mugler Angel bottles compared across five fragrances" decoding="async" fetchpriority="high"></a></section><section id="work"><h2>Design <em>decisions.</em></h2><div class="work-grid"><article class="square"><a href="/assets/amazon-design/biodance-mask-comparison-by-formula-and-pack-color.webp" class="art" data-caption="BIODANCE mask comparison by formula and pack color" aria-haspopup="dialog" aria-label="Enlarge BIODANCE mask comparison by formula and pack color"><img width="1280" height="1280" src="/assets/amazon-design/biodance-mask-comparison-by-formula-and-pack-color.webp" alt="BIODANCE mask comparison by formula and pack color" decoding="async" loading="lazy"></a><div><small>01 / Comparison charts</small><h3>Start with the shopper’s question</h3><p>A mask range is grouped by the benefit people want. Each pack color stays aligned with its formula.</p></div></article><article class="banner"><a href="/assets/amazon-design/laneige-shade-comparison-across-six-lip-swatches.webp" class="art" data-caption="LANEIGE shade comparison across six lip swatches" aria-haspopup="dialog" aria-label="Enlarge LANEIGE shade comparison across six lip swatches"><img width="1340" height="549" src="/assets/amazon-design/laneige-shade-comparison-across-six-lip-swatches.webp" alt="LANEIGE shade comparison across six lip swatches" decoding="async" loading="lazy"></a><div><small>02 / Comparison charts</small><h3>Keep the lighting consistent</h3><p>A lip shade grid keeps scale and lighting similar so the finish and color carry the comparison.</p></div></article><article class="square"><a href="/assets/amazon-design/torriden-skincare-range-grouped-by-routine.webp" class="art" data-caption="Torriden skincare range grouped by routine" aria-haspopup="dialog" aria-label="Enlarge Torriden skincare range grouped by routine"><img width="1400" height="1400" src="/assets/amazon-design/torriden-skincare-range-grouped-by-routine.webp" alt="Torriden skincare range grouped by routine" decoding="async" loading="lazy"></a><div><small>03 / Comparison charts</small><h3>Show what works together</h3><p>A routine view places complementary items together. The caption can distinguish a bundle from items sold separately.</p></div></article></div></section><section class="story"><h2>What to <em>send.</em></h2><div><p>Give me a table of SKUs and the few attributes that differ. I remove repeated specifications from the comparison, agree on the row order and test the layout on a narrow screen.</p><div class="paths"><a href="/#work-skincare" class="route">Beauty and skincare examples ↗</a></div></div></section><section class="faq"><h2>Project <em>notes.</em></h2><div><details open><summary>Can we compare more than four products?</summary><p>Yes. I can split the range by use case and keep the deciding factors visible in each group.</p></details></div></section><section class="other"><h2>Explore <em>more.</em></h2><div class="related"><a href="/beauty/">Beauty &amp; skincare <b>↗</b></a><a href="/amazon-variation-images/">Product variations <b>↗</b></a><a href="/amazon-a-plus-content/">A+ content <b>↗</b></a></div></section><section class="split panel" id="request">

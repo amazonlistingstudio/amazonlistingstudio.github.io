@@ -3,21 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin">
-<script>
-/* One anonymous count per document. No visitor ID, URL, cookies or referrer. */
-(function () {
-  if (location.origin !== 'https://deyartsdesign.com') return;
-  const args = new URLSearchParams(location.search);
-  const check = (args.get('src') || args.get('utm_source') || '').toLowerCase() === 'website-check';
-  const count = () => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open', {
-    method:'POST', mode:'cors', body:check ? 'check' : 'amazon',
-    credentials:'omit', referrerPolicy:'no-referrer', redirect:'error', keepalive:true
-  }).catch(() => {});
-  if (document.prerendering) document.addEventListener('prerenderingchange',count,{once:true});
-  else count();
-})();
-</script>
-<script src="/analytics.js?v=66c644a9b"></script>
+<script data-section="service" src="/analytics.js?v=e247ebedf"></script>
 <link rel="stylesheet" href="../analytics.css?v=bcb05b08a">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amazon Product Launch Image Design | Andrey</title>
@@ -29,7 +15,7 @@
 <script defer src="/js/services.js?v=dbba91593"></script>
 <link rel="stylesheet" href="/css/organic.css?v=bd09c351e">
 </head>
-<body style="--accent:#d6bd90">
+<body style="--accent:#d6bd90"><noscript><img hidden alt="" width="1" height="1" crossorigin="anonymous" referrerpolicy="no-referrer" src="https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open?page=service"></noscript>
 <header><nav class="wrap"><a class="wordmark" href="/">Andrey</a><a href="/services/">Services</a><a href="#request">Contact</a><a class="chat" href="https://wa.me/79114595465?text=Hi%20Andrey%21%20I%E2%80%99m%20interested%20in%20Amazon%20Product%20Launch%20Image%20Design.%20Could%20you%20review%20my%20listing%3F%20https%3A%2F%2Fdeyartsdesign.com%2Famazon-product-launch-design%2F" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a></nav></header>
 <main class="wrap">
 <section class="splash fresh"><div class="writing"><p class="label"><i></i>Amazon listing designer</p><h1>Your first<br><em>Amazon launch.</em></h1><p class="lead" id="intro">I plan launch images from a product brief and photo list. Before a shoot, I identify the product angles, detail shots and in-use scenes a new ASIN will need.</p><div class="actions"><a href="#request" data-choice="review" class="button">Free listing review <span>↘</span></a><a href="#work" class="subtle">See details ↓</a></div></div><a href="/assets/amazon-design/chamaki-matcha-powder-on-a-wooden-scoop.webp" class="art" data-caption="CHAMAKI matcha powder on a wooden scoop" aria-haspopup="dialog" aria-label="Enlarge CHAMAKI matcha powder on a wooden scoop"><img width="1024" height="1024" src="/assets/amazon-design/chamaki-matcha-powder-on-a-wooden-scoop.webp" alt="CHAMAKI matcha powder on a wooden scoop" decoding="async" fetchpriority="high"></a></section><section id="work"><h2>Design <em>decisions.</em></h2><div class="work-grid"><article class="square"><a href="/assets/amazon-design/stainless-steel-cookware-set-with-matching-lids.webp" class="art" data-caption="Stainless steel cookware set with matching lids" aria-haspopup="dialog" aria-label="Enlarge Stainless steel cookware set with matching lids"><img width="1200" height="1200" src="/assets/amazon-design/stainless-steel-cookware-set-with-matching-lids.webp" alt="Stainless steel cookware set with matching lids" decoding="async" loading="lazy"></a><div><small>01 / Product launches</small><h3>Count what ships</h3><p>A kit needs a clean photograph of every item in the box. I check it against the final packing list.</p></div></article><article class="square"><a href="/assets/amazon-design/hand-lifting-a-stainless-steel-pot-lid.webp" class="art" data-caption="Hand lifting a stainless steel pot lid" aria-haspopup="dialog" aria-label="Enlarge Hand lifting a stainless steel pot lid"><img width="1200" height="1200" src="/assets/amazon-design/hand-lifting-a-stainless-steel-pot-lid.webp" alt="Hand lifting a stainless steel pot lid" decoding="async" loading="lazy"></a><div><small>02 / Product launches</small><h3>Plan the detail shot</h3><p>A hand lifting a lid gives the photographer a precise brief for the grip and rim detail.</p></div></article><article class="square"><a href="/assets/amazon-design/chamaki-hot-and-iced-drinks-on-a-dark-background.webp" class="art" data-caption="CHAMAKI hot and iced drinks on a dark background" aria-haspopup="dialog" aria-label="Enlarge CHAMAKI hot and iced drinks on a dark background"><img width="1024" height="1024" src="/assets/amazon-design/chamaki-hot-and-iced-drinks-on-a-dark-background.webp" alt="CHAMAKI hot and iced drinks on a dark background" decoding="async" loading="lazy"></a><div><small>03 / Product launches</small><h3>Set the product in context</h3><p>A prepared matcha drink shows how the product fits into a routine and helps guide the choice of props.</p></div></article></div></section><section class="story"><h2>What to <em>send.</em></h2><div><p>We can begin before your ASIN goes live. Send packaging artwork, a product description and an expected photo date. Choose “Not on Amazon yet?” on the form to start with a product name.</p><div class="paths"><a href="/case-chamaki/" class="route">Chamaki case study ↗</a><a href="/#work-food" class="route">Food and drinks examples ↗</a></div></div></section><section class="faq"><h2>Project <em>notes.</em></h2><div><details open><summary>What if the final packaging changes?</summary><p>I separate pack images from text and backgrounds. Once you approve the revised label, I can update the affected shots.</p></details></div></section><section class="other"><h2>Explore <em>more.</em></h2><div class="related"><a href="/amazon-listing-design/">Listing design <b>↗</b></a><a href="/amazon-bundle-design/">Bundles &amp; kits <b>↗</b></a><a href="/main-image/">Main images <b>↗</b></a></div></section><section class="split panel" id="request">

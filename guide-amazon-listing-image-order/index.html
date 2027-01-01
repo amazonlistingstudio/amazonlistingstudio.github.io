@@ -3,21 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin">
-<script>
-/* One anonymous count per document. No visitor ID, URL, cookies or referrer. */
-(function () {
-  if (location.origin !== 'https://deyartsdesign.com') return;
-  const args = new URLSearchParams(location.search);
-  const check = (args.get('src') || args.get('utm_source') || '').toLowerCase() === 'website-check';
-  const count = () => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open', {
-    method:'POST', mode:'cors', body:check ? 'check' : 'amazon',
-    credentials:'omit', referrerPolicy:'no-referrer', redirect:'error', keepalive:true
-  }).catch(() => {});
-  if (document.prerendering) document.addEventListener('prerenderingchange',count,{once:true});
-  else count();
-})();
-</script>
-<script src="/analytics.js?v=b5ede8b0d"></script>
+<script data-section="article" src="/analytics.js?v=e247ebedf"></script>
 <link rel="stylesheet" href="../analytics.css?v=bcb05b08a">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="seller-guide" content="g001">
@@ -29,7 +15,7 @@
 <link rel="alternate" type="application/rss+xml" href="/guides/feed.xml" title="Amazon seller guides">
 <link rel="stylesheet" href="/guides.css?v=9821f7e4ac">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "url": "https://deyartsdesign.com/guide-amazon-listing-image-order/", "headline": "Which Amazon listing image should come second?", "description": "A shopper looking at a beard trimmer can recognize it in a second. Figuring out which comb will leave a short, even beard takes longer. That gap is where I’d spend the second image.", "image": ["https://deyartsdesign.com/assets/amazon-design/vgr-grooming-kit-laid-out-with-all-attachments.jpg", "https://deyartsdesign.com/assets/amazon-design/vgr-guide-combs-and-trimming-examples.jpg"], "author": {"@type": "Person", "name": "Andrey", "url": "https://deyartsdesign.com/"}, "datePublished": "2026-12-31"}</script>
-</head><body><header><a class="brand" href="/">ANDREY</a><a href="/guides/">Seller guides</a><a class="action" href="/amazon-listing-image-audit/">Get a review ↗</a></header><main><article><div class="opening"><div><div class="stamp"><span class="topic">Gallery</span><time datetime="2026-12-31">Dec 31, 2026</time></div>
+</head><body><noscript><img hidden alt="" width="1" height="1" crossorigin="anonymous" referrerpolicy="no-referrer" src="https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open?page=article"></noscript><header><a class="brand" href="/">ANDREY</a><a href="/guides/">Seller guides</a><a class="action" href="/amazon-listing-image-audit/">Get a review ↗</a></header><main><article><div class="opening"><div><div class="stamp"><span class="topic">Gallery</span><time datetime="2026-12-31">Dec 31, 2026</time></div>
  <h1>Which Amazon listing image should come <em>second?</em></h1><p class="lead">A shopper looking at a beard trimmer can recognize it in a second. Figuring out which comb will leave a short, even beard takes longer. That gap is where I’d spend the second image.</p>
  <div class="credit">Andrey · Amazon Listing Designer<br>Written with AI assistance</div></div>
  <figure><img src="/assets/amazon-design/vgr-grooming-kit-laid-out-with-all-attachments.jpg" width="1200" height="1200" alt="VGR grooming kit laid out with all attachments" fetchpriority="high"></figure></div><div class="copy"><h2>Start with a purchase decision</h2><p>Imagine you have two shots ready. One shows a motor in close-up. The other shows the combs next to examples of the lengths they leave. Both belong in a product gallery. Which would you put immediately after the main photo?</p><p>I’d look for the question a buyer needs answered before the rest of the pitch matters. If a buyer wants to keep a particular length, a motor diagram can wait. If the box contents are confusing because several kits share a product page, a clear inventory may have to go first.</p><p>In the VGR example, a flat lay helps you count the tools. The length guide helps you choose one. Cover the captions for a moment and look at the difference between those two jobs.</p><figure><img src="/assets/amazon-design/vgr-guide-combs-and-trimming-examples.jpg" width="1200" height="1200" alt="VGR guide combs and trimming examples" loading="lazy"></figure><h2>Build a sequence you can test</h2><p>Put the current gallery in a row on your phone. Give every frame a question a buyer might ask. “Which attachments do I get?” and “Which one do I use?” are useful labels. “Premium quality” gives you no way to tell whether a picture works.</p><p>Look for a question that nobody answers until the fifth or sixth image. Move that answer into the second slot on a copy of the gallery. Leave the other artwork alone so you can tell what changed.</p><p>For a trimmer I’d try the length guide first, then the contents, a close-up of the attachment mechanism and a view of the tool in use. For a replacement part I’d start with fit. The product determines the order.</p><h2>Try it before you pay for a reshoot</h2><p>Show the first two frames to someone who hasn’t read the listing. Ask them to choose an attachment for the trim they want and explain why. If they can point to it, you have a useful second image. If they start guessing, note the first word or measurement they went looking for.</p><p>You can run that check with rough crops. A polished layout won’t fix a missing view of the comb or an unclear link between a number and a result.</p><div class="end"><a class="action" href="/amazon-listing-image-audit/">Ask for three notes on your image order ↗</a>

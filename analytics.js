@@ -6,6 +6,38 @@
   const privacy = 'andrey.analytics.v1', sessionKey = 'andrey.visit', browserKey = 'andrey.browser';
   const url = new URL(location.href);
   const valid = value => typeof value === 'string' && /^[a-f0-9]{32}$/.test(value);
+  // One anonymous load per document, including reloads. No path, referral,
+  // cookies, visitor ID or campaign is included in this counter.
+  const section = document.currentScript?.dataset.section;
+  const test = ['src','utm_source'].some(k => (url.searchParams.get(k)||'').toLowerCase() === 'website-check');
+  const automated = navigator.webdriver === true && !test;
+  const postOpen = body => fetch('https://ynofmrdhwivpogmzcobn.supabase.co/functions/v1/amazon-metrics/open', {
+    method:'POST', mode:'cors', body, keepalive:true,
+    credentials:'omit', referrerPolicy:'no-referrer', redirect:'error'
+  });
+  let receipt, marked = false;
+  function count() {
+    if (!enabled || receipt || !['home','service','case','article','other'].includes(section)) return;
+    const mode = test ? 'test' : automated ? 'auto' : 'web';
+    receipt = postOpen('v2.' + section + '.' + mode)
+      .then(r => r.status === 200 ? r.text() : '').catch(() => '');
+  }
+  if (document.prerendering) document.addEventListener('prerenderingchange',count,{once:true});
+  else count();
+
+  // With consent, a single trusted interaction can qualify this one load.
+  // Never send the event type, key, coordinates or any input value.
+  function qualify(event) {
+    if (!active || marked || automated || !receipt || !event.isTrusted ||
+        document.visibilityState !== 'visible') return;
+    marked = true;
+    receipt.then(value => {
+      if (active && /^[a-f0-9]{32}\.[a-f0-9]{32}$/.test(value))
+        return postOpen('active.' + value);
+    }).catch(() => {});
+  }
+  for (const type of ['pointerdown','touchstart','keydown','wheel','click'])
+    window.addEventListener(type,qualify,{passive:true,capture:type!=='click'});
   let link = url.searchParams.get('rid');
   if (!valid(link)) link = '';
   if (url.searchParams.has('rid')) {
@@ -95,7 +127,7 @@
     post(0);
   }
   function start() {
-    if (started || !active || document.visibilityState !== 'visible') return;
+    if (automated || started || !active || document.visibilityState !== 'visible') return;
     started = true;
     const prior = get(sessionKey,true), old = get(browserKey);
     visitor = valid(old?.id) && old.until > Date.now() ? old.id : random();
